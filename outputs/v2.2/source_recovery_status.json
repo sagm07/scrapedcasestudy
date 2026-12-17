@@ -1,0 +1,1257 @@
+{
+  "dataset": "Reddit Case Study v2.2 Source Recovery Queue",
+  "created_at": "2026-12-17T11:51:54.611Z",
+  "source_dataset": "outputs/v2.1",
+  "source_recovery_performed": false,
+  "records_read": 157,
+  "individual_records_read": 157,
+  "master_rows_read": 157,
+  "manifest_rows_read": 157,
+  "audit_report_read": true,
+  "campaign_overlap_review_rows_read": 95,
+  "review_candidates_ranked": 155,
+  "selected_for_source_recovery": 30,
+  "qualified_records_added": 0,
+  "record_ids_changed": false,
+  "v2_1_modified": false,
+  "raw_v2_0_modified": false,
+  "rank_method": {
+    "weights": "credibility 3; campaign detail 2; Reddit role 2; measurable outcomes 2; original-source availability 2; GTM usefulness 2",
+    "tie_break": "case_study_id ascending",
+    "note": "Deterministic prioritization heuristic based only on exported v2.1 fields; not a factual validation. Original-source availability means presence of source URL(s) and excerpt in export, not successful retrieval."
+  },
+  "qualification_status_counts": {
+    "qualified": 0,
+    "review": 155,
+    "rejected": 2
+  },
+  "source_type_counts": {
+    "third_party_summary": 70,
+    "award_entry": 25,
+    "first_person_or_marketing_blog": 5,
+    "agency_case_study": 44,
+    "trade_press_or_official_release": 2,
+    "third_party_mention": 9
+  },
+  "confidence_counts": {
+    "medium": 81,
+    "low": 74
+  },
+  "missing_information_patterns": {
+    "reported_outcomes": 155,
+    "attribution_method": 151,
+    "execution_steps": 148,
+    "execution_workflow": 148,
+    "key_learnings": 145,
+    "tools": 140,
+    "tools_used": 140,
+    "target_audience": 134,
+    "subreddits": 133,
+    "campaign_formats": 129,
+    "campaign_format": 129,
+    "subreddit_strategy": 121,
+    "tactics": 108,
+    "reddit_role (verify channel role from source)": 30,
+    "reported_metrics": 23,
+    "campaign_objective": 17,
+    "creative_strategy": 15,
+    "results": 9
+  },
+  "overlap_review": {
+    "records_with_same_url_or_legacy_overlap": 95,
+    "repeated_source_url_groups": [
+      {
+        "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "record_ids": [
+          "reddit-v21-082",
+          "reddit-v21-083",
+          "reddit-v21-084",
+          "reddit-v21-085",
+          "reddit-v21-086",
+          "reddit-v21-087",
+          "reddit-v21-088"
+        ]
+      },
+      {
+        "url": "https://www.superside.com/blog/reddit-marketing-examples",
+        "record_ids": [
+          "reddit-v21-089",
+          "reddit-v21-090",
+          "reddit-v21-091"
+        ]
+      },
+      {
+        "url": "https://www.mediafa.st/reddit-marketing-case-studies",
+        "record_ids": [
+          "reddit-v21-092",
+          "reddit-v21-093",
+          "reddit-v21-094"
+        ]
+      },
+      {
+        "url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "record_ids": [
+          "reddit-v21-095",
+          "reddit-v21-096",
+          "reddit-v21-097",
+          "reddit-v21-098",
+          "reddit-v21-099",
+          "reddit-v21-100"
+        ]
+      },
+      {
+        "url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "record_ids": [
+          "reddit-v21-104",
+          "reddit-v21-105",
+          "reddit-v21-106",
+          "reddit-v21-107"
+        ]
+      },
+      {
+        "url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+        "record_ids": [
+          "reddit-v21-108",
+          "reddit-v21-109",
+          "reddit-v21-110",
+          "reddit-v21-111"
+        ]
+      },
+      {
+        "url": "https://redditandweep.com/case-studies",
+        "record_ids": [
+          "reddit-v21-112",
+          "reddit-v21-113",
+          "reddit-v21-114",
+          "reddit-v21-115"
+        ]
+      },
+      {
+        "url": "https://everything-pr.com/best-reddit-marketing-agencies",
+        "record_ids": [
+          "reddit-v21-126",
+          "reddit-v21-130",
+          "reddit-v21-131"
+        ]
+      },
+      {
+        "url": "https://www.verticality.co/blog/best-reddit-ads-agencies/",
+        "record_ids": [
+          "reddit-v21-128",
+          "reddit-v21-132"
+        ]
+      },
+      {
+        "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "record_ids": [
+          "reddit-v21-133",
+          "reddit-v21-134",
+          "reddit-v21-135"
+        ]
+      },
+      {
+        "url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "record_ids": [
+          "reddit-v21-136",
+          "reddit-v21-137"
+        ]
+      },
+      {
+        "url": "https://buzzabout.ai/blog/reddit-marketing",
+        "record_ids": [
+          "reddit-v21-138",
+          "reddit-v21-139",
+          "reddit-v21-140",
+          "reddit-v21-141",
+          "reddit-v21-142",
+          "reddit-v21-143",
+          "reddit-v21-144"
+        ]
+      },
+      {
+        "url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+        "record_ids": [
+          "reddit-v21-145",
+          "reddit-v21-146",
+          "reddit-v21-147"
+        ]
+      },
+      {
+        "url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+        "record_ids": [
+          "reddit-v21-151",
+          "reddit-v21-152"
+        ]
+      },
+      {
+        "url": "https://www.undecided.agency/blog/categories/case-studies",
+        "record_ids": [
+          "reddit-v21-154",
+          "reddit-v21-155",
+          "reddit-v21-156"
+        ]
+      }
+    ],
+    "candidate_rows": [
+      {
+        "case_study_id": "reddit-v21-001",
+        "source_record_id": "reddit-case-003",
+        "company": "Noosa Yoghurt",
+        "campaign_name": "",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/noosa-yoghurt",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-088: Noosa uses a flavor poll to promote lunchbox yogurt choices",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-002",
+        "source_record_id": "reddit-case-006",
+        "company": "Maybelline",
+        "campaign_name": "",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/maybelline",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-091: Maybelline launches SuperStay Powder Foundation with Reddit ads",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-003",
+        "source_record_id": "reddit-case-007",
+        "company": "Mitsubishi",
+        "campaign_name": "2022 Outlander launch",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-092: Mitsubishi answers Canadian EV questions to promote the Outlander PHEV",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-004",
+        "source_record_id": "reddit-case-008",
+        "company": "Contiki",
+        "campaign_name": "Contiki 8-month Reddit campaign",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-093: Contiki combines Reddit takeovers and traveler stories to drive bookings",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-005",
+        "source_record_id": "reddit-case-009",
+        "company": "Samsung",
+        "campaign_name": "Samsung Switchers Anonymous",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-094: Samsung uses Switchers Anonymous to promote Galaxy Z Fold devices",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-006",
+        "source_record_id": "reddit-case-010",
+        "company": "Skip",
+        "campaign_name": "Skip front-page takeover",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/skip",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-095: Skip launches its rebrand with Reddit community creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-007",
+        "source_record_id": "reddit-case-015",
+        "company": "Electronic Arts (Battlefield 6)",
+        "campaign_name": "Battlefield 6",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-101: EA Battlefield 6 turns player moments into launch creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-008",
+        "source_record_id": "reddit-case-016",
+        "company": "Sega",
+        "campaign_name": "Football Manager 26 (UK)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/sega",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-102: SEGA uses Reddit free-form ads for Two Point Museum launch",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-009",
+        "source_record_id": "reddit-case-018",
+        "company": "Capcom",
+        "campaign_name": "Monster Hunter Wilds: Join the Hunt (EMEA)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-104: Capcom launches Resident Evil Village with a Reddit profile ARG | reddit-case-108: Capcom launches Monster Hunter Wilds with Reddit free-form ads",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-010",
+        "source_record_id": "reddit-case-019",
+        "company": "Imperial London Hotels",
+        "campaign_name": "Imperial London Hotels with Incubeta",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/imperial-london-hotels",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-105: Imperial London Hotels targets Reddit users likely to book",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-011",
+        "source_record_id": "reddit-case-027",
+        "company": "Nespresso",
+        "campaign_name": "Ongoing Reddit presence (not clearly an ad campaign)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-114: Nespresso uses Reddit interest targeting and conversation placements",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-012",
+        "source_record_id": "reddit-case-034",
+        "company": "Ulta Beauty",
+        "campaign_name": "Ulta Beauty holiday Dynamic Product Ads",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-121: Ulta Beauty uses Dynamic Product Ads for holiday shopping",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-013",
+        "source_record_id": "reddit-case-035",
+        "company": "The Times",
+        "campaign_name": "The Times Max campaigns test (2026)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-124: The Times tests 15-second engaged video views on Reddit",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-014",
+        "source_record_id": "reddit-case-038",
+        "company": "Ad Council (Love, Your Mind)",
+        "campaign_name": "Love, Your Mind Bot",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-129: Ad Council’s Love, Your Mind uses interactive Reddit ads",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-015",
+        "source_record_id": "reddit-case-041",
+        "company": "Which? (agency: Brainlabs)",
+        "campaign_name": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-142: Which? and Brainlabs generate £7.80 ROI per pound on Reddit",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-016",
+        "source_record_id": "reddit-case-044",
+        "company": "Mars",
+        "campaign_name": "Snickers gaming creative (2021)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/mars",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-147: Mars improves Reddit ROAS through ongoing testing and creative optimization",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-017",
+        "source_record_id": "reddit-case-047",
+        "company": "GLDN",
+        "campaign_name": "GLDN Reddit ads",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/gldn",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-151: GLDN’s Reddit targeting strategy drives significant return on investment",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-018",
+        "source_record_id": "reddit-case-049",
+        "company": "FTMO",
+        "campaign_name": "FTMO Love campaign (February)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ftmo",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-163: FTMO uses Reddit Max campaigns to reach high-intent traders",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-019",
+        "source_record_id": "reddit-case-050",
+        "company": "Knob Creek",
+        "campaign_name": "Bold Picks with Eli Manning (2025-26)",
+        "source_url": "https://www.business.reddit.com/de/success-stories/advertisers/knob-creek",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-164: Knob Creek’s AMA strategy builds engagement for its 21-Year Bourbon",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-020",
+        "source_record_id": "reddit-case-052",
+        "company": "Premier Boxing Champions",
+        "campaign_name": "Premier Boxing Champions: Reddit Reminder Ads for live fights on Amazon Prime",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/premier-boxing-champions",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-166: Premier Boxing Champions drives event reminders with Reddit Reminder Ads",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-021",
+        "source_record_id": "reddit-case-053",
+        "company": "Sony Pictures Entertainment",
+        "campaign_name": "Spider-Man: Across the Spider-Verse (Germany)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-167: Sony Pictures uses Reddit ads for full-funnel lift across its 2026 theatrical slate",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-022",
+        "source_record_id": "reddit-case-064",
+        "company": "Thuisbezorgd.nl",
+        "campaign_name": "Thuisbezorgd.nl: Max Verstappen campaign",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/thuisbezorgd-nl",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-189: Thuisbezorgd.nl used a 50% meal offer to build awareness and preference",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-023",
+        "source_record_id": "reddit-case-069",
+        "company": "Toyota",
+        "campaign_name": "Toyota Sienna x Reddit (2021 model)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-195: Toyota Germany ran an equal-budget A/B test of Reddit Max against standard campaigns",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-024",
+        "source_record_id": "reddit-case-071",
+        "company": "Castlery",
+        "campaign_name": "Castlery: Reddit Dynamic Product Ads",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/castlery",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-197: Castlery used Reddit DPA and Max to re-engage furniture shoppers",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-025",
+        "source_record_id": "reddit-case-074",
+        "company": "Newegg",
+        "campaign_name": "Newegg: Max Campaigns",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/newegg",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-200: Newegg used Reddit Max to lower traffic costs while exceeding CTR goals",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-026",
+        "source_record_id": "reddit-case-076",
+        "company": "Ethnotek",
+        "campaign_name": "Ethnotek: Dynamic Product Ads retargeting via Shopify integration",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ethnotek",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-202: Reddit DPA with Shopify integration drives 4X ROAS for Ethnotek",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-027",
+        "source_record_id": "reddit-case-080",
+        "company": "Policygenius",
+        "campaign_name": "Policygenius: paid Reddit campaign (US, 2026)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/policygenius",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-207: Policygenius ROAS 2X higher on Reddit compared to other platforms",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-028",
+        "source_record_id": "reddit-case-081",
+        "company": "Kia",
+        "campaign_name": "Kia Tasman (Australia)",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/kia",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-208: Free-form drives brand lift for KIA",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-029",
+        "source_record_id": "reddit-case-085",
+        "company": "New Balance",
+        "campaign_name": "New Balance Fresh Foam UK launch",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-213: How New Balance found their stride with Reddit’s running communities.",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-030",
+        "source_record_id": "reddit-case-096",
+        "company": "Rabobank",
+        "campaign_name": "Rabobank: 'Onze Bank'",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-225: Reddit Ads placement types and strong creative brand messaging drive key brand metrics for Rabobank.",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-044",
+        "source_record_id": "reddit-ext-014",
+        "company": "Samsung",
+        "campaign_name": "Unfluencer teaser campaign",
+        "source_url": "https://shortyawards.com/14th/unfluencer-teaser-campaign",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-094: Samsung uses Switchers Anonymous to promote Galaxy Z Fold devices",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-069",
+        "source_record_id": "reddit-ext-039",
+        "company": "Rise Vision",
+        "campaign_name": "InterTeam Reddit Ads overhaul",
+        "source_url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-132: Rise Vision improves Reddit Ads return through retargeting",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-070",
+        "source_record_id": "reddit-ext-040",
+        "company": "Contiki",
+        "campaign_name": "Reddit Ads travel campaign",
+        "source_url": "https://techtagone.com/case-study-contiki/",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-093: Contiki combines Reddit takeovers and traveler stories to drive bookings",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-074",
+        "source_record_id": "reddit-ext-044",
+        "company": "adidas",
+        "campaign_name": "'You Got This' athlete AMA series",
+        "source_url": "https://shortyawards.com/17th/reddit-adidas-you-got-this-ama-series",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-013: adidas launches its 4DFWD running shoe with an AMA and supporting ads | reddit-case-057: adidas launches X Speedportal soccer cleat with Reddit placements and themed creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-075",
+        "source_record_id": "reddit-ext-045",
+        "company": "adidas",
+        "campaign_name": "Hailey Van Lith AMA",
+        "source_url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-013: adidas launches its 4DFWD running shoe with an AMA and supporting ads | reddit-case-057: adidas launches X Speedportal soccer cleat with Reddit placements and themed creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-079",
+        "source_record_id": "reddit-ext-049",
+        "company": "Dove",
+        "campaign_name": "r/eal Reviews",
+        "source_url": "https://www.madfestlondon.com/amplified/articles/dove-reddit-reviews-cannes-lions/",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-143: Dove turns 50 unedited Reddit reviews into its r/eal Reviews campaign",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-082",
+        "source_record_id": "reddit-ext-052",
+        "company": "Nudge Security",
+        "campaign_name": "Organic Reddit Pro programme",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-083",
+        "source_record_id": "reddit-ext-053",
+        "company": "ThreatLocker",
+        "campaign_name": "Expert AMA for B2B buyers",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-084",
+        "source_record_id": "reddit-ext-054",
+        "company": "Wise",
+        "campaign_name": "CEO AMA around Nasdaq listing",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-037: Wise uses Reddit Max and app-event optimization to scale installs | reddit-case-041: Wise turns its Nasdaq debut into a Reddit AMA",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-085",
+        "source_record_id": "reddit-ext-055",
+        "company": "Otter.ai",
+        "campaign_name": "Reddit ads incrementality measurement",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-027: Otter.ai measures incremental Reddit conversions and reallocates budget",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-086",
+        "source_record_id": "reddit-ext-056",
+        "company": "Under 5'10",
+        "campaign_name": "Dynamic catalog ads",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-065: Under 5’10 syncs its Shopify catalog to Reddit Dynamic Product Ads",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-087",
+        "source_record_id": "reddit-ext-057",
+        "company": "Back Market",
+        "campaign_name": "Product ads tested with Conversion Lift",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-049: Back Market targets New York City with humorous Reddit creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-088",
+        "source_record_id": "reddit-ext-058",
+        "company": "Fitness First",
+        "campaign_name": "Automated campaigns and peak-season takeover",
+        "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-089",
+        "source_record_id": "reddit-ext-059",
+        "company": "Walmart",
+        "campaign_name": "Who Knew?",
+        "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-090",
+        "source_record_id": "reddit-ext-060",
+        "company": "Jack Daniel's",
+        "campaign_name": "Holiday keyword and community targeting",
+        "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-051: Jack Daniel’s drives incremental holiday sales with Reddit targeting",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-091",
+        "source_record_id": "reddit-ext-061",
+        "company": "Bloomberg",
+        "campaign_name": "Finance community content seeding",
+        "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-092",
+        "source_record_id": "reddit-ext-062",
+        "company": "OREO (Mondelez)",
+        "campaign_name": "OREO x Star Wars fandom takeover",
+        "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-093",
+        "source_record_id": "reddit-ext-063",
+        "company": "OpenPhone",
+        "campaign_name": "Founder's long-run posting for first customers",
+        "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-019: OpenPhone's founder uses Reddit and customer conversations to acquire early customers",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-094",
+        "source_record_id": "reddit-ext-064",
+        "company": "Alexander Chen (1000 Pound Club)",
+        "campaign_name": "Lifting-community launch posts",
+        "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-095",
+        "source_record_id": "reddit-ext-065",
+        "company": "All-Clad",
+        "campaign_name": "Organic cooking content programme (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-021: All-Clad brings factory experts into r/cookware for an AMA",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-096",
+        "source_record_id": "reddit-ext-066",
+        "company": "Undisclosed payments platform",
+        "campaign_name": "AI citation programme (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-097",
+        "source_record_id": "reddit-ext-067",
+        "company": "Undisclosed home furnishings brand",
+        "campaign_name": "One-week organic posting (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-098",
+        "source_record_id": "reddit-ext-068",
+        "company": "Undisclosed fine jewellery brand",
+        "campaign_name": "Referral quality programme (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-099",
+        "source_record_id": "reddit-ext-069",
+        "company": "Undisclosed training-sector brand",
+        "campaign_name": "Early organic campaign (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-100",
+        "source_record_id": "reddit-ext-070",
+        "company": "Undisclosed creator platform",
+        "campaign_name": "Pipeline outreach programme (RECHO)",
+        "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "same_url_records": "6",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-104",
+        "source_record_id": "reddit-ext-074",
+        "company": "Sephora",
+        "campaign_name": "Beauty Directors AMA",
+        "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-105",
+        "source_record_id": "reddit-ext-075",
+        "company": "Beyond Meat",
+        "campaign_name": "CEO Ethan Brown AMA",
+        "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-106",
+        "source_record_id": "reddit-ext-076",
+        "company": "Deutsche Telekom",
+        "campaign_name": "Security and brand officer AMA",
+        "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-107",
+        "source_record_id": "reddit-ext-077",
+        "company": "IBM",
+        "campaign_name": "Senior AI expert AMA",
+        "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-012: IBM hosts an AI expert AMA to build brand awareness",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-108",
+        "source_record_id": "reddit-ext-078",
+        "company": "Samsung UK",
+        "campaign_name": "Galaxy S26 launch AMA",
+        "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-109",
+        "source_record_id": "reddit-ext-079",
+        "company": "SkinCeuticals Canada",
+        "campaign_name": "Dermatologist AMA on skin care by decade",
+        "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-110",
+        "source_record_id": "reddit-ext-080",
+        "company": "Patagonia",
+        "campaign_name": "Splitboarding AMA with a pro rider",
+        "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-111",
+        "source_record_id": "reddit-ext-081",
+        "company": "Samsung Canada",
+        "campaign_name": "Micro RGB TV launch AMA",
+        "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-112",
+        "source_record_id": "reddit-ext-082",
+        "company": "Electronic Arts",
+        "campaign_name": "Battlefront II unlock-cost reply (cautionary)",
+        "source_url": "https://redditandweep.com/case-studies",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-101: EA Battlefield 6 turns player moments into launch creative",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-113",
+        "source_record_id": "reddit-ext-083",
+        "company": "Woody Harrelson (Rampart)",
+        "campaign_name": "Film promo AMA (cautionary)",
+        "source_url": "https://redditandweep.com/case-studies",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-114",
+        "source_record_id": "reddit-ext-084",
+        "company": "Morgan Freeman (Oblivion)",
+        "campaign_name": "Film promo AMA",
+        "source_url": "https://redditandweep.com/case-studies",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-115",
+        "source_record_id": "reddit-ext-085",
+        "company": "Gillette",
+        "campaign_name": "Bear Grylls sponsored AMA",
+        "source_url": "https://redditandweep.com/case-studies",
+        "same_url_records": "4",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-118",
+        "source_record_id": "reddit-ext-088",
+        "company": "Paylocity",
+        "campaign_name": "SMB pipeline campaign, Q4 2025",
+        "source_url": "https://www.octane11.com/insights/insights-paylocity-reddit-case-study/",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-008: Paylocity uses Reddit to reach SMB buyers and measure pipeline influence",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-123",
+        "source_record_id": "reddit-ext-093",
+        "company": "Brooks Running",
+        "campaign_name": "Max campaigns beta",
+        "source_url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-169: The Times doubles conversion rate with Reddit Max campaigns | reddit-case-074: Brooks Running launches Ghost 17 with Reddit Max campaigns",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-126",
+        "source_record_id": "reddit-ext-096",
+        "company": "Undisclosed retail brand (WITHIN)",
+        "campaign_name": "Reddit Collection Ads",
+        "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-128",
+        "source_record_id": "reddit-ext-098",
+        "company": "Liquid I.V.",
+        "campaign_name": "Reddit AMA campaign",
+        "source_url": "https://www.verticality.co/blog/best-reddit-ads-agencies/",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-032: Liquid I.V. tests Reddit product ads and dynamic remarketing | reddit-case-042: Liquid I.V. launches sugar-free hydration with a Reddit AMA",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-130",
+        "source_record_id": "reddit-ext-100",
+        "company": "Undisclosed online learning platform (Growth Marketing Pro)",
+        "campaign_name": "Organic Reddit programme",
+        "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-131",
+        "source_record_id": "reddit-ext-101",
+        "company": "Undisclosed client (Online Optimism)",
+        "campaign_name": "Organic Reddit engagement",
+        "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-132",
+        "source_record_id": "reddit-ext-102",
+        "company": "Bitly",
+        "campaign_name": "Organic Reddit programme with paid pilot (Foundation)",
+        "source_url": "https://www.verticality.co/blog/best-reddit-ads-agencies/",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-001: Bitly uses Reddit community and keyword targeting to acquire new users",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-133",
+        "source_record_id": "reddit-ext-103",
+        "company": "Haworth",
+        "campaign_name": "Sponsored discussion thread on chairs",
+        "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-134",
+        "source_record_id": "reddit-ext-104",
+        "company": "JCPenney",
+        "campaign_name": "Spoiler Ads autumn campaign",
+        "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-036: JCPenney tests Reddit spoiler ads for holiday shopping | reddit-case-068: JCPenney tests 15-second video optimization on Reddit",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-135",
+        "source_record_id": "reddit-ext-105",
+        "company": "OpsLevel",
+        "campaign_name": "Developer-subreddit demo video",
+        "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-136",
+        "source_record_id": "reddit-ext-106",
+        "company": "Caliber Fitness",
+        "campaign_name": "Plain-text ad that seeded r/caliber community",
+        "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-022: Caliber Fitness turns a candid promoted post into a 16,000-member subreddit",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-137",
+        "source_record_id": "reddit-ext-107",
+        "company": "Ad Council",
+        "campaign_name": "COVID-19 vaccine education AMAs",
+        "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-138",
+        "source_record_id": "reddit-ext-108",
+        "company": "Undisclosed indie developer (buzzabout r/gamedev Jan 24 2026)",
+        "campaign_name": "$500 wishlist test with matched credit",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-139",
+        "source_record_id": "reddit-ext-109",
+        "company": "Undisclosed indie developer (buzzabout r/gamedev Sep 24 2025)",
+        "campaign_name": "Wishlist campaign, €3,594",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-140",
+        "source_record_id": "reddit-ext-110",
+        "company": "Undisclosed indie developer (buzzabout r/gamedev Dec 4 2025)",
+        "campaign_name": "Wishlist campaign, $522",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-141",
+        "source_record_id": "reddit-ext-111",
+        "company": "Undisclosed founder (buzzabout r/b2bmarketing Mar 3 2026)",
+        "campaign_name": "30-day B2B SaaS ad test (negative result)",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-142",
+        "source_record_id": "reddit-ext-112",
+        "company": "Undisclosed advertiser (buzzabout r/Entrepreneur Nov 29 2025)",
+        "campaign_name": "$1,000 test (negative result)",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-143",
+        "source_record_id": "reddit-ext-113",
+        "company": "Undisclosed advertiser (buzzabout r/SideProject Aug 12 2025)",
+        "campaign_name": "Video ads for app installs (negative result)",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-144",
+        "source_record_id": "reddit-ext-114",
+        "company": "Undisclosed indie developer (buzzabout r/gamedev Dec 12 2025)",
+        "campaign_name": "€500 wishlist test (negative result)",
+        "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+        "same_url_records": "7",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-145",
+        "source_record_id": "reddit-ext-115",
+        "company": "Audi",
+        "campaign_name": "e-tron celebrity video AMAs",
+        "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-146",
+        "source_record_id": "reddit-ext-116",
+        "company": "Dos Toros Taqueria",
+        "campaign_name": "Geo-targeted new-store promoted posts",
+        "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-147",
+        "source_record_id": "reddit-ext-117",
+        "company": "The Washington Post",
+        "campaign_name": "Publisher account participation",
+        "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-148",
+        "source_record_id": "reddit-ext-118",
+        "company": "Novo Nordisk",
+        "campaign_name": "It's Bigger Than Me obesity AMA",
+        "source_url": "https://shortyawards.com/15th/its-bigger-than-me-a-reddit-ask-me-anything-campaign",
+        "same_url_records": "1",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-016: Novo Nordisk uses a physician AMA to discuss weight and health",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-151",
+        "source_record_id": "reddit-ext-121",
+        "company": "Philadelphia Cream Cheese",
+        "campaign_name": "Chivelord activation",
+        "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-152",
+        "source_record_id": "reddit-ext-122",
+        "company": "United Airlines",
+        "campaign_name": "Lost Pokemon binder response",
+        "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+        "same_url_records": "2",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "reddit-case-190: United turned a lost Pokémon card story into an authentic Reddit campaign",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-154",
+        "source_record_id": "reddit-ext-124",
+        "company": "Undisclosed print-on-demand platform (Undecided Agency)",
+        "campaign_name": "Cost-per-signup rebuild",
+        "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-155",
+        "source_record_id": "reddit-ext-125",
+        "company": "Undisclosed app (Undecided Agency)",
+        "campaign_name": "$3,660 app-install campaign",
+        "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      },
+      {
+        "case_study_id": "reddit-v21-156",
+        "source_record_id": "reddit-ext-126",
+        "company": "Undisclosed advertiser (Undecided Agency Max test)",
+        "campaign_name": "Reddit Max scaling test",
+        "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+        "same_url_records": "3",
+        "same_company_campaign_records": "1",
+        "legacy_candidates": "",
+        "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+      }
+    ]
+  },
+  "files_read": [
+    "records/*.json",
+    "master.jsonl",
+    "manifest.json",
+    "audit-report.md",
+    "campaign-dedup-review.csv"
+  ],
+  "files_created": [
+    "recovery_queue.json",
+    "recovery_queue.csv",
+    "recovery_plan.md",
+    "source_recovery_status.json"
+  ]
+}
+
