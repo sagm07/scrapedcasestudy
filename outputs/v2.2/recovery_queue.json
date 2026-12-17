@@ -1,0 +1,2846 @@
+[
+  {
+    "priority_rank": 1,
+    "priority_score": 61,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 10,
+      "reddit_role": 0,
+      "measurable_outcomes": 5,
+      "original_source_availability": 4,
+      "gtm_usefulness": 7
+    },
+    "case_study_id": "reddit-v21-015",
+    "company": "Which? (agency: Brainlabs)",
+    "campaign": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+    "title": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+    "supporting_content_source_url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+    "additional_source_urls": [
+      "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "agency_case_study",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "return on investment",
+        "value": 7.8,
+        "unit": "GBP per GBP 1 spent",
+        "comparison": "paid portfolio average £2.40; brand paid search £9.30; non-brand search £1.86",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "time on site",
+        "value": 1.6,
+        "unit": "x",
+        "comparison": "visitors from other social platforms",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "aided brand awareness lift (Category Takeovers)",
+        "value": 5.4,
+        "unit": "points",
+        "comparison": "page compares this with broad interest targeting",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "awareness lift ('Mortgage Rates' content)",
+        "value": 12.4,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ad awareness lift (Free Form Ads)",
+        "value": 11.5,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "click-through rate rank in media mix",
+        "value": 1,
+        "unit": "rank",
+        "source_reference": "evidence:reddit-v21-015-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "reported_outcomes",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Keep Which? top of mind, reach consumers looking for authentic experiences, deliver measurable return and position Which? as a consumer advocate",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-142: Which? and Brainlabs generate £7.80 ROI per pound on Reddit",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+        "published": null,
+        "excerpt": "For every £1 spent on Reddit, Which? generated £7.80.",
+        "source_reference": "evidence:reddit-v21-015-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-041",
+      "evidence_references": [
+        "evidence:reddit-v21-015-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 2,
+    "priority_score": 53,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 7,
+      "reddit_role": 0,
+      "measurable_outcomes": 5,
+      "original_source_availability": 4,
+      "gtm_usefulness": 6
+    },
+    "case_study_id": "reddit-v21-005",
+    "company": "Samsung",
+    "campaign": "Samsung Switchers Anonymous",
+    "title": "Samsung Switchers Anonymous",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+    "supporting_content_source_url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+    "additional_source_urls": [
+      "https://shortyawards.com/17th/samsung-switchers-anonymous"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "award_entry_submitted_by_reddit",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "brand_favorability_lift_phase_1",
+        "value": 14.7,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase_intent_lift_phase_1",
+        "value": 11.6,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "brand_favorability_lift_follow_up",
+        "value": 10.1,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase_intent_lift_follow_up",
+        "value": 10.2,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase_intent_lift_apple_users",
+        "value": 9,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "view_through_rate",
+        "value": 1.44,
+        "unit": "x",
+        "comparison": "Reddit platform average",
+        "source_reference": "evidence:reddit-v21-005-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddit_strategy",
+      "subreddits",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Raise Foldables awareness and purchase intent among undecided and Apple users",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-094: Samsung uses Switchers Anonymous to promote Galaxy Z Fold devices",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+        "published": null,
+        "excerpt": "allowed people to talk about switching to Samsung without judgement",
+        "source_reference": "evidence:reddit-v21-005-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-009",
+      "evidence_references": [
+        "evidence:reddit-v21-005-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 3,
+    "priority_score": 53,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 8,
+      "reddit_role": 0,
+      "measurable_outcomes": 5,
+      "original_source_availability": 4,
+      "gtm_usefulness": 5
+    },
+    "case_study_id": "reddit-v21-014",
+    "company": "Ad Council (Love, Your Mind)",
+    "campaign": "Love, Your Mind Bot",
+    "title": "Love, Your Mind Bot",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2",
+    "supporting_content_source_url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+    "additional_source_urls": [
+      "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "award_entry_submitted_by_reddit",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "upvote_rate",
+        "value": 88,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-014-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "shares",
+        "value": 6500,
+        "unit": "count",
+        "source_reference": "evidence:reddit-v21-014-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "average_time_on_post",
+        "value": 42,
+        "unit": "seconds",
+        "comparison": "2.5x benchmark",
+        "source_reference": "evidence:reddit-v21-014-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "bot_traffic_conversion_rate",
+        "value": 27,
+        "unit": "percent",
+        "comparison": "7% site average",
+        "source_reference": "evidence:reddit-v21-014-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "aided_awareness_lift",
+        "value": 1.6,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-014-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "execution_steps",
+      "key_learnings",
+      "reported_outcomes",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Raise mental health awareness and reduce stigma, especially in AAPI communities",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-129: Ad Council’s Love, Your Mind uses interactive Reddit ads",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+        "published": null,
+        "excerpt": "chatbot sparks engagement and fosters a safe space",
+        "source_reference": "evidence:reddit-v21-014-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-038",
+      "evidence_references": [
+        "evidence:reddit-v21-014-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 4,
+    "priority_score": 51,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 9,
+      "reddit_role": 0,
+      "measurable_outcomes": 2,
+      "original_source_availability": 4,
+      "gtm_usefulness": 6
+    },
+    "case_study_id": "reddit-v21-002",
+    "company": "Maybelline",
+    "campaign": "Campaign not named in export",
+    "title": "Maybelline",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/maybelline",
+    "supporting_content_source_url": "https://www.glossy.co/beauty/maybelline-dived-deeper-into-reddit-to-promote-its-superstay-powder-foundation/",
+    "additional_source_urls": [
+      "https://www.glossy.co/beauty/maybelline-dived-deeper-into-reddit-to-promote-its-superstay-powder-foundation/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "aided_awareness_lift",
+        "value": 8.6,
+        "unit": "points",
+        "comparison": "2x Kantar benchmark",
+        "source_reference": "evidence:reddit-v21-002-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase_intent_lift",
+        "value": 16.8,
+        "unit": "points",
+        "comparison": "8.4x Kantar benchmark",
+        "source_reference": "evidence:reddit-v21-002-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "attribution_method",
+      "reported_outcomes",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Drive awareness, product trials and purchases of SuperStay Powder Foundation",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-091: Maybelline launches SuperStay Powder Foundation with Reddit ads",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.glossy.co/beauty/maybelline-dived-deeper-into-reddit-to-promote-its-superstay-powder-foundation/",
+        "published": "2023-10-06",
+        "excerpt": "drive awareness, product trials and purchases",
+        "source_reference": "evidence:reddit-v21-002-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-006",
+      "evidence_references": [
+        "evidence:reddit-v21-002-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 5,
+    "priority_score": 47,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 7,
+      "reddit_role": 0,
+      "measurable_outcomes": 2,
+      "original_source_availability": 4,
+      "gtm_usefulness": 6
+    },
+    "case_study_id": "reddit-v21-026",
+    "company": "Ethnotek",
+    "campaign": "Ethnotek: Dynamic Product Ads retargeting via Shopify integration",
+    "title": "Ethnotek: Dynamic Product Ads retargeting via Shopify integration",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/ethnotek",
+    "supporting_content_source_url": "https://ppc.land/reddit-makes-shopify-integration-global-as-emea-retail-data-shows-7x-roas/",
+    "additional_source_urls": [
+      "https://ppc.land/reddit-makes-shopify-integration-global-as-emea-retail-data-shows-7x-roas/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press_restatement_of_reddit_case_study",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "return on ad spend",
+        "value": 4,
+        "unit": "x",
+        "comparison": "standard conversion campaigns",
+        "source_reference": "evidence:reddit-v21-026-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per acquisition",
+        "value": 40,
+        "unit": "percent lower",
+        "comparison": "brand's benchmark",
+        "source_reference": "evidence:reddit-v21-026-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddit_strategy",
+      "subreddits",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Reach a wider audience and grow online sales",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-202: Reddit DPA with Shopify integration drives 4X ROAS for Ethnotek",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://ppc.land/reddit-makes-shopify-integration-global-as-emea-retail-data-shows-7x-roas/",
+        "published": null,
+        "excerpt": "cost per acquisition 40% below their benchmark",
+        "source_reference": "evidence:reddit-v21-026-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-076",
+      "evidence_references": [
+        "evidence:reddit-v21-026-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 6,
+    "priority_score": 45,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 7,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-020",
+    "company": "Premier Boxing Champions",
+    "campaign": "Premier Boxing Champions: Reddit Reminder Ads for live fights on Amazon Prime",
+    "title": "Premier Boxing Champions: Reddit Reminder Ads for live fights on Amazon Prime",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/premier-boxing-champions",
+    "supporting_content_source_url": "https://www.exverus.com/post/pbc-s-reddit-reminder-ad-campaign-tripled-meta-s-ctr-lift",
+    "additional_source_urls": [
+      "https://www.exverus.com/post/pbc-s-reddit-reminder-ad-campaign-tripled-meta-s-ctr-lift"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "agency_case_study",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "click-through rate",
+        "value": 3.1,
+        "unit": "x",
+        "comparison": "Meta",
+        "source_reference": "evidence:reddit-v21-020-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "click-through rate increase",
+        "value": 61,
+        "unit": "percent",
+        "comparison": "PBC's own previous benchmarks",
+        "source_reference": "evidence:reddit-v21-020-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per reminder",
+        "value": 25,
+        "unit": "percent lower",
+        "comparison": "average",
+        "source_reference": "evidence:reddit-v21-020-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Drive audiences to time-sensitive live fights",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-166: Premier Boxing Champions drives event reminders with Reddit Reminder Ads",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.exverus.com/post/pbc-s-reddit-reminder-ad-campaign-tripled-meta-s-ctr-lift",
+        "published": null,
+        "excerpt": "a 3.1x higher CTR than Meta",
+        "source_reference": "evidence:reddit-v21-020-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-052",
+      "evidence_references": [
+        "evidence:reddit-v21-020-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 7,
+    "priority_score": 45,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 6,
+      "reddit_role": 0,
+      "measurable_outcomes": 4,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-028",
+    "company": "Kia",
+    "campaign": "Kia Tasman (Australia)",
+    "title": "Kia Tasman (Australia)",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/kia",
+    "supporting_content_source_url": "https://www.mediaweek.com.au/how-kia-cracked-reddit-inside-the-tasman-campaign-that-delivered-standout-results/",
+    "additional_source_urls": [
+      "https://www.mediaweek.com.au/how-kia-cracked-reddit-inside-the-tasman-campaign-that-delivered-standout-results/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press_brand_interview",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "time_spent",
+        "value": 480,
+        "unit": "percent higher",
+        "comparison": "vs benchmark",
+        "source_reference": "evidence:reddit-v21-028-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ad_awareness_lift",
+        "value": 8,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-028-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "aided_awareness_lift_auction",
+        "value": 6,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-028-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ad_awareness_lift_takeover",
+        "value": 5.6,
+        "unit": "points",
+        "source_reference": "evidence:reddit-v21-028-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddit_strategy",
+      "subreddits",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Promote the new Tasman and shift consideration",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-208: Free-form drives brand lift for KIA",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.mediaweek.com.au/how-kia-cracked-reddit-inside-the-tasman-campaign-that-delivered-standout-results/",
+        "published": null,
+        "excerpt": "Reddit really excelled for us in the mid-funnel",
+        "source_reference": "evidence:reddit-v21-028-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-081",
+      "evidence_references": [
+        "evidence:reddit-v21-028-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 8,
+    "priority_score": 45,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 5,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-150",
+    "company": "Verity (Improve the News Foundation)",
+    "campaign": "2024 Reddit presence",
+    "title": "2024 Reddit presence",
+    "original_source_url": "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "Reddit views",
+        "value": "11.7 million",
+        "source_reference": "evidence:reddit-v21-150-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvotes",
+        "value": "46.9K",
+        "source_reference": "evidence:reddit-v21-150-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "comments",
+        "value": "20.6K",
+        "source_reference": "evidence:reddit-v21-150-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "shares",
+        "value": "5.5K",
+        "source_reference": "evidence:reddit-v21-150-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "website views from Reddit",
+        "value": "33.7K",
+        "source_reference": "evidence:reddit-v21-150-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Reach views and drive site traffic",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1",
+        "published": null,
+        "excerpt": "2024, we achieved:  11.7 million Reddit views 46.9K Reddit upvotes 20.6K Reddit comments 5.5K",
+        "source_reference": "evidence:reddit-v21-150-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-120",
+      "evidence_references": [
+        "evidence:reddit-v21-150-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 9,
+    "priority_score": 44,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-116",
+    "company": "Laysara: Summit Kingdom",
+    "campaign": "Single r/gaming trailer post",
+    "title": "Single r/gaming trailer post",
+    "original_source_url": "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/"
+    ],
+    "source_type": "first_person_or_marketing_blog",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "views",
+        "value": "3.2 Million",
+        "source_reference": "evidence:reddit-v21-116-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvotes",
+        "value": "73,000",
+        "source_reference": "evidence:reddit-v21-116-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "wishlists",
+        "value": "over 11,000 in less than 24 hours",
+        "source_reference": "evidence:reddit-v21-116-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (first_person_or_marketing_blog; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Build Steam wishlists",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/",
+        "published": null,
+        "excerpt": "3.2 Million Views,  73,000 upvotes, and over 11,000 wishlists in less than 24 hours.",
+        "source_reference": "evidence:reddit-v21-116-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-086",
+      "evidence_references": [
+        "evidence:reddit-v21-116-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 10,
+    "priority_score": 44,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-121",
+    "company": "Undisclosed solo developer (turn-based roguelike)",
+    "campaign": "Holiday-season wishlist test, $925 spend",
+    "title": "Holiday-season wishlist test, $925 spend",
+    "original_source_url": "https://medium.com/kolektif-gamedev/how-i-spend-1000-on-reddit-ads-f855662729a5",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://medium.com/kolektif-gamedev/how-i-spend-1000-on-reddit-ads-f855662729a5"
+    ],
+    "source_type": "first_person_or_marketing_blog",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "spend",
+        "value": "$925",
+        "source_reference": "evidence:reddit-v21-121-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "wishlists",
+        "value": "600",
+        "source_reference": "evidence:reddit-v21-121-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per wishlist",
+        "value": "$1.5",
+        "source_reference": "evidence:reddit-v21-121-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (first_person_or_marketing_blog; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Gain Steam wishlists",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://medium.com/kolektif-gamedev/how-i-spend-1000-on-reddit-ads-f855662729a5",
+        "published": null,
+        "excerpt": "Spending $925 and getting 600 wishlists puts me at ~$1.5 per wishlist.",
+        "source_reference": "evidence:reddit-v21-121-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-091",
+      "evidence_references": [
+        "evidence:reddit-v21-121-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 11,
+    "priority_score": 44,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-153",
+    "company": "Song of Iron",
+    "campaign": "Announcement and anniversary Reddit posts",
+    "title": "Announcement and anniversary Reddit posts",
+    "original_source_url": "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/"
+    ],
+    "source_type": "first_person_or_marketing_blog",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "upvotes",
+        "value": "135,000",
+        "source_reference": "evidence:reddit-v21-153-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "wishlists within 7 days",
+        "value": "13,000",
+        "source_reference": "evidence:reddit-v21-153-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "anniversary post wishlists",
+        "value": "8,500",
+        "source_reference": "evidence:reddit-v21-153-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (first_person_or_marketing_blog; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Gain Steam wishlists",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/",
+        "published": null,
+        "excerpt": "The post earned  135,000 upvotes and netted the game more than 13,000 wishlists within",
+        "source_reference": "evidence:reddit-v21-153-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-123",
+      "evidence_references": [
+        "evidence:reddit-v21-153-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 12,
+    "priority_score": 43,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 5,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 5
+    },
+    "case_study_id": "reddit-v21-001",
+    "company": "Noosa Yoghurt",
+    "campaign": "Campaign not named in export",
+    "title": "Noosa Yoghurt",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/noosa-yoghurt",
+    "supporting_content_source_url": "https://www.searchenginejournal.com/why-every-marketer-should-be-on-reddit/262239/",
+    "additional_source_urls": [
+      "https://www.searchenginejournal.com/why-every-marketer-should-be-on-reddit/262239/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press (figures conflict with a second post, see conflicts)",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "brand_recall_lift",
+        "value": 49,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-001-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "brand_favorability_lift",
+        "value": 30,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-001-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase_intent_lift",
+        "value": 39,
+        "unit": "percent",
+        "comparison": "15x typical food-vertical lift",
+        "source_reference": "evidence:reddit-v21-001-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [
+      {
+        "url": "https://www.linkedin.com/posts/mariekare_reddit-presents-meet-your-maker-episode-activity-6907779335755825152-XGzF",
+        "note": "Gives brand recall lift 119% and purchase intent lift 44%, not 49% and 39%. Confirm before using either."
+      }
+    ],
+    "missing_information": [
+      "campaign_objective",
+      "subreddit_strategy",
+      "subreddits",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "tools_used",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; a supporting article/source URL is already identified for retrieval; conflicting claims require resolution before downstream use",
+    "exact_information_to_verify": [
+      "Identify the documented campaign objective, if stated.",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-088: Noosa uses a flavor poll to promote lunchbox yogurt choices",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.searchenginejournal.com/why-every-marketer-should-be-on-reddit/262239/",
+        "published": "2024-06-01",
+        "excerpt": "published a Promoted Post that showcased the results",
+        "source_reference": "evidence:reddit-v21-001-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-003",
+      "evidence_references": [
+        "evidence:reddit-v21-001-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 13,
+    "priority_score": 43,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 6,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-003",
+    "company": "Mitsubishi",
+    "campaign": "2022 Outlander launch",
+    "title": "2022 Outlander launch",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+    "supporting_content_source_url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+    "additional_source_urls": [
+      "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "new_visitor_share_of_reddit_traffic",
+        "value": 99,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-003-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "unduplicated_audience",
+        "value": "20-50",
+        "unit": "percent",
+        "comparison": "vs other social platforms",
+        "source_reference": "evidence:reddit-v21-003-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "reach_per_dollar",
+        "value": 62,
+        "unit": "percent higher",
+        "comparison": "vs other social channels",
+        "source_reference": "evidence:reddit-v21-003-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddit_strategy",
+      "subreddits",
+      "execution_steps",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Raise awareness and brand affinity and reach new audiences",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-092: Mitsubishi answers Canadian EV questions to promote the Outlander PHEV",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+        "published": "2021-11-11",
+        "excerpt": "audiences that we struggle to reach on other platforms",
+        "source_reference": "evidence:reddit-v21-003-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-007",
+      "evidence_references": [
+        "evidence:reddit-v21-003-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 14,
+    "priority_score": 43,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 5,
+      "reddit_role": 0,
+      "measurable_outcomes": 4,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-030",
+    "company": "Rabobank",
+    "campaign": "Rabobank: 'Onze Bank'",
+    "title": "Rabobank: 'Onze Bank'",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+    "supporting_content_source_url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+    "additional_source_urls": [
+      "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "reddit_placed_advertorial",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "ad awareness",
+        "value": 4,
+        "unit": "x",
+        "comparison": "benchmark",
+        "source_reference": "evidence:reddit-v21-030-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "message association increase ('Onze Bank')",
+        "value": 4.7,
+        "unit": "percent (as written)",
+        "source_reference": "evidence:reddit-v21-030-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ad awareness increase from Takeover",
+        "value": 11,
+        "unit": "percent (as written)",
+        "source_reference": "evidence:reddit-v21-030-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "unique redditors reached in the Netherlands",
+        "value": 1200000,
+        "unit": "users",
+        "source_reference": "evidence:reddit-v21-030-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "creative_strategy",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Promote Rabobank's cooperative identity and the 'Onze Bank' message",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-225: Reddit Ads placement types and strong creative brand messaging drive key brand metrics for Rabobank.",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+        "published": null,
+        "excerpt": "4 keer meer ad awareness dan de benchmark",
+        "source_reference": "evidence:reddit-v21-030-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-096",
+      "evidence_references": [
+        "evidence:reddit-v21-030-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 15,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 5,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-021",
+    "company": "Sony Pictures Entertainment",
+    "campaign": "Spider-Man: Across the Spider-Verse (Germany)",
+    "title": "Spider-Man: Across the Spider-Verse (Germany)",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment",
+    "supporting_content_source_url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+    "additional_source_urls": [
+      "https://searchenginejournal.com/why-every-marketer-reddit/515667"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "trade_press_restatement",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "ctr",
+        "value": 344,
+        "unit": "percent higher",
+        "comparison": "vs standard paid media",
+        "source_reference": "evidence:reddit-v21-021-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvotes",
+        "value": 831,
+        "unit": "count",
+        "source_reference": "evidence:reddit-v21-021-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "impressions",
+        "value": 618000,
+        "unit": "count",
+        "source_reference": "evidence:reddit-v21-021-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "creative_strategy",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Build excitement for the German release",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-167: Sony Pictures uses Reddit ads for full-funnel lift across its 2026 theatrical slate",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+        "published": null,
+        "excerpt": "combined organic and promoted content",
+        "source_reference": "evidence:reddit-v21-021-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-053",
+      "evidence_references": [
+        "evidence:reddit-v21-021-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 16,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 1,
+      "campaign_specific_detail": 7,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 5
+    },
+    "case_study_id": "reddit-v21-029",
+    "company": "New Balance",
+    "campaign": "New Balance Fresh Foam UK launch",
+    "title": "New Balance Fresh Foam UK launch",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+    "supporting_content_source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+    "additional_source_urls": [
+      "https://influencermarketinghub.com/reddit-campaigns/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "low",
+    "source_confidence_note": "low: secondary restatement, links suggest AI-assisted writing",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "ad_awareness_lift",
+        "value": 52,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-029-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ad_awareness_lift_takeover",
+        "value": 91,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-029-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "action_intent_lift_conversation",
+        "value": 22,
+        "unit": "percent",
+        "source_reference": "evidence:reddit-v21-029-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddit_strategy",
+      "subreddits",
+      "execution_steps",
+      "key_learnings",
+      "reported_outcomes",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Promote an inclusive running culture around the Fresh Foam launch",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-213: How New Balance found their stride with Reddit’s running communities.",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "published": "updated 2026-07-07",
+        "excerpt": "running and fitness communities",
+        "source_reference": "evidence:reddit-v21-029-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-085",
+      "evidence_references": [
+        "evidence:reddit-v21-029-01"
+      ],
+      "raw_export_source_confidence": "low",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 17,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-032",
+    "company": "WWE",
+    "campaign": "Design a WrestleMania Poster surprise AMA giveaway",
+    "title": "Design a WrestleMania Poster surprise AMA giveaway",
+    "original_source_url": "https://shortyawards.com/12th/best-use-of-reddit-in-social-media-wwe",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/12th/best-use-of-reddit-in-social-media-wwe"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "engagements",
+        "value": "12,000+",
+        "source_reference": "evidence:reddit-v21-032-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "AMA upvotes",
+        "value": "3,200+",
+        "source_reference": "evidence:reddit-v21-032-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "AMA comments",
+        "value": "1,400",
+        "source_reference": "evidence:reddit-v21-032-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Reddit-specific activation for WrestleMania 35",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/12th/best-use-of-reddit-in-social-media-wwe",
+        "published": null,
+        "excerpt": "totaled more than  12,000 engagements across Reddit and fostered strong community spirit on the",
+        "source_reference": "evidence:reddit-v21-032-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-002",
+      "evidence_references": [
+        "evidence:reddit-v21-032-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 18,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-033",
+    "company": "LEGO",
+    "campaign": "Reddit Secret Santa holiday partnership",
+    "title": "Reddit Secret Santa holiday partnership",
+    "original_source_url": "https://shortyawards.com/11th/how-lego-partnered-with-reddit-to-bring-joy-to-the-holidays",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/11th/how-lego-partnered-with-reddit-to-bring-joy-to-the-holidays"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "brand mention lift",
+        "value": "48%",
+        "source_reference": "evidence:reddit-v21-033-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvotes on re-gifter posts",
+        "value": "49k+",
+        "source_reference": "evidence:reddit-v21-033-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "brand-positive comments",
+        "value": "850+",
+        "source_reference": "evidence:reddit-v21-033-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Connect with busy holiday shoppers",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/11th/how-lego-partnered-with-reddit-to-bring-joy-to-the-holidays",
+        "published": null,
+        "excerpt": "analysis showed a  48% increase in LEGO mentions post campaign launch Earned LEGO Love.",
+        "source_reference": "evidence:reddit-v21-033-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-003",
+      "evidence_references": [
+        "evidence:reddit-v21-033-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 19,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-041",
+    "company": "M1 Finance",
+    "campaign": "To the Moon community takeover",
+    "title": "To the Moon community takeover",
+    "original_source_url": "https://shortyawards.com/13th/tinuiti-and-m1-finance",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/13th/tinuiti-and-m1-finance"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "impressions",
+        "value": "3.1M in five days",
+        "source_reference": "evidence:reddit-v21-041-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "click-through rate",
+        "value": "0.32%",
+        "source_reference": "evidence:reddit-v21-041-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "account creation volume",
+        "value": "97% stronger than in-feed",
+        "source_reference": "evidence:reddit-v21-041-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [
+      "Verticality, citing Tinuiti, gives 4.8 million impressions and 9.5K clicks; this award entry gives 3.1M impressions in five days. The periods may differ."
+    ],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; conflicting claims require resolution before downstream use",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Maximise reach and lower CPMs with new audiences",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/13th/tinuiti-and-m1-finance",
+        "published": null,
+        "excerpt": "success that captured  3.1M impressions over five days, which is 21% higher compared to",
+        "source_reference": "evidence:reddit-v21-041-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-011",
+      "evidence_references": [
+        "evidence:reddit-v21-041-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 20,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-075",
+    "company": "adidas",
+    "campaign": "Hailey Van Lith AMA",
+    "title": "Hailey Van Lith AMA",
+    "original_source_url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "viewable impressions",
+        "value": "252K",
+        "source_reference": "evidence:reddit-v21-075-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvote rate",
+        "value": "98.3%",
+        "source_reference": "evidence:reddit-v21-075-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "post shares",
+        "value": "977",
+        "source_reference": "evidence:reddit-v21-075-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: A candid athlete conversation for women’s basketball fans",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-013: adidas launches its 4DFWD running shoe with an AMA and supporting ads | reddit-case-057: adidas launches X Speedportal soccer cleat with Reddit placements and themed creative",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+        "published": null,
+        "excerpt": "viewable impressions a  98.3% upvote rate, 977 individual shares of the AMA post From",
+        "source_reference": "evidence:reddit-v21-075-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-045",
+      "evidence_references": [
+        "evidence:reddit-v21-075-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 21,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-077",
+    "company": "USA Network",
+    "campaign": "The Fall of Sam Axe AMA",
+    "title": "The Fall of Sam Axe AMA",
+    "original_source_url": "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "comments in 24 hours",
+        "value": "4,500+",
+        "source_reference": "evidence:reddit-v21-077-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "submission score",
+        "value": "2,835",
+        "source_reference": "evidence:reddit-v21-077-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "site hits",
+        "value": "nearly 50K",
+        "source_reference": "evidence:reddit-v21-077-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Build buzz for a TV film",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything",
+        "published": null,
+        "excerpt": "hours, more than  4,500 people had commented on the post, earning a Reddit submission",
+        "source_reference": "evidence:reddit-v21-077-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-047",
+      "evidence_references": [
+        "evidence:reddit-v21-077-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 22,
+    "priority_score": 41,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 2,
+      "reddit_role": 5,
+      "measurable_outcomes": 5,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-135",
+    "company": "OpsLevel",
+    "campaign": "Developer-subreddit demo video",
+    "title": "Developer-subreddit demo video",
+    "original_source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "full video views",
+        "value": "172",
+        "source_reference": "evidence:reddit-v21-135-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "spend",
+        "value": "$110",
+        "source_reference": "evidence:reddit-v21-135-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per view",
+        "value": "$0.64",
+        "source_reference": "evidence:reddit-v21-135-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "booked demos",
+        "value": "3",
+        "source_reference": "evidence:reddit-v21-135-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per lead",
+        "value": "$36.67",
+        "source_reference": "evidence:reddit-v21-135-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "subreddit_strategy",
+      "subreddits",
+      "campaign_formats",
+      "execution_steps",
+      "tactics",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Book demos for an internal developer portal",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "3",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "published": null,
+        "excerpt": "the campaign delivered  172 full video views on $110 in spend — a $0.64",
+        "source_reference": "evidence:reddit-v21-135-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-105",
+      "evidence_references": [
+        "evidence:reddit-v21-135-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 23,
+    "priority_score": 40,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 2,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-069",
+    "company": "Rise Vision",
+    "campaign": "InterTeam Reddit Ads overhaul",
+    "title": "InterTeam Reddit Ads overhaul",
+    "original_source_url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas"
+    ],
+    "source_type": "agency_case_study",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "ROAS increase",
+        "value": "6x",
+        "source_reference": "evidence:reddit-v21-069-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per signup",
+        "value": "$185.71 to $68.99",
+        "source_reference": "evidence:reddit-v21-069-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per lead reduction",
+        "value": "77%",
+        "source_reference": "evidence:reddit-v21-069-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "subreddit_strategy",
+      "subreddits",
+      "campaign_formats",
+      "execution_steps",
+      "tactics",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (agency_case_study; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Turn around underperforming Reddit ads",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-132: Rise Vision improves Reddit Ads return through retargeting",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+        "published": null,
+        "excerpt": "Increased their ROAS by 6x Reduced their cost per signup by 63% & cost",
+        "source_reference": "evidence:reddit-v21-069-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-039",
+      "evidence_references": [
+        "evidence:reddit-v21-069-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 24,
+    "priority_score": 40,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 1,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-080",
+    "company": "US Navy",
+    "campaign": "Sub(Reddit) Hunter",
+    "title": "Sub(Reddit) Hunter",
+    "original_source_url": "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign"
+    ],
+    "source_type": "trade_press_or_official_release",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "Cannes Lions",
+        "value": "1 Gold and 1 Silver",
+        "source_reference": "evidence:reddit-v21-080-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (trade_press_or_official_release; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Engage next-generation sailors for submarine roles",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign",
+        "published": null,
+        "excerpt": "receiving both a  Gold Lion and Silver Lion for its innovative “Sub(Reddit) Hunter” campaign.",
+        "source_reference": "evidence:reddit-v21-080-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-050",
+      "evidence_references": [
+        "evidence:reddit-v21-080-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 25,
+    "priority_score": 40,
+    "ranking_components": {
+      "source_credibility": 4,
+      "campaign_specific_detail": 2,
+      "reddit_role": 5,
+      "measurable_outcomes": 3,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-122",
+    "company": "Danchi Days (Melos Han-Tani)",
+    "campaign": "Wishlist ads, Dec 2025 to Apr 2026",
+    "title": "Wishlist ads, Dec 2025 to Apr 2026",
+    "original_source_url": "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was/",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was/"
+    ],
+    "source_type": "first_person_or_marketing_blog",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "spend",
+        "value": "$7,000",
+        "source_reference": "evidence:reddit-v21-122-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "wishlists from ads",
+        "value": "3600-3900",
+        "source_reference": "evidence:reddit-v21-122-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "cost per wishlist",
+        "value": "$1.79-$1.94",
+        "source_reference": "evidence:reddit-v21-122-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "subreddit_strategy",
+      "subreddits",
+      "campaign_formats",
+      "execution_steps",
+      "tactics",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (first_person_or_marketing_blog; medium confidence); medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Gain Steam wishlists",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was/",
+        "published": null,
+        "excerpt": "length: 108 days  Spend: $7,000 Cost per wishlist: $1.79-$1.94 Wishlists (RWLs) from ads: 3600-3900",
+        "source_reference": "evidence:reddit-v21-122-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-092",
+      "evidence_references": [
+        "evidence:reddit-v21-122-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 26,
+    "priority_score": 40,
+    "ranking_components": {
+      "source_credibility": 2,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 4,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-129",
+    "company": "Asurion",
+    "campaign": "Reputation and r/Asurion moderation rebuild",
+    "title": "Reputation and r/Asurion moderation rebuild",
+    "original_source_url": "https://www.onely.com/blog/best-organic-reddit-marketing-agency/",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://www.onely.com/blog/best-organic-reddit-marketing-agency/"
+    ],
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "subreddit growth",
+        "value": "+40%",
+        "source_reference": "evidence:reddit-v21-129-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "positive sentiment",
+        "value": "+94%",
+        "source_reference": "evidence:reddit-v21-129-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "views on one post",
+        "value": "50,000",
+        "source_reference": "evidence:reddit-v21-129-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "upvote ratio",
+        "value": "91.4%",
+        "source_reference": "evidence:reddit-v21-129-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "relatively strong source class (agency_case_study; low confidence); export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Counter misinformation and hijacked accounts",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://www.onely.com/blog/best-organic-reddit-marketing-agency/",
+        "published": null,
+        "excerpt": "Amazon protection plans  passed 50,000 views with 91.4% upvotes, reached positions 1 to 2",
+        "source_reference": "evidence:reddit-v21-129-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-099",
+      "evidence_references": [
+        "evidence:reddit-v21-129-01"
+      ],
+      "raw_export_source_confidence": "low",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 27,
+    "priority_score": 39,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 6,
+      "reddit_role": 0,
+      "measurable_outcomes": 1,
+      "original_source_availability": 4,
+      "gtm_usefulness": 4
+    },
+    "case_study_id": "reddit-v21-008",
+    "company": "Sega",
+    "campaign": "Football Manager 26 (UK)",
+    "title": "Football Manager 26 (UK)",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/sega",
+    "supporting_content_source_url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+    "additional_source_urls": [
+      "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "reddit_executive_interview",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "time_with_freeform_ad",
+        "value": 79,
+        "unit": "seconds",
+        "comparison": "about 174% above Reddit gaming benchmark",
+        "source_reference": "evidence:reddit-v21-008-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "subreddits",
+      "creative_strategy",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Support the global launch, targeting existing and lapsed players",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-102: SEGA uses Reddit free-form ads for Two Point Museum launch",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+        "published": null,
+        "excerpt": "spending an average of 79 seconds with the post",
+        "source_reference": "evidence:reddit-v21-008-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-016",
+      "evidence_references": [
+        "evidence:reddit-v21-008-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 28,
+    "priority_score": 39,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 5,
+      "reddit_role": 0,
+      "measurable_outcomes": 3,
+      "original_source_availability": 4,
+      "gtm_usefulness": 3
+    },
+    "case_study_id": "reddit-v21-022",
+    "company": "Thuisbezorgd.nl",
+    "campaign": "Thuisbezorgd.nl: Max Verstappen campaign",
+    "title": "Thuisbezorgd.nl: Max Verstappen campaign",
+    "original_source_url": "https://www.business.reddit.com/success-stories/advertisers/thuisbezorgd-nl",
+    "supporting_content_source_url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+    "additional_source_urls": [
+      "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden"
+    ],
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "source_confidence_note": "reddit_placed_advertorial",
+    "reddit_role": "unknown_not_extracted",
+    "existing_reported_metrics": [
+      {
+        "metric": "ad awareness lift",
+        "value": 4.6,
+        "unit": "percent (as written)",
+        "source_reference": "evidence:reddit-v21-022-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "brand preference increase, weekly food orderers",
+        "value": 11,
+        "unit": "percent (as written)",
+        "source_reference": "evidence:reddit-v21-022-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "purchase intent increase",
+        "value": 1.5,
+        "unit": "percent (as written)",
+        "source_reference": "evidence:reddit-v21-022-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "campaign_objective",
+      "target_audience",
+      "subreddits",
+      "execution_steps",
+      "tools",
+      "key_learnings",
+      "reported_outcomes",
+      "tools_used",
+      "execution_workflow",
+      "reddit_role (verify channel role from source)"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; a supporting article/source URL is already identified for retrieval",
+    "exact_information_to_verify": [
+      "Identify the documented campaign objective, if stated.",
+      "Verify whether Reddit was primary, one channel among several, or only an element of the campaign.",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": "1",
+      "same_company_campaign_records": "1",
+      "legacy_candidates": "reddit-case-189: Thuisbezorgd.nl used a 50% meal offer to build awareness and preference",
+      "dedup_decision": "Review candidate; preserve until campaign identity is confirmed."
+    },
+    "excerpts": [
+      {
+        "url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+        "published": null,
+        "excerpt": "Takeovers, Promoted Posts en Conversation Ads",
+        "source_reference": "evidence:reddit-v21-022-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-case-064",
+      "evidence_references": [
+        "evidence:reddit-v21-022-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 29,
+    "priority_score": 39,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 4,
+      "reddit_role": 5,
+      "measurable_outcomes": 2,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-038",
+    "company": "Netflix",
+    "campaign": "The Haunting of Hill House: The Backstories",
+    "title": "The Haunting of Hill House: The Backstories",
+    "original_source_url": "https://shortyawards.com/11th/haunting-of-hill-house-the-backstories",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/11th/haunting-of-hill-house-the-backstories"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "upvotes",
+        "value": "1.2K+",
+        "source_reference": "evidence:reddit-v21-038-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "views",
+        "value": "62K",
+        "source_reference": "evidence:reddit-v21-038-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "campaign_formats",
+      "execution_steps",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Promote the series to horror readers",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/11th/haunting-of-hill-house-the-backstories",
+        "published": null,
+        "excerpt": "campaign were the  four original stories posted to r/NoSleep, which have racked up over",
+        "source_reference": "evidence:reddit-v21-038-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-008",
+      "evidence_references": [
+        "evidence:reddit-v21-038-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  },
+  {
+    "priority_rank": 30,
+    "priority_score": 39,
+    "ranking_components": {
+      "source_credibility": 3,
+      "campaign_specific_detail": 2,
+      "reddit_role": 5,
+      "measurable_outcomes": 4,
+      "original_source_availability": 2,
+      "gtm_usefulness": 2
+    },
+    "case_study_id": "reddit-v21-046",
+    "company": "AstraZeneca",
+    "campaign": "LYNPARZA healthcare provider Reddit takeovers",
+    "title": "LYNPARZA healthcare provider Reddit takeovers",
+    "original_source_url": "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation",
+    "supporting_content_source_url": null,
+    "additional_source_urls": [
+      "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation"
+    ],
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "source_confidence_note": null,
+    "reddit_role": "primary",
+    "existing_reported_metrics": [
+      {
+        "metric": "ovarian takeover impressions",
+        "value": "1.58M",
+        "source_reference": "evidence:reddit-v21-046-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "ovarian CTR",
+        "value": "0.25%",
+        "source_reference": "evidence:reddit-v21-046-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "breast takeover impressions",
+        "value": "1.77M",
+        "source_reference": "evidence:reddit-v21-046-01",
+        "independently_verified": false
+      },
+      {
+        "metric": "breast CTR",
+        "value": "0.24%",
+        "source_reference": "evidence:reddit-v21-046-01",
+        "independently_verified": false
+      }
+    ],
+    "known_conflicts": [],
+    "missing_information": [
+      "target_audience",
+      "subreddit_strategy",
+      "subreddits",
+      "campaign_formats",
+      "execution_steps",
+      "tactics",
+      "tools",
+      "attribution_method",
+      "key_learnings",
+      "reported_outcomes",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow"
+    ],
+    "why_recovery_priority": "medium-confidence candidate with enough evidence to prioritize verification; export contains concrete execution or creative details; source-reported outcome(s) are present and can be checked against originals; objective is stated, enabling campaign-to-GTM mapping",
+    "exact_information_to_verify": [
+      "Confirm stated objective: Reach healthcare providers during key timeframes",
+      "Verify campaign dates, audience/subreddit targeting, ad or organic formats, and execution steps exactly as reported.",
+      "Verify each reported metric, value, unit, comparison/benchmark, measurement period, and attribution method; preserve any conflicting values.",
+      "Check whether named tools, integrations, or measurement methods are documented.",
+      "Confirm whether this is a distinct campaign from same-company and shared-URL records."
+    ],
+    "overlap_review": {
+      "same_source_url_records": null,
+      "same_company_campaign_records": null,
+      "legacy_candidates": "",
+      "dedup_decision": null
+    },
+    "excerpts": [
+      {
+        "url": "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation",
+        "published": null,
+        "excerpt": "4k clicks -  0.25% CTR (108% higher than benchmark) The Breast Takeover resulted in:",
+        "source_reference": "evidence:reddit-v21-046-01"
+      }
+    ],
+    "provenance": {
+      "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+      "raw_export_record_id": "reddit-ext-016",
+      "evidence_references": [
+        "evidence:reddit-v21-046-01"
+      ],
+      "raw_export_source_confidence": "medium",
+      "analytical_inferences": [],
+      "fetched_in_this_audit": false
+    },
+    "qualification_status": "review"
+  }
+]
+
