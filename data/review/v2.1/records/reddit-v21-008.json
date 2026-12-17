@@ -1,0 +1,228 @@
+{
+  "case_study_id": "reddit-v21-008",
+  "source_record_id": "reddit-case-016",
+  "title": "Football Manager 26 (UK)",
+  "company": {
+    "name": "Sega",
+    "stable_id": "company:sega",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:sega::football-manager-26-uk",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Support the global launch, targeting existing and lapsed players",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Existing and lapsed players; football fans",
+  "subreddit_strategy": "Subreddit, keyword and interest targeting; sports category takeovers",
+  "subreddits": [],
+  "campaign_formats": [
+    "Category takeovers",
+    "Promoted posts",
+    "Freeform ads"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Category takeovers",
+    "Promoted posts",
+    "Freeform ads"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Category takeovers",
+    "Promoted posts",
+    "Freeform ads"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "time_with_freeform_ad",
+      "value": 79,
+      "unit": "seconds",
+      "comparison": "about 174% above Reddit gaming benchmark",
+      "source_reference": "evidence:reddit-v21-008-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "reddit_executive_interview",
+  "attribution_method": null,
+  "key_learnings": [
+    "Reddit credits the use of several ad formats rather than one"
+  ],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/sega",
+  "content_source_url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-008-01",
+      "url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+      "published": null,
+      "excerpt": "spending an average of 79 seconds with the post",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-008.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "creative_strategy",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "sega::football-manager-26-uk",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-102",
+        "title": "SEGA uses Reddit free-form ads for Two Point Museum launch",
+        "company": "SEGA",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/sega"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:sega",
+      "type": "company",
+      "name": "Sega",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "id": "campaign:sega::football-manager-26-uk",
+      "type": "campaign",
+      "name": "Football Manager 26 (UK)",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "id": "tactic:category-takeovers",
+      "type": "tactic",
+      "name": "Category takeovers",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "id": "tactic:promoted-posts",
+      "type": "tactic",
+      "name": "Promoted posts",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "id": "tactic:freeform-ads",
+      "type": "tactic",
+      "name": "Freeform ads",
+      "source_reference": "evidence:reddit-v21-008-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:sega",
+      "predicate": "ran",
+      "object": "campaign:sega::football-manager-26-uk",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "subject": "campaign:sega::football-manager-26-uk",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "subject": "campaign:sega::football-manager-26-uk",
+      "predicate": "used",
+      "object": "tactic:category-takeovers",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "subject": "campaign:sega::football-manager-26-uk",
+      "predicate": "used",
+      "object": "tactic:promoted-posts",
+      "source_reference": "evidence:reddit-v21-008-01"
+    },
+    {
+      "subject": "campaign:sega::football-manager-26-uk",
+      "predicate": "used",
+      "object": "tactic:freeform-ads",
+      "source_reference": "evidence:reddit-v21-008-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-016",
+    "evidence_references": [
+      "evidence:reddit-v21-008-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-016",
+    "company_name": "Sega",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/sega",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+    "source_confidence": "medium",
+    "campaign_name": "Football Manager 26 (UK)",
+    "campaign_objective": "Support the global launch, targeting existing and lapsed players",
+    "target_audience": "Existing and lapsed players; football fans",
+    "subreddit_strategy": "Subreddit, keyword and interest targeting; sports category takeovers",
+    "campaign_format": [
+      "Category takeovers",
+      "Promoted posts",
+      "Freeform ads"
+    ],
+    "key_learnings": [
+      "Reddit credits the use of several ad formats rather than one"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "time_with_freeform_ad",
+          "value": 79,
+          "unit": "seconds",
+          "comparison": "about 174% above Reddit gaming benchmark"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+        "excerpt": "spending an average of 79 seconds with the post"
+      }
+    ],
+    "fields_not_found": [
+      "creative_strategy",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "reddit_executive_interview"
+  }
+}
+

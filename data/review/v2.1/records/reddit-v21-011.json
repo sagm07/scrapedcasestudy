@@ -1,0 +1,212 @@
+{
+  "case_study_id": "reddit-v21-011",
+  "source_record_id": "reddit-case-027",
+  "title": "Ongoing Reddit presence (not clearly an ad campaign)",
+  "company": {
+    "name": "Nespresso",
+    "stable_id": "company:nespresso",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Use Reddit to test ideas and gather product insight",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Coffee enthusiasts, Gen Z to 55",
+  "subreddit_strategy": [
+    "r/nespresso"
+  ],
+  "subreddits": [
+    "r/nespresso"
+  ],
+  "campaign_formats": [],
+  "creative_strategy": null,
+  "execution_steps": [
+    "Read community feedback",
+    "Apply it to flavours, products and partnerships"
+  ],
+  "tactics": [
+    "Read community feedback",
+    "Apply it to flavours, products and partnerships",
+    "Targeting r/nespresso"
+  ],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "trade_press_brand_interview",
+  "attribution_method": null,
+  "key_learnings": [
+    "Community requests led Nespresso to make Cafecito de Puerto Rico permanent"
+  ],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso",
+  "content_source_url": "https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-011-01",
+      "url": "https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/",
+      "published": "2023-10-17",
+      "excerpt": "Reddit is a key testing channel for Nespresso.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-011.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "campaign_format",
+    "creative_strategy",
+    "tools_used",
+    "results",
+    "attribution_method"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-114",
+        "title": "Nespresso uses Reddit interest targeting and conversation placements",
+        "company": "Nespresso",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:nespresso",
+      "type": "company",
+      "name": "Nespresso",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "id": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "type": "campaign",
+      "name": "Ongoing Reddit presence (not clearly an ad campaign)",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "id": "tactic:read-community-feedback",
+      "type": "tactic",
+      "name": "Read community feedback",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "id": "tactic:apply-it-to-flavours-products-and-partnerships",
+      "type": "tactic",
+      "name": "Apply it to flavours, products and partnerships",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "id": "tactic:targeting-r-nespresso",
+      "type": "tactic",
+      "name": "Targeting r/nespresso",
+      "source_reference": "evidence:reddit-v21-011-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:nespresso",
+      "predicate": "ran",
+      "object": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "subject": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "subject": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "predicate": "used",
+      "object": "tactic:read-community-feedback",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "subject": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "predicate": "used",
+      "object": "tactic:apply-it-to-flavours-products-and-partnerships",
+      "source_reference": "evidence:reddit-v21-011-01"
+    },
+    {
+      "subject": "campaign:nespresso::ongoing-reddit-presence-not-clearly-an-ad-campaign",
+      "predicate": "used",
+      "object": "tactic:targeting-r-nespresso",
+      "source_reference": "evidence:reddit-v21-011-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-027",
+    "evidence_references": [
+      "evidence:reddit-v21-011-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-027",
+    "company_name": "Nespresso",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/",
+    "source_confidence": "medium",
+    "campaign_name": "Ongoing Reddit presence (not clearly an ad campaign)",
+    "campaign_objective": "Use Reddit to test ideas and gather product insight",
+    "target_audience": "Coffee enthusiasts, Gen Z to 55",
+    "subreddit_strategy": [
+      "r/nespresso"
+    ],
+    "execution_workflow": [
+      "Read community feedback",
+      "Apply it to flavours, products and partnerships"
+    ],
+    "key_learnings": [
+      "Community requests led Nespresso to make Cafecito de Puerto Rico permanent"
+    ],
+    "source_evidence": [
+      {
+        "url": "https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/",
+        "published": "2023-10-17",
+        "excerpt": "Reddit is a key testing channel for Nespresso."
+      }
+    ],
+    "fields_not_found": [
+      "campaign_format",
+      "creative_strategy",
+      "tools_used",
+      "results",
+      "attribution_method"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "trade_press_brand_interview"
+  }
+}
+

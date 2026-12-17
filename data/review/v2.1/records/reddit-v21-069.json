@@ -1,0 +1,189 @@
+{
+  "case_study_id": "reddit-v21-069",
+  "source_record_id": "reddit-ext-039",
+  "title": "InterTeam Reddit Ads overhaul",
+  "company": {
+    "name": "Rise Vision",
+    "stable_id": "company:rise-vision",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:rise-vision::interteam-reddit-ads-overhaul",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Turn around underperforming Reddit ads",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Account audit, funnel restructure and retargeting",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "ROAS increase",
+      "value": "6x",
+      "source_reference": "evidence:reddit-v21-069-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per signup",
+      "value": "$185.71 to $68.99",
+      "source_reference": "evidence:reddit-v21-069-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per lead reduction",
+      "value": "77%",
+      "source_reference": "evidence:reddit-v21-069-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-069-01",
+      "url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+      "published": null,
+      "excerpt": "Increased their ROAS by 6x Reduced their cost per signup by 63% & cost",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-069.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "rise-vision::interteam-reddit-ads-overhaul",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-132",
+        "title": "Rise Vision improves Reddit Ads return through retargeting",
+        "company": "Rise Vision",
+        "source_url": "https://www.interteammarketing.com/case-study/reddit-ads-case-study"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:rise-vision",
+      "type": "company",
+      "name": "Rise Vision",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-069-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-069-01"
+    },
+    {
+      "id": "campaign:rise-vision::interteam-reddit-ads-overhaul",
+      "type": "campaign",
+      "name": "InterTeam Reddit Ads overhaul",
+      "source_reference": "evidence:reddit-v21-069-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:rise-vision",
+      "predicate": "ran",
+      "object": "campaign:rise-vision::interteam-reddit-ads-overhaul",
+      "source_reference": "evidence:reddit-v21-069-01"
+    },
+    {
+      "subject": "campaign:rise-vision::interteam-reddit-ads-overhaul",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-069-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-039",
+    "evidence_references": [
+      "evidence:reddit-v21-069-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-039",
+    "company_name": "Rise Vision",
+    "campaign_name": "InterTeam Reddit Ads overhaul",
+    "source_url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+    "source_type": "agency_case_study",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Turn around underperforming Reddit ads",
+    "creative_strategy": "Account audit, funnel restructure and retargeting",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "ROAS increase",
+          "value": "6x"
+        },
+        {
+          "metric": "cost per signup",
+          "value": "$185.71 to $68.99"
+        },
+        {
+          "metric": "cost per lead reduction",
+          "value": "77%"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+        "excerpt": "Increased their ROAS by 6x Reduced their cost per signup by 63% & cost"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

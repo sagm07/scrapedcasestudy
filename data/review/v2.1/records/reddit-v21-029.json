@@ -1,0 +1,253 @@
+{
+  "case_study_id": "reddit-v21-029",
+  "source_record_id": "reddit-case-085",
+  "title": "New Balance Fresh Foam UK launch",
+  "company": {
+    "name": "New Balance",
+    "stable_id": "company:new-balance",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Promote an inclusive running culture around the Fresh Foam launch",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Running and fitness communities (UK)",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Conversation placements",
+    "Category takeovers",
+    "In-feed video carousels"
+  ],
+  "creative_strategy": "'The only way to run is your way'",
+  "execution_steps": [],
+  "tactics": [
+    "Conversation placements",
+    "Category takeovers",
+    "In-feed video carousels"
+  ],
+  "tools": [
+    "Mediahub (agency)",
+    "Reddit Brand Lift"
+  ],
+  "engagement_method": [
+    "Conversation placements",
+    "Category takeovers",
+    "In-feed video carousels"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ad_awareness_lift",
+      "value": 52,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-029-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "ad_awareness_lift_takeover",
+      "value": 91,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-029-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "action_intent_lift_conversation",
+      "value": 22,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-029-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": "low: secondary restatement, links suggest AI-assisted writing",
+  "attribution_method": "Reddit Brand Lift",
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+  "content_source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-029-01",
+      "url": "https://influencermarketinghub.com/reddit-campaigns/",
+      "published": "updated 2026-07-07",
+      "excerpt": "running and fitness communities",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-029.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "execution_workflow",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "new-balance::new-balance-fresh-foam-uk-launch",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-213",
+        "title": "How New Balance found their stride with Reddit’s running communities.",
+        "company": "New Balance",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:new-balance",
+      "type": "company",
+      "name": "New Balance",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "id": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "type": "campaign",
+      "name": "New Balance Fresh Foam UK launch",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "id": "tactic:conversation-placements",
+      "type": "tactic",
+      "name": "Conversation placements",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "id": "tactic:category-takeovers",
+      "type": "tactic",
+      "name": "Category takeovers",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "id": "tactic:in-feed-video-carousels",
+      "type": "tactic",
+      "name": "In-feed video carousels",
+      "source_reference": "evidence:reddit-v21-029-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:new-balance",
+      "predicate": "ran",
+      "object": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "subject": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "subject": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "predicate": "used",
+      "object": "tactic:conversation-placements",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "subject": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "predicate": "used",
+      "object": "tactic:category-takeovers",
+      "source_reference": "evidence:reddit-v21-029-01"
+    },
+    {
+      "subject": "campaign:new-balance::new-balance-fresh-foam-uk-launch",
+      "predicate": "used",
+      "object": "tactic:in-feed-video-carousels",
+      "source_reference": "evidence:reddit-v21-029-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-085",
+    "evidence_references": [
+      "evidence:reddit-v21-029-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-085",
+    "company_name": "New Balance",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+    "source_confidence": "low",
+    "campaign_name": "New Balance Fresh Foam UK launch",
+    "campaign_objective": "Promote an inclusive running culture around the Fresh Foam launch",
+    "target_audience": "Running and fitness communities (UK)",
+    "campaign_format": [
+      "Conversation placements",
+      "Category takeovers",
+      "In-feed video carousels"
+    ],
+    "creative_strategy": "'The only way to run is your way'",
+    "tools_used": [
+      "Mediahub (agency)",
+      "Reddit Brand Lift"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "ad_awareness_lift",
+          "value": 52,
+          "unit": "percent"
+        },
+        {
+          "metric": "ad_awareness_lift_takeover",
+          "value": 91,
+          "unit": "percent"
+        },
+        {
+          "metric": "action_intent_lift_conversation",
+          "value": 22,
+          "unit": "percent"
+        }
+      ]
+    },
+    "attribution_method": "Reddit Brand Lift",
+    "source_evidence": [
+      {
+        "url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "published": "updated 2026-07-07",
+        "excerpt": "running and fitness communities"
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "execution_workflow",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "low: secondary restatement, links suggest AI-assisted writing"
+  }
+}
+

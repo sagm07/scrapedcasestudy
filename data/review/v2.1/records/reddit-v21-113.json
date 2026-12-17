@@ -1,0 +1,150 @@
+{
+  "case_study_id": "reddit-v21-113",
+  "source_record_id": "reddit-ext-083",
+  "title": "Film promo AMA (cautionary)",
+  "company": {
+    "name": "Woody Harrelson (Rampart)",
+    "stable_id": "company:woody-harrelson-rampart",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:woody-harrelson-rampart::film-promo-ama-cautionary",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Promote the film Rampart",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "AMA that deflected questions back to the film",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://redditandweep.com/case-studies",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-113-01",
+      "url": "https://redditandweep.com/case-studies",
+      "published": null,
+      "excerpt": "Harrelson's promo AMA  collapses after he dodges every question Woody Harrelson / Rampart Harrelson",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-113.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 4 export records; campaign-level distinction needs review."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "woody-harrelson-rampart::film-promo-ama-cautionary",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 4,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:woody-harrelson-rampart",
+      "type": "company",
+      "name": "Woody Harrelson (Rampart)",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-113-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-113-01"
+    },
+    {
+      "id": "campaign:woody-harrelson-rampart::film-promo-ama-cautionary",
+      "type": "campaign",
+      "name": "Film promo AMA (cautionary)",
+      "source_reference": "evidence:reddit-v21-113-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:woody-harrelson-rampart",
+      "predicate": "ran",
+      "object": "campaign:woody-harrelson-rampart::film-promo-ama-cautionary",
+      "source_reference": "evidence:reddit-v21-113-01"
+    },
+    {
+      "subject": "campaign:woody-harrelson-rampart::film-promo-ama-cautionary",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-113-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-083",
+    "evidence_references": [
+      "evidence:reddit-v21-113-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-083",
+    "company_name": "Woody Harrelson (Rampart)",
+    "campaign_name": "Film promo AMA (cautionary)",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Promote the film Rampart",
+    "creative_strategy": "AMA that deflected questions back to the film",
+    "results": {
+      "reported_metrics": []
+    },
+    "source_evidence": [
+      {
+        "url": "https://redditandweep.com/case-studies",
+        "excerpt": "Harrelson's promo AMA  collapses after he dodges every question Woody Harrelson / Rampart Harrelson"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

@@ -1,0 +1,170 @@
+{
+  "case_study_id": "reddit-v21-112",
+  "source_record_id": "reddit-ext-082",
+  "title": "Battlefront II unlock-cost reply (cautionary)",
+  "company": {
+    "name": "Electronic Arts",
+    "stable_id": "company:electronic-arts",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:electronic-arts::battlefront-ii-unlock-cost-reply-cautionary",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Defend in-game progression costs",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Official account replied to community backlash",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "comment score",
+      "value": "about -667,000",
+      "source_reference": "evidence:reddit-v21-112-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://redditandweep.com/case-studies",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-112-01",
+      "url": "https://redditandweep.com/case-studies",
+      "published": null,
+      "excerpt": "making it the  most downvoted comment in Reddit history, and fed a backlash that",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-112.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 4 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "electronic-arts::battlefront-ii-unlock-cost-reply-cautionary",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 4,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-101",
+        "title": "EA Battlefield 6 turns player moments into launch creative",
+        "company": "Electronic Arts",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:electronic-arts",
+      "type": "company",
+      "name": "Electronic Arts",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-112-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-112-01"
+    },
+    {
+      "id": "campaign:electronic-arts::battlefront-ii-unlock-cost-reply-cautionary",
+      "type": "campaign",
+      "name": "Battlefront II unlock-cost reply (cautionary)",
+      "source_reference": "evidence:reddit-v21-112-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:electronic-arts",
+      "predicate": "ran",
+      "object": "campaign:electronic-arts::battlefront-ii-unlock-cost-reply-cautionary",
+      "source_reference": "evidence:reddit-v21-112-01"
+    },
+    {
+      "subject": "campaign:electronic-arts::battlefront-ii-unlock-cost-reply-cautionary",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-112-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-082",
+    "evidence_references": [
+      "evidence:reddit-v21-112-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-082",
+    "company_name": "Electronic Arts",
+    "campaign_name": "Battlefront II unlock-cost reply (cautionary)",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Defend in-game progression costs",
+    "creative_strategy": "Official account replied to community backlash",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "comment score",
+          "value": "about -667,000"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://redditandweep.com/case-studies",
+        "excerpt": "making it the  most downvoted comment in Reddit history, and fed a backlash that"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

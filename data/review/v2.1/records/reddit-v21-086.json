@@ -1,0 +1,180 @@
+{
+  "case_study_id": "reddit-v21-086",
+  "source_record_id": "reddit-ext-056",
+  "title": "Dynamic catalog ads",
+  "company": {
+    "name": "Under 5'10",
+    "stable_id": "company:under-5-10",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:under-5-10::dynamic-catalog-ads",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Show current inventory without manual changes",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Shopify catalog synced into Dynamic Product Ads with retargeting",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "return on ad spend",
+      "value": "7.7x",
+      "source_reference": "evidence:reddit-v21-086-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "retargeting return on ad spend",
+      "value": "13.6x",
+      "source_reference": "evidence:reddit-v21-086-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-086-01",
+      "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+      "published": null,
+      "excerpt": "while Under 5'10's  7.7x ROAS comes from Reddit Ads Manager and Fitness First's CPA",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-086.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 7 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "under-5-10::dynamic-catalog-ads",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 7,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-065",
+        "title": "Under 5’10 syncs its Shopify catalog to Reddit Dynamic Product Ads",
+        "company": "Under 5’10",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/under-510"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:under-5-10",
+      "type": "company",
+      "name": "Under 5'10",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-086-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-086-01"
+    },
+    {
+      "id": "campaign:under-5-10::dynamic-catalog-ads",
+      "type": "campaign",
+      "name": "Dynamic catalog ads",
+      "source_reference": "evidence:reddit-v21-086-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:under-5-10",
+      "predicate": "ran",
+      "object": "campaign:under-5-10::dynamic-catalog-ads",
+      "source_reference": "evidence:reddit-v21-086-01"
+    },
+    {
+      "subject": "campaign:under-5-10::dynamic-catalog-ads",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-086-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-056",
+    "evidence_references": [
+      "evidence:reddit-v21-086-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-056",
+    "company_name": "Under 5'10",
+    "campaign_name": "Dynamic catalog ads",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Show current inventory without manual changes",
+    "creative_strategy": "Shopify catalog synced into Dynamic Product Ads with retargeting",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "return on ad spend",
+          "value": "7.7x"
+        },
+        {
+          "metric": "retargeting return on ad spend",
+          "value": "13.6x"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "excerpt": "while Under 5'10's  7.7x ROAS comes from Reddit Ads Manager and Fitness First's CPA"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

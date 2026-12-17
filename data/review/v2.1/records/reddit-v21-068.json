@@ -1,0 +1,193 @@
+{
+  "case_study_id": "reddit-v21-068",
+  "source_record_id": "reddit-ext-038",
+  "title": "Ramadan giving programme",
+  "company": {
+    "name": "Undisclosed education nonprofit",
+    "stable_id": "company:undisclosed-education-nonprofit",
+    "anonymized": true
+  },
+  "campaign_id": "campaign:undisclosed-education-nonprofit::ramadan-giving-programme",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Drive Ramadan donations",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Reddit-native campaign with budget scaled across the final ten nights",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "Reddit spend",
+      "value": "$17,060",
+      "source_reference": "evidence:reddit-v21-068-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "donations",
+      "value": "202",
+      "source_reference": "evidence:reddit-v21-068-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "amount raised",
+      "value": "$161,440",
+      "source_reference": "evidence:reddit-v21-068-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "return",
+      "value": "9.46x",
+      "source_reference": "evidence:reddit-v21-068-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://skipthenoisemedia.com/work/education-nonprofit",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-068-01",
+      "url": "https://skipthenoisemedia.com/work/education-nonprofit",
+      "published": null,
+      "excerpt": "202 donations ·  $161,440 raised · $799 average gift TikTok 2.56x Return on ad",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-068.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "Company/client is anonymized in the raw export; retained and tagged."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "undisclosed-education-nonprofit::ramadan-giving-programme",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:undisclosed-education-nonprofit",
+      "type": "company",
+      "name": "Undisclosed education nonprofit",
+      "anonymized": true,
+      "source_reference": "evidence:reddit-v21-068-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-068-01"
+    },
+    {
+      "id": "campaign:undisclosed-education-nonprofit::ramadan-giving-programme",
+      "type": "campaign",
+      "name": "Ramadan giving programme",
+      "source_reference": "evidence:reddit-v21-068-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:undisclosed-education-nonprofit",
+      "predicate": "ran",
+      "object": "campaign:undisclosed-education-nonprofit::ramadan-giving-programme",
+      "source_reference": "evidence:reddit-v21-068-01"
+    },
+    {
+      "subject": "campaign:undisclosed-education-nonprofit::ramadan-giving-programme",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-068-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-038",
+    "evidence_references": [
+      "evidence:reddit-v21-068-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-038",
+    "company_name": "Undisclosed education nonprofit",
+    "campaign_name": "Ramadan giving programme",
+    "source_url": "https://skipthenoisemedia.com/work/education-nonprofit",
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "reddit_role": "primary",
+    "campaign_objective": "Drive Ramadan donations",
+    "creative_strategy": "Reddit-native campaign with budget scaled across the final ten nights",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "Reddit spend",
+          "value": "$17,060"
+        },
+        {
+          "metric": "donations",
+          "value": "202"
+        },
+        {
+          "metric": "amount raised",
+          "value": "$161,440"
+        },
+        {
+          "metric": "return",
+          "value": "9.46x"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://skipthenoisemedia.com/work/education-nonprofit",
+        "excerpt": "202 donations ·  $161,440 raised · $799 average gift TikTok 2.56x Return on ad"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

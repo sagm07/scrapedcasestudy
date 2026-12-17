@@ -1,0 +1,266 @@
+{
+  "case_study_id": "reddit-v21-030",
+  "source_record_id": "reddit-case-096",
+  "title": "Rabobank: 'Onze Bank'",
+  "company": {
+    "name": "Rabobank",
+    "stable_id": "company:rabobank",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:rabobank::rabobank-onze-bank",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Promote Rabobank's cooperative identity and the 'Onze Bank' message",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Redditors in the Netherlands, focus on ages 18-34",
+  "subreddit_strategy": [
+    "Communities around Finance, Technology and Parents"
+  ],
+  "subreddits": [],
+  "campaign_formats": [
+    "Promoted Posts",
+    "Conversation Ads",
+    "Takeover"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Promoted Posts",
+    "Conversation Ads",
+    "Takeover"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Promoted Posts",
+    "Conversation Ads",
+    "Takeover"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ad awareness",
+      "value": 4,
+      "unit": "x",
+      "comparison": "benchmark",
+      "source_reference": "evidence:reddit-v21-030-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "message association increase ('Onze Bank')",
+      "value": 4.7,
+      "unit": "percent (as written)",
+      "source_reference": "evidence:reddit-v21-030-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "ad awareness increase from Takeover",
+      "value": 11,
+      "unit": "percent (as written)",
+      "source_reference": "evidence:reddit-v21-030-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "unique redditors reached in the Netherlands",
+      "value": 1200000,
+      "unit": "users",
+      "source_reference": "evidence:reddit-v21-030-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "reddit_placed_advertorial",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+  "content_source_url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-030-01",
+      "url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+      "published": null,
+      "excerpt": "4 keer meer ad awareness dan de benchmark",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-030.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "creative_strategy",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "rabobank::rabobank-onze-bank",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-225",
+        "title": "Reddit Ads placement types and strong creative brand messaging drive key brand metrics for Rabobank.",
+        "company": "Rabobank",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:rabobank",
+      "type": "company",
+      "name": "Rabobank",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "id": "campaign:rabobank::rabobank-onze-bank",
+      "type": "campaign",
+      "name": "Rabobank: 'Onze Bank'",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "id": "tactic:promoted-posts",
+      "type": "tactic",
+      "name": "Promoted Posts",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "id": "tactic:conversation-ads",
+      "type": "tactic",
+      "name": "Conversation Ads",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "id": "tactic:takeover",
+      "type": "tactic",
+      "name": "Takeover",
+      "source_reference": "evidence:reddit-v21-030-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:rabobank",
+      "predicate": "ran",
+      "object": "campaign:rabobank::rabobank-onze-bank",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "subject": "campaign:rabobank::rabobank-onze-bank",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "subject": "campaign:rabobank::rabobank-onze-bank",
+      "predicate": "used",
+      "object": "tactic:promoted-posts",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "subject": "campaign:rabobank::rabobank-onze-bank",
+      "predicate": "used",
+      "object": "tactic:conversation-ads",
+      "source_reference": "evidence:reddit-v21-030-01"
+    },
+    {
+      "subject": "campaign:rabobank::rabobank-onze-bank",
+      "predicate": "used",
+      "object": "tactic:takeover",
+      "source_reference": "evidence:reddit-v21-030-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-096",
+    "evidence_references": [
+      "evidence:reddit-v21-030-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-096",
+    "company_name": "Rabobank",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+    "source_confidence": "medium",
+    "campaign_name": "Rabobank: 'Onze Bank'",
+    "match_note": "Advertorial bylined Reddit in a Dutch trade title: the figures are Reddit's own claims.",
+    "campaign_objective": "Promote Rabobank's cooperative identity and the 'Onze Bank' message",
+    "target_audience": "Redditors in the Netherlands, focus on ages 18-34",
+    "subreddit_strategy": [
+      "Communities around Finance, Technology and Parents"
+    ],
+    "campaign_format": [
+      "Promoted Posts",
+      "Conversation Ads",
+      "Takeover"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "ad awareness",
+          "value": 4,
+          "unit": "x",
+          "comparison": "benchmark"
+        },
+        {
+          "metric": "message association increase ('Onze Bank')",
+          "value": 4.7,
+          "unit": "percent (as written)"
+        },
+        {
+          "metric": "ad awareness increase from Takeover",
+          "value": 11,
+          "unit": "percent (as written)"
+        },
+        {
+          "metric": "unique redditors reached in the Netherlands",
+          "value": 1200000,
+          "unit": "users"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden",
+        "excerpt": "4 keer meer ad awareness dan de benchmark"
+      }
+    ],
+    "fields_not_found": [
+      "creative_strategy",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "reddit_placed_advertorial"
+  }
+}
+

@@ -1,0 +1,162 @@
+{
+  "case_study_id": "reddit-v21-052",
+  "source_record_id": "reddit-ext-022",
+  "title": "Own multi-platform visibility programme",
+  "company": {
+    "name": "Scalerrs",
+    "stable_id": "company:scalerrs",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:scalerrs::own-multi-platform-visibility-programme",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Build visibility where SaaS leaders research agencies",
+  "reddit_role": "one_channel",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Used Reddit, YouTube, LinkedIn and Medium to support AEO",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "monthly organic clicks",
+      "value": "604 to 2,754",
+      "source_reference": "evidence:reddit-v21-052-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.scalerrs.co/case-studies/scalerrs",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-052-01",
+      "url": "https://www.scalerrs.co/case-studies/scalerrs",
+      "published": null,
+      "excerpt": "Leverage platforms like Reddit, YouTube, LinkedIn and Medium to support our wider AEO strategy.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-052.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "scalerrs::own-multi-platform-visibility-programme",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:scalerrs",
+      "type": "company",
+      "name": "Scalerrs",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-052-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-052-01"
+    },
+    {
+      "id": "campaign:scalerrs::own-multi-platform-visibility-programme",
+      "type": "campaign",
+      "name": "Own multi-platform visibility programme",
+      "source_reference": "evidence:reddit-v21-052-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:scalerrs",
+      "predicate": "ran",
+      "object": "campaign:scalerrs::own-multi-platform-visibility-programme",
+      "source_reference": "evidence:reddit-v21-052-01"
+    },
+    {
+      "subject": "campaign:scalerrs::own-multi-platform-visibility-programme",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-052-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-022",
+    "evidence_references": [
+      "evidence:reddit-v21-052-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-022",
+    "company_name": "Scalerrs",
+    "campaign_name": "Own multi-platform visibility programme",
+    "source_url": "https://www.scalerrs.co/case-studies/scalerrs",
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "reddit_role": "one_channel",
+    "campaign_objective": "Build visibility where SaaS leaders research agencies",
+    "creative_strategy": "Used Reddit, YouTube, LinkedIn and Medium to support AEO",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "monthly organic clicks",
+          "value": "604 to 2,754"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.scalerrs.co/case-studies/scalerrs",
+        "excerpt": "Leverage platforms like Reddit, YouTube, LinkedIn and Medium to support our wider AEO strategy."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

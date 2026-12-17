@@ -1,0 +1,204 @@
+{
+  "case_study_id": "reddit-v21-039",
+  "source_record_id": "reddit-ext-009",
+  "title": "YTM Upvoted Series",
+  "company": {
+    "name": "YouTube Music",
+    "stable_id": "company:youtube-music",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:youtube-music::ytm-upvoted-series",
+  "case_study_type": "award_entry",
+  "campaign_objective": "Increase awareness and intent among music communities",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": {
+    "subreddits": [
+      "r/HipHopHeads",
+      "r/kpop",
+      "r/Listentothis"
+    ]
+  },
+  "subreddits": [
+    "r/HipHopHeads",
+    "r/kpop",
+    "r/Listentothis"
+  ],
+  "campaign_formats": [],
+  "creative_strategy": "Curated playlists gifted to large music subreddits plus takeovers",
+  "execution_steps": [],
+  "tactics": [
+    "Targeting r/HipHopHeads",
+    "Targeting r/kpop",
+    "Targeting r/Listentothis"
+  ],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://shortyawards.com/11th/essence1",
+  "content_source_url": null,
+  "source_type": "award_entry",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-039-01",
+      "url": "https://shortyawards.com/11th/essence1",
+      "published": null,
+      "excerpt": "gifting them with  specially curated playlists of their own making.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-039.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "youtube-music::ytm-upvoted-series",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:youtube-music",
+      "type": "company",
+      "name": "YouTube Music",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "id": "campaign:youtube-music::ytm-upvoted-series",
+      "type": "campaign",
+      "name": "YTM Upvoted Series",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "id": "tactic:targeting-r-hiphopheads",
+      "type": "tactic",
+      "name": "Targeting r/HipHopHeads",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "id": "tactic:targeting-r-kpop",
+      "type": "tactic",
+      "name": "Targeting r/kpop",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "id": "tactic:targeting-r-listentothis",
+      "type": "tactic",
+      "name": "Targeting r/Listentothis",
+      "source_reference": "evidence:reddit-v21-039-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:youtube-music",
+      "predicate": "ran",
+      "object": "campaign:youtube-music::ytm-upvoted-series",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "subject": "campaign:youtube-music::ytm-upvoted-series",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "subject": "campaign:youtube-music::ytm-upvoted-series",
+      "predicate": "used",
+      "object": "tactic:targeting-r-hiphopheads",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "subject": "campaign:youtube-music::ytm-upvoted-series",
+      "predicate": "used",
+      "object": "tactic:targeting-r-kpop",
+      "source_reference": "evidence:reddit-v21-039-01"
+    },
+    {
+      "subject": "campaign:youtube-music::ytm-upvoted-series",
+      "predicate": "used",
+      "object": "tactic:targeting-r-listentothis",
+      "source_reference": "evidence:reddit-v21-039-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-009",
+    "evidence_references": [
+      "evidence:reddit-v21-039-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-009",
+    "company_name": "YouTube Music",
+    "campaign_name": "YTM Upvoted Series",
+    "source_url": "https://shortyawards.com/11th/essence1",
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Increase awareness and intent among music communities",
+    "creative_strategy": "Curated playlists gifted to large music subreddits plus takeovers",
+    "subreddit_strategy": {
+      "subreddits": [
+        "r/HipHopHeads",
+        "r/kpop",
+        "r/Listentothis"
+      ]
+    },
+    "results": {
+      "reported_metrics": []
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/11th/essence1",
+        "excerpt": "gifting them with  specially curated playlists of their own making."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

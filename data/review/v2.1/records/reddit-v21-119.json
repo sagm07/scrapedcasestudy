@@ -1,0 +1,193 @@
+{
+  "case_study_id": "reddit-v21-119",
+  "source_record_id": "reddit-ext-089",
+  "title": "B2B free-sample and video Reddit test",
+  "company": {
+    "name": "Undisclosed client (Obility)",
+    "stable_id": "company:undisclosed-client-obility",
+    "anonymized": true
+  },
+  "campaign_id": "campaign:undisclosed-client-obility::b2b-free-sample-and-video-reddit-test",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Collect B2B form submissions",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Subreddit targeting, image ads versus 15-second video ads",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "free sample form submissions",
+      "value": "55",
+      "source_reference": "evidence:reddit-v21-119-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "link CTR",
+      "value": "0.55%",
+      "source_reference": "evidence:reddit-v21-119-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "click to conversion rate",
+      "value": "4%",
+      "source_reference": "evidence:reddit-v21-119-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per conversion",
+      "value": "$7",
+      "source_reference": "evidence:reddit-v21-119-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-119-01",
+      "url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+      "published": null,
+      "excerpt": "from LinkedIn efforts  55 total Free Sample Form Submissions There were approximately 3x more",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-119.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "Company/client is anonymized in the raw export; retained and tagged."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "undisclosed-client-obility::b2b-free-sample-and-video-reddit-test",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:undisclosed-client-obility",
+      "type": "company",
+      "name": "Undisclosed client (Obility)",
+      "anonymized": true,
+      "source_reference": "evidence:reddit-v21-119-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-119-01"
+    },
+    {
+      "id": "campaign:undisclosed-client-obility::b2b-free-sample-and-video-reddit-test",
+      "type": "campaign",
+      "name": "B2B free-sample and video Reddit test",
+      "source_reference": "evidence:reddit-v21-119-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:undisclosed-client-obility",
+      "predicate": "ran",
+      "object": "campaign:undisclosed-client-obility::b2b-free-sample-and-video-reddit-test",
+      "source_reference": "evidence:reddit-v21-119-01"
+    },
+    {
+      "subject": "campaign:undisclosed-client-obility::b2b-free-sample-and-video-reddit-test",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-119-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-089",
+    "evidence_references": [
+      "evidence:reddit-v21-119-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-089",
+    "company_name": "Undisclosed client (Obility)",
+    "campaign_name": "B2B free-sample and video Reddit test",
+    "source_url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "reddit_role": "primary",
+    "campaign_objective": "Collect B2B form submissions",
+    "creative_strategy": "Subreddit targeting, image ads versus 15-second video ads",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "free sample form submissions",
+          "value": "55"
+        },
+        {
+          "metric": "link CTR",
+          "value": "0.55%"
+        },
+        {
+          "metric": "click to conversion rate",
+          "value": "4%"
+        },
+        {
+          "metric": "cost per conversion",
+          "value": "$7"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+        "excerpt": "from LinkedIn efforts  55 total Free Sample Form Submissions There were approximately 3x more"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

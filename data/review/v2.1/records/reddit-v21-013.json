@@ -1,0 +1,209 @@
+{
+  "case_study_id": "reddit-v21-013",
+  "source_record_id": "reddit-case-035",
+  "title": "The Times Max campaigns test (2026)",
+  "company": {
+    "name": "The Times",
+    "stable_id": "company:the-times",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:the-times::the-times-max-campaigns-test-2026",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Drive digital subscription sign-ups",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": null,
+  "subreddit_strategy": "Auto targeting; audience selection left to Reddit",
+  "subreddits": [],
+  "campaign_formats": [
+    "Reddit Max campaign layered on existing campaigns"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Reddit Max campaign layered on existing campaigns"
+  ],
+  "tools": [
+    "Reddit Max campaigns (beta)"
+  ],
+  "engagement_method": [
+    "Reddit Max campaign layered on existing campaigns"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "conversion_rate",
+      "value": 2,
+      "unit": "x",
+      "comparison": "vs business-as-usual campaigns",
+      "source_reference": "evidence:reddit-v21-013-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "ctr",
+      "value": 26,
+      "unit": "percent higher",
+      "source_reference": "evidence:reddit-v21-013-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "trade_press_restatement_of_reddit_case_study",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2",
+  "content_source_url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-013-01",
+      "url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+      "published": null,
+      "excerpt": "2x improvement in conversion rate and a 26% increase in click-through rate",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-013.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "target_audience",
+    "creative_strategy",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "the-times::the-times-max-campaigns-test-2026",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-124",
+        "title": "The Times tests 15-second engaged video views on Reddit",
+        "company": "The Times and The Sunday Times",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:the-times",
+      "type": "company",
+      "name": "The Times",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-013-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-013-01"
+    },
+    {
+      "id": "campaign:the-times::the-times-max-campaigns-test-2026",
+      "type": "campaign",
+      "name": "The Times Max campaigns test (2026)",
+      "source_reference": "evidence:reddit-v21-013-01"
+    },
+    {
+      "id": "tactic:reddit-max-campaign-layered-on-existing-campaigns",
+      "type": "tactic",
+      "name": "Reddit Max campaign layered on existing campaigns",
+      "source_reference": "evidence:reddit-v21-013-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:the-times",
+      "predicate": "ran",
+      "object": "campaign:the-times::the-times-max-campaigns-test-2026",
+      "source_reference": "evidence:reddit-v21-013-01"
+    },
+    {
+      "subject": "campaign:the-times::the-times-max-campaigns-test-2026",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-013-01"
+    },
+    {
+      "subject": "campaign:the-times::the-times-max-campaigns-test-2026",
+      "predicate": "used",
+      "object": "tactic:reddit-max-campaign-layered-on-existing-campaigns",
+      "source_reference": "evidence:reddit-v21-013-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-035",
+    "evidence_references": [
+      "evidence:reddit-v21-013-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-035",
+    "company_name": "The Times",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+    "source_confidence": "medium",
+    "campaign_name": "The Times Max campaigns test (2026)",
+    "campaign_objective": "Drive digital subscription sign-ups",
+    "campaign_format": [
+      "Reddit Max campaign layered on existing campaigns"
+    ],
+    "subreddit_strategy": "Auto targeting; audience selection left to Reddit",
+    "tools_used": [
+      "Reddit Max campaigns (beta)"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "conversion_rate",
+          "value": 2,
+          "unit": "x",
+          "comparison": "vs business-as-usual campaigns"
+        },
+        {
+          "metric": "ctr",
+          "value": 26,
+          "unit": "percent higher"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+        "excerpt": "2x improvement in conversion rate and a 26% increase in click-through rate"
+      }
+    ],
+    "fields_not_found": [
+      "target_audience",
+      "creative_strategy",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "trade_press_restatement_of_reddit_case_study"
+  }
+}
+

@@ -1,0 +1,172 @@
+{
+  "case_study_id": "reddit-v21-088",
+  "source_record_id": "reddit-ext-058",
+  "title": "Automated campaigns and peak-season takeover",
+  "company": {
+    "name": "Fitness First",
+    "stable_id": "company:fitness-first",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:fitness-first::automated-campaigns-and-peak-season-takeover",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Build an always-on performance channel",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Prospecting then retargeting with Max campaigns",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "return on ad spend",
+      "value": "up to 10x",
+      "source_reference": "evidence:reddit-v21-088-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per acquisition",
+      "value": "55% more efficient",
+      "source_reference": "evidence:reddit-v21-088-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-088-01",
+      "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+      "published": null,
+      "excerpt": "case study reports:  Up to 10x overall ROAS.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-088.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 7 export records; campaign-level distinction needs review."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "fitness-first::automated-campaigns-and-peak-season-takeover",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 7,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:fitness-first",
+      "type": "company",
+      "name": "Fitness First",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-088-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-088-01"
+    },
+    {
+      "id": "campaign:fitness-first::automated-campaigns-and-peak-season-takeover",
+      "type": "campaign",
+      "name": "Automated campaigns and peak-season takeover",
+      "source_reference": "evidence:reddit-v21-088-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:fitness-first",
+      "predicate": "ran",
+      "object": "campaign:fitness-first::automated-campaigns-and-peak-season-takeover",
+      "source_reference": "evidence:reddit-v21-088-01"
+    },
+    {
+      "subject": "campaign:fitness-first::automated-campaigns-and-peak-season-takeover",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-088-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-058",
+    "evidence_references": [
+      "evidence:reddit-v21-088-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-058",
+    "company_name": "Fitness First",
+    "campaign_name": "Automated campaigns and peak-season takeover",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Build an always-on performance channel",
+    "creative_strategy": "Prospecting then retargeting with Max campaigns",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "return on ad spend",
+          "value": "up to 10x"
+        },
+        {
+          "metric": "cost per acquisition",
+          "value": "55% more efficient"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "excerpt": "case study reports:  Up to 10x overall ROAS."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

@@ -1,0 +1,40 @@
+{
+  "input_record_count": 157,
+  "output_record_count": 157,
+  "qualification_status": {
+    "qualified": 0,
+    "review": 155,
+    "rejected": 2
+  },
+  "content_screen_candidates": 15,
+  "full_source_pages_saved": 0,
+  "source_capture_files": 157,
+  "capture_kind": "exported evidence excerpts only; not full pages",
+  "source_types": {
+    "third_party_summary": 70,
+    "award_entry": 25,
+    "agency_case_study": 44,
+    "trade_press_or_official_release": 2,
+    "third_party_mention": 11,
+    "first_person_or_marketing_blog": 5
+  },
+  "source_confidence": {
+    "medium": 81,
+    "low": 76
+  },
+  "reddit_role": {
+    "missing": 30,
+    "primary": 112,
+    "one_channel": 15
+  },
+  "exact_source_url_groups": 15,
+  "records_in_shared_source_url_groups": 56,
+  "repeated_company_campaign_keys": 0,
+  "records_with_legacy_overlap_candidates": 53,
+  "records_with_reported_metrics": 132,
+  "records_with_conflicts": 2,
+  "records_anonymized": 33,
+  "created_at_utc": "2026-12-17T11:33:11.118Z",
+  "scraping_performed": false
+}
+

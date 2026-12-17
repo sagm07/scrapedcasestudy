@@ -1,0 +1,162 @@
+# v2.1 searchable index
+
+Records: 157; qualified: 0; review: 155; rejected: 2.
+
+- [reddit-v21-001](records/reddit-v21-001.json) — **Noosa Yoghurt** — Noosa Yoghurt — review; source: https://www.searchenginejournal.com/why-every-marketer-should-be-on-reddit/262239/
+- [reddit-v21-002](records/reddit-v21-002.json) — **Maybelline** — Maybelline — review; source: https://www.glossy.co/beauty/maybelline-dived-deeper-into-reddit-to-promote-its-superstay-powder-foundation/
+- [reddit-v21-003](records/reddit-v21-003.json) — **Mitsubishi** — 2022 Outlander launch — review; source: https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/
+- [reddit-v21-004](records/reddit-v21-004.json) — **Contiki** — Contiki 8-month Reddit campaign — review; source: https://techtagone.com/case-study-contiki/
+- [reddit-v21-005](records/reddit-v21-005.json) — **Samsung** — Samsung Switchers Anonymous — review; source: https://shortyawards.com/17th/samsung-switchers-anonymous
+- [reddit-v21-006](records/reddit-v21-006.json) — **Skip** — Skip front-page takeover — review; source: https://www.superside.com/blog/reddit-marketing-examples
+- [reddit-v21-007](records/reddit-v21-007.json) — **Electronic Arts (Battlefield 6)** — Battlefield 6 — review; source: https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/
+- [reddit-v21-008](records/reddit-v21-008.json) — **Sega** — Football Manager 26 (UK) — review; source: https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/
+- [reddit-v21-009](records/reddit-v21-009.json) — **Capcom** — Monster Hunter Wilds: Join the Hunt (EMEA) — review; source: https://www.adsoftheworld.com/campaigns/join-the-hunt
+- [reddit-v21-010](records/reddit-v21-010.json) — **Imperial London Hotels** — Imperial London Hotels with Incubeta — review; source: https://www.linkedin.com/in/ryan-delf/
+- [reddit-v21-011](records/reddit-v21-011.json) — **Nespresso** — Ongoing Reddit presence (not clearly an ad campaign) — review; source: https://www.adexchanger.com/marketers/how-nespresso-courts-coffee-connoisseurs-particularly-gen-z/
+- [reddit-v21-012](records/reddit-v21-012.json) — **Ulta Beauty** — Ulta Beauty holiday Dynamic Product Ads — review; source: https://rocketium.ai/academy/all/reddit-ad-specs
+- [reddit-v21-013](records/reddit-v21-013.json) — **The Times** — The Times Max campaigns test (2026) — review; source: https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/
+- [reddit-v21-014](records/reddit-v21-014.json) — **Ad Council (Love, Your Mind)** — Love, Your Mind Bot — review; source: https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot
+- [reddit-v21-015](records/reddit-v21-015.json) — **Which? (agency: Brainlabs)** — Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency) — review; source: https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/
+- [reddit-v21-016](records/reddit-v21-016.json) — **Mars** — Snickers gaming creative (2021) — review; source: https://www.marketingdive.com/news/reddit-sets-up-in-house-creative-agency-karmalab-to-scale-ad-business/600152/
+- [reddit-v21-017](records/reddit-v21-017.json) — **GLDN** — GLDN Reddit ads — review; source: https://technologychecker.io/technology/reddit-ads
+- [reddit-v21-018](records/reddit-v21-018.json) — **FTMO** — FTMO Love campaign (February) — review; source: https://www.linkedin.com/in/martin-najbrt-23874015/
+- [reddit-v21-019](records/reddit-v21-019.json) — **Knob Creek** — Bold Picks with Eli Manning (2025-26) — review; source: https://thedailypour.com/whiskey/bourbon/knob-creek-eli-manning-fantasy-football-2025/
+- [reddit-v21-020](records/reddit-v21-020.json) — **Premier Boxing Champions** — Premier Boxing Champions: Reddit Reminder Ads for live fights on Amazon Prime — review; source: https://www.exverus.com/post/pbc-s-reddit-reminder-ad-campaign-tripled-meta-s-ctr-lift
+- [reddit-v21-021](records/reddit-v21-021.json) — **Sony Pictures Entertainment** — Spider-Man: Across the Spider-Verse (Germany) — review; source: https://searchenginejournal.com/why-every-marketer-reddit/515667
+- [reddit-v21-022](records/reddit-v21-022.json) — **Thuisbezorgd.nl** — Thuisbezorgd.nl: Max Verstappen campaign — review; source: https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden
+- [reddit-v21-023](records/reddit-v21-023.json) — **Toyota** — Toyota Sienna x Reddit (2021 model) — review; source: https://www.thekonvoy.com/reddit-x-toyota/
+- [reddit-v21-024](records/reddit-v21-024.json) — **Castlery** — Castlery: Reddit Dynamic Product Ads — review; source: https://ppc.land/reddit-launches-dynamic-product-ads-2/
+- [reddit-v21-025](records/reddit-v21-025.json) — **Newegg** — Newegg: Max Campaigns — review; source: https://technologychecker.io/technology/reddit-ads
+- [reddit-v21-026](records/reddit-v21-026.json) — **Ethnotek** — Ethnotek: Dynamic Product Ads retargeting via Shopify integration — review; source: https://ppc.land/reddit-makes-shopify-integration-global-as-emea-retail-data-shows-7x-roas/
+- [reddit-v21-027](records/reddit-v21-027.json) — **Policygenius** — Policygenius: paid Reddit campaign (US, 2026) — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies
+- [reddit-v21-028](records/reddit-v21-028.json) — **Kia** — Kia Tasman (Australia) — review; source: https://www.mediaweek.com.au/how-kia-cracked-reddit-inside-the-tasman-campaign-that-delivered-standout-results/
+- [reddit-v21-029](records/reddit-v21-029.json) — **New Balance** — New Balance Fresh Foam UK launch — review; source: https://influencermarketinghub.com/reddit-campaigns/
+- [reddit-v21-030](records/reddit-v21-030.json) — **Rabobank** — Rabobank: 'Onze Bank' — review; source: https://www.adformatie.nl/advertorial/hoe-gesprekken-op-reddit-keuzes-beinvloeden
+- [reddit-v21-031](records/reddit-v21-031.json) — **Netflix** — Haunted - Sketchy as Hell — review; source: https://shortyawards.com/12th/haunted-sketchy-as-hell
+- [reddit-v21-032](records/reddit-v21-032.json) — **WWE** — Design a WrestleMania Poster surprise AMA giveaway — review; source: https://shortyawards.com/12th/best-use-of-reddit-in-social-media-wwe
+- [reddit-v21-033](records/reddit-v21-033.json) — **LEGO** — Reddit Secret Santa holiday partnership — review; source: https://shortyawards.com/11th/how-lego-partnered-with-reddit-to-bring-joy-to-the-holidays
+- [reddit-v21-034](records/reddit-v21-034.json) — **STARZ** — The Rook: Dear You ARG — review; source: https://shortyawards.com/12th/the-rook-dear-you
+- [reddit-v21-035](records/reddit-v21-035.json) — **WWE** — u/RealWWE brand profile — review; source: https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary
+- [reddit-v21-036](records/reddit-v21-036.json) — **Netflix** — Altered Carbon: u/lastenvoy — review; source: https://shortyawards.com/11th/altered-carbon-reddit-launch
+- [reddit-v21-037](records/reddit-v21-037.json) — **Orion Pictures** — Child's Play Chucky Reddit bot — review; source: https://shortyawards.com/12th/childs-play
+- [reddit-v21-038](records/reddit-v21-038.json) — **Netflix** — The Haunting of Hill House: The Backstories — review; source: https://shortyawards.com/11th/haunting-of-hill-house-the-backstories
+- [reddit-v21-039](records/reddit-v21-039.json) — **YouTube Music** — YTM Upvoted Series — review; source: https://shortyawards.com/11th/essence1
+- [reddit-v21-040](records/reddit-v21-040.json) — **Solstice Studios** — Russell Reads Reddit for Unhinged — review; source: https://shortyawards.com/13th/russell-reads-reddit-for-unhinged
+- [reddit-v21-041](records/reddit-v21-041.json) — **M1 Finance** — To the Moon community takeover — review; source: https://shortyawards.com/13th/tinuiti-and-m1-finance
+- [reddit-v21-042](records/reddit-v21-042.json) — **Nautica** — Holiday gift guide Megathread — review; source: https://shortyawards.com/14th/tinuiti-x-nautica
+- [reddit-v21-043](records/reddit-v21-043.json) — **Sesame Workshop** — Cookie Monster AMA with Omaze — review; source: https://shortyawards.com/11th/cookie-monsters-ama-on-reddit
+- [reddit-v21-044](records/reddit-v21-044.json) — **Samsung** — Unfluencer teaser campaign — review; source: https://shortyawards.com/14th/unfluencer-teaser-campaign
+- [reddit-v21-045](records/reddit-v21-045.json) — **Dell Technologies** — Dell I.T. Squad — review; source: https://shortyawards.com/15th/zales-the-one-where-she-proposed
+- [reddit-v21-046](records/reddit-v21-046.json) — **AstraZeneca** — LYNPARZA healthcare provider Reddit takeovers — review; source: https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation
+- [reddit-v21-047](records/reddit-v21-047.json) — **FanDuel** — Community Play of the Day — review; source: https://shortyawards.com/18th/fanduel-community-play-of-the-day-reddit
+- [reddit-v21-048](records/reddit-v21-048.json) — **Marq** — Reddit and AI search visibility programme — review; source: https://www.scalerrs.co/case-studies/marq
+- [reddit-v21-049](records/reddit-v21-049.json) — **Onymos** — SEO, AI search and Reddit programme — review; source: https://www.scalerrs.co/case-studies/onymos
+- [reddit-v21-050](records/reddit-v21-050.json) — **Default** — SEO/AEO pipeline with Reddit — review; source: https://www.scalerrs.co/case-studies/default
+- [reddit-v21-051](records/reddit-v21-051.json) — **Ignition** — Reddit within an SEO/AEO programme — review; source: https://www.scalerrs.co/case-studies/ignition
+- [reddit-v21-052](records/reddit-v21-052.json) — **Scalerrs** — Own multi-platform visibility programme — review; source: https://www.scalerrs.co/case-studies/scalerrs
+- [reddit-v21-053](records/reddit-v21-053.json) — **Pabau** — SEO, AI search and Reddit programme — review; source: https://www.scalerrs.co/case-studies/pabau
+- [reddit-v21-054](records/reddit-v21-054.json) — **Korona POS** — Reddit threads within organic recovery — review; source: https://www.scalerrs.co/case-studies/korona-pos
+- [reddit-v21-055](records/reddit-v21-055.json) — **Qrvey** — Reddit threads within omnichannel search — review; source: https://www.scalerrs.co/case-studies/qrvey
+- [reddit-v21-056](records/reddit-v21-056.json) — **Archie** — Reddit community and subreddit growth — review; source: https://www.scalerrs.co/case-studies/archie
+- [reddit-v21-057](records/reddit-v21-057.json) — **Reporting Ninja** — Reddit threads for reporting-tool buyers — review; source: https://www.scalerrs.co/case-studies/reporting-ninja
+- [reddit-v21-058](records/reddit-v21-058.json) — **Milient Software** — Reddit and community-led content — review; source: https://www.scalerrs.co/case-studies/millient-software
+- [reddit-v21-059](records/reddit-v21-059.json) — **Morgen** — SEO, YouTube and Reddit programme — review; source: https://www.scalerrs.co/case-studies/morgen
+- [reddit-v21-060](records/reddit-v21-060.json) — **TuxCare** — Reddit threads within AI search programme — review; source: https://www.scalerrs.co/case-studies/tuxcare
+- [reddit-v21-061](records/reddit-v21-061.json) — **AutoRFP** — Reddit threads within SEO/AEO programme — review; source: https://www.scalerrs.co/case-studies/autorfp
+- [reddit-v21-062](records/reddit-v21-062.json) — **Flare** — Cybersecurity lead generation on Reddit — review; source: https://skipthenoisemedia.com/work/flare
+- [reddit-v21-063](records/reddit-v21-063.json) — **3D AI Studio** — 90-day Reddit creative testing — review; source: https://skipthenoisemedia.com/work/3d-ai-studio
+- [reddit-v21-064](records/reddit-v21-064.json) — **Undisclosed skincare brand** — Q4 organic comments plus paid on Reddit — review; source: https://skipthenoisemedia.com/work/skincare-reddit-q4
+- [reddit-v21-065](records/reddit-v21-065.json) — **Undisclosed personal safety brand** — Reddit ads in a restricted category — review; source: https://skipthenoisemedia.com/work/personal-safety-reddit-ads
+- [reddit-v21-066](records/reddit-v21-066.json) — **Undisclosed gifting brand** — Between-peaks Reddit ads — review; source: https://skipthenoisemedia.com/work/dtc-gifting-reddit-ads
+- [reddit-v21-067](records/reddit-v21-067.json) — **Undisclosed coffee roaster** — Disclosed community participation — review; source: https://skipthenoisemedia.com/work/coffee-reddit-organic
+- [reddit-v21-068](records/reddit-v21-068.json) — **Undisclosed education nonprofit** — Ramadan giving programme — review; source: https://skipthenoisemedia.com/work/education-nonprofit
+- [reddit-v21-069](records/reddit-v21-069.json) — **Rise Vision** — InterTeam Reddit Ads overhaul — review; source: https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas
+- [reddit-v21-070](records/reddit-v21-070.json) — **Contiki** — Reddit Ads travel campaign — review; source: https://techtagone.com/case-study-contiki/
+- [reddit-v21-071](records/reddit-v21-071.json) — **Undisclosed home services company** — Reddit visibility through daily helpful replies — review; source: https://outreachbloom.com/case-studies/home-services-reddit-marketing
+- [reddit-v21-072](records/reddit-v21-072.json) — **Undisclosed construction software company** — Reddit visibility through daily helpful replies — review; source: https://outreachbloom.com/case-studies/b2b-software-reddit-marketing
+- [reddit-v21-073](records/reddit-v21-073.json) — **Undisclosed telehealth provider** — Reddit visibility through daily helpful replies — review; source: https://outreachbloom.com/case-studies/telehealth-reddit-marketing
+- [reddit-v21-074](records/reddit-v21-074.json) — **adidas** — 'You Got This' athlete AMA series — review; source: https://shortyawards.com/17th/reddit-adidas-you-got-this-ama-series
+- [reddit-v21-075](records/reddit-v21-075.json) — **adidas** — Hailey Van Lith AMA — review; source: https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2
+- [reddit-v21-076](records/reddit-v21-076.json) — **Audible** — We're Nerds, Too organic presence — review; source: https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success
+- [reddit-v21-077](records/reddit-v21-077.json) — **USA Network** — The Fall of Sam Axe AMA — review; source: https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything
+- [reddit-v21-078](records/reddit-v21-078.json) — **Maker's Mark** — Kentucky Derby Takeover — review; source: https://shortyawards.com/7th/talk-derby-to-me
+- [reddit-v21-079](records/reddit-v21-079.json) — **Dove** — r/eal Reviews — review; source: https://www.madfestlondon.com/amplified/articles/dove-reddit-reviews-cannes-lions/
+- [reddit-v21-080](records/reddit-v21-080.json) — **US Navy** — Sub(Reddit) Hunter — review; source: https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign
+- [reddit-v21-081](records/reddit-v21-081.json) — **This Grand Life 2 (Poking Water Games)** — Solo-developer paid ads for wishlists — review; source: https://www.immutable.com/guides/steam-ads
+- [reddit-v21-082](records/reddit-v21-082.json) — **Nudge Security** — Organic Reddit Pro programme — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-083](records/reddit-v21-083.json) — **ThreatLocker** — Expert AMA for B2B buyers — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-084](records/reddit-v21-084.json) — **Wise** — CEO AMA around Nasdaq listing — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-085](records/reddit-v21-085.json) — **Otter.ai** — Reddit ads incrementality measurement — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-086](records/reddit-v21-086.json) — **Under 5'10** — Dynamic catalog ads — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-087](records/reddit-v21-087.json) — **Back Market** — Product ads tested with Conversion Lift — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-088](records/reddit-v21-088.json) — **Fitness First** — Automated campaigns and peak-season takeover — review; source: https://www.reddireach.com/blog/reddit-marketing-case-studies-2026
+- [reddit-v21-089](records/reddit-v21-089.json) — **Walmart** — Who Knew? — review; source: https://www.superside.com/blog/reddit-marketing-examples
+- [reddit-v21-090](records/reddit-v21-090.json) — **Jack Daniel's** — Holiday keyword and community targeting — review; source: https://www.superside.com/blog/reddit-marketing-examples
+- [reddit-v21-091](records/reddit-v21-091.json) — **Bloomberg** — Finance community content seeding — review; source: https://www.superside.com/blog/reddit-marketing-examples
+- [reddit-v21-092](records/reddit-v21-092.json) — **OREO (Mondelez)** — OREO x Star Wars fandom takeover — review; source: https://www.mediafa.st/reddit-marketing-case-studies
+- [reddit-v21-093](records/reddit-v21-093.json) — **OpenPhone** — Founder's long-run posting for first customers — review; source: https://www.mediafa.st/reddit-marketing-case-studies
+- [reddit-v21-094](records/reddit-v21-094.json) — **Alexander Chen (1000 Pound Club)** — Lifting-community launch posts — review; source: https://www.mediafa.st/reddit-marketing-case-studies
+- [reddit-v21-095](records/reddit-v21-095.json) — **All-Clad** — Organic cooking content programme (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-096](records/reddit-v21-096.json) — **Undisclosed payments platform** — AI citation programme (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-097](records/reddit-v21-097.json) — **Undisclosed home furnishings brand** — One-week organic posting (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-098](records/reddit-v21-098.json) — **Undisclosed fine jewellery brand** — Referral quality programme (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-099](records/reddit-v21-099.json) — **Undisclosed training-sector brand** — Early organic campaign (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-100](records/reddit-v21-100.json) — **Undisclosed creator platform** — Pipeline outreach programme (RECHO) — review; source: https://recho.co/blog/reddit-marketing-benchmarks-2026
+- [reddit-v21-101](records/reddit-v21-101.json) — **ZenBusiness** — 12-month community management (Quimby Digital) — review; source: https://thebrandhopper.com/learning-resources/reddit-marketing-and-ai-visibility-a-12-month-case-study/
+- [reddit-v21-102](records/reddit-v21-102.json) — **Undisclosed US expat tax firm** — Client testimonial posts — review; source: https://tanweerali.substack.com/p/reddit-marketing-case-study-from
+- [reddit-v21-103](records/reddit-v21-103.json) — **Restream** — Competitor conquest ads — review; source: https://skipthenoisemedia.com/blog/reddit-ads-examples
+- [reddit-v21-104](records/reddit-v21-104.json) — **Sephora** — Beauty Directors AMA — review; source: https://upvotepartners.com/en/blog/reddit-ama
+- [reddit-v21-105](records/reddit-v21-105.json) — **Beyond Meat** — CEO Ethan Brown AMA — review; source: https://upvotepartners.com/en/blog/reddit-ama
+- [reddit-v21-106](records/reddit-v21-106.json) — **Deutsche Telekom** — Security and brand officer AMA — review; source: https://upvotepartners.com/en/blog/reddit-ama
+- [reddit-v21-107](records/reddit-v21-107.json) — **IBM** — Senior AI expert AMA — review; source: https://upvotepartners.com/en/blog/reddit-ama
+- [reddit-v21-108](records/reddit-v21-108.json) — **Samsung UK** — Galaxy S26 launch AMA — review; source: https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026
+- [reddit-v21-109](records/reddit-v21-109.json) — **SkinCeuticals Canada** — Dermatologist AMA on skin care by decade — review; source: https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026
+- [reddit-v21-110](records/reddit-v21-110.json) — **Patagonia** — Splitboarding AMA with a pro rider — review; source: https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026
+- [reddit-v21-111](records/reddit-v21-111.json) — **Samsung Canada** — Micro RGB TV launch AMA — review; source: https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026
+- [reddit-v21-112](records/reddit-v21-112.json) — **Electronic Arts** — Battlefront II unlock-cost reply (cautionary) — review; source: https://redditandweep.com/case-studies
+- [reddit-v21-113](records/reddit-v21-113.json) — **Woody Harrelson (Rampart)** — Film promo AMA (cautionary) — review; source: https://redditandweep.com/case-studies
+- [reddit-v21-114](records/reddit-v21-114.json) — **Morgan Freeman (Oblivion)** — Film promo AMA — review; source: https://redditandweep.com/case-studies
+- [reddit-v21-115](records/reddit-v21-115.json) — **Gillette** — Bear Grylls sponsored AMA — review; source: https://redditandweep.com/case-studies
+- [reddit-v21-116](records/reddit-v21-116.json) — **Laysara: Summit Kingdom** — Single r/gaming trailer post — review; source: https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/
+- [reddit-v21-117](records/reddit-v21-117.json) — **Automagical Nudge** — $1,075 Reddit Ads test (negative result) — review; source: https://blog.automagicalapps.com/reddit-ads-for-saas-1000-spent-zero-growth-heres-why/
+- [reddit-v21-118](records/reddit-v21-118.json) — **Paylocity** — SMB pipeline campaign, Q4 2025 — review; source: https://www.octane11.com/insights/insights-paylocity-reddit-case-study/
+- [reddit-v21-119](records/reddit-v21-119.json) — **Undisclosed client (Obility)** — B2B free-sample and video Reddit test — review; source: https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/
+- [reddit-v21-120](records/reddit-v21-120.json) — **Undisclosed B2B SaaS (7thGrowth)** — Organic participation lead generation — review; source: https://7thgrowth.com/case-study/forget-seo-we-got-a-client-500-leads-month-using-reddit-case-study/
+- [reddit-v21-121](records/reddit-v21-121.json) — **Undisclosed solo developer (turn-based roguelike)** — Holiday-season wishlist test, $925 spend — review; source: https://medium.com/kolektif-gamedev/how-i-spend-1000-on-reddit-ads-f855662729a5
+- [reddit-v21-122](records/reddit-v21-122.json) — **Danchi Days (Melos Han-Tani)** — Wishlist ads, Dec 2025 to Apr 2026 — review; source: https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was/
+- [reddit-v21-123](records/reddit-v21-123.json) — **Brooks Running** — Max campaigns beta — review; source: https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/
+- [reddit-v21-124](records/reddit-v21-124.json) — **Undisclosed developer-tool client (Promoted)** — Ten-week sign-up campaign — review; source: https://promoted.com/blog/how-to-run-reddit-ads-like-google-ads-for-a-developer-tool/
+- [reddit-v21-125](records/reddit-v21-125.json) — **Undisclosed enterprise AI platform (42DM)** — Reddit cost-per-lead optimisation — review; source: https://42dm.net/reddit-ads-cost-for-b2b/
+- [reddit-v21-126](records/reddit-v21-126.json) — **Undisclosed retail brand (WITHIN)** — Reddit Collection Ads — review; source: https://everything-pr.com/best-reddit-marketing-agencies
+- [reddit-v21-127](records/reddit-v21-127.json) — **Undisclosed consumer automotive company (Karmic)** — Brand-owned subreddit build — review; source: https://www.withkarmic.com/reddit-seo-ai-visibility
+- [reddit-v21-128](records/reddit-v21-128.json) — **Liquid I.V.** — Reddit AMA campaign — review; source: https://www.verticality.co/blog/best-reddit-ads-agencies/
+- [reddit-v21-129](records/reddit-v21-129.json) — **Asurion** — Reputation and r/Asurion moderation rebuild — review; source: https://www.onely.com/blog/best-organic-reddit-marketing-agency/
+- [reddit-v21-130](records/reddit-v21-130.json) — **Undisclosed online learning platform (Growth Marketing Pro)** — Organic Reddit programme — review; source: https://everything-pr.com/best-reddit-marketing-agencies
+- [reddit-v21-131](records/reddit-v21-131.json) — **Undisclosed client (Online Optimism)** — Organic Reddit engagement — review; source: https://everything-pr.com/best-reddit-marketing-agencies
+- [reddit-v21-132](records/reddit-v21-132.json) — **Bitly** — Organic Reddit programme with paid pilot (Foundation) — rejected; source: https://www.verticality.co/blog/best-reddit-ads-agencies/
+- [reddit-v21-133](records/reddit-v21-133.json) — **Haworth** — Sponsored discussion thread on chairs — review; source: https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b
+- [reddit-v21-134](records/reddit-v21-134.json) — **JCPenney** — Spoiler Ads autumn campaign — review; source: https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b
+- [reddit-v21-135](records/reddit-v21-135.json) — **OpsLevel** — Developer-subreddit demo video — review; source: https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b
+- [reddit-v21-136](records/reddit-v21-136.json) — **Caliber Fitness** — Plain-text ad that seeded r/caliber community — review; source: https://influencermarketinghub.com/reddit-campaigns/
+- [reddit-v21-137](records/reddit-v21-137.json) — **Ad Council** — COVID-19 vaccine education AMAs — review; source: https://influencermarketinghub.com/reddit-campaigns/
+- [reddit-v21-138](records/reddit-v21-138.json) — **Undisclosed indie developer (buzzabout r/gamedev Jan 24 2026)** — $500 wishlist test with matched credit — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-139](records/reddit-v21-139.json) — **Undisclosed indie developer (buzzabout r/gamedev Sep 24 2025)** — Wishlist campaign, €3,594 — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-140](records/reddit-v21-140.json) — **Undisclosed indie developer (buzzabout r/gamedev Dec 4 2025)** — Wishlist campaign, $522 — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-141](records/reddit-v21-141.json) — **Undisclosed founder (buzzabout r/b2bmarketing Mar 3 2026)** — 30-day B2B SaaS ad test (negative result) — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-142](records/reddit-v21-142.json) — **Undisclosed advertiser (buzzabout r/Entrepreneur Nov 29 2025)** — $1,000 test (negative result) — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-143](records/reddit-v21-143.json) — **Undisclosed advertiser (buzzabout r/SideProject Aug 12 2025)** — Video ads for app installs (negative result) — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-144](records/reddit-v21-144.json) — **Undisclosed indie developer (buzzabout r/gamedev Dec 12 2025)** — €500 wishlist test (negative result) — review; source: https://buzzabout.ai/blog/reddit-marketing
+- [reddit-v21-145](records/reddit-v21-145.json) — **Audi** — e-tron celebrity video AMAs — review; source: https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/
+- [reddit-v21-146](records/reddit-v21-146.json) — **Dos Toros Taqueria** — Geo-targeted new-store promoted posts — review; source: https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/
+- [reddit-v21-147](records/reddit-v21-147.json) — **The Washington Post** — Publisher account participation — rejected; source: https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/
+- [reddit-v21-148](records/reddit-v21-148.json) — **Novo Nordisk** — It's Bigger Than Me obesity AMA — review; source: https://shortyawards.com/15th/its-bigger-than-me-a-reddit-ask-me-anything-campaign
+- [reddit-v21-149](records/reddit-v21-149.json) — **Boston University** — Memory manipulation research AMA — review; source: https://shortyawards.com/12th/making-memory-manipulation-memorable-reimagining-research-promotion
+- [reddit-v21-150](records/reddit-v21-150.json) — **Verity (Improve the News Foundation)** — 2024 Reddit presence — review; source: https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1
+- [reddit-v21-151](records/reddit-v21-151.json) — **Philadelphia Cream Cheese** — Chivelord activation — review; source: https://searchverseinsights.substack.com/p/better-social-media-marketing-starts
+- [reddit-v21-152](records/reddit-v21-152.json) — **United Airlines** — Lost Pokemon binder response — review; source: https://searchverseinsights.substack.com/p/better-social-media-marketing-starts
+- [reddit-v21-153](records/reddit-v21-153.json) — **Song of Iron** — Announcement and anniversary Reddit posts — review; source: https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/
+- [reddit-v21-154](records/reddit-v21-154.json) — **Undisclosed print-on-demand platform (Undecided Agency)** — Cost-per-signup rebuild — review; source: https://www.undecided.agency/blog/categories/case-studies
+- [reddit-v21-155](records/reddit-v21-155.json) — **Undisclosed app (Undecided Agency)** — $3,660 app-install campaign — review; source: https://www.undecided.agency/blog/categories/case-studies
+- [reddit-v21-156](records/reddit-v21-156.json) — **Undisclosed advertiser (Undecided Agency Max test)** — Reddit Max scaling test — review; source: https://www.undecided.agency/blog/categories/case-studies
+- [reddit-v21-157](records/reddit-v21-157.json) — **TaskRay** — Reddit Ads test (negative result, paused April 2026) — review; source: https://growthhackers.digital/top-5-reddit-marketing-agencies-in-2026-organic-growth-ai-visibility-reddit-ads/
+

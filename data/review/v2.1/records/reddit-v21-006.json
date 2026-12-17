@@ -1,0 +1,227 @@
+{
+  "case_study_id": "reddit-v21-006",
+  "source_record_id": "reddit-case-010",
+  "title": "Skip front-page takeover",
+  "company": {
+    "name": "Skip",
+    "stable_id": "company:skip",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:skip::skip-front-page-takeover",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Mass awareness",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Front-page takeover",
+    "Carousel ads",
+    "Branded posts"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Front-page takeover",
+    "Carousel ads",
+    "Branded posts"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Front-page takeover",
+    "Carousel ads",
+    "Branded posts"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "brand_awareness_lift",
+      "value": 9.8,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-006-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": "low: vendor blog retelling Reddit's page",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/skip",
+  "content_source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-006-01",
+      "url": "https://www.superside.com/blog/reddit-marketing-examples",
+      "published": null,
+      "excerpt": "9.8-point increase in brand awareness",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-006.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "target_audience",
+    "subreddit_strategy",
+    "creative_strategy",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "skip::skip-front-page-takeover",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-095",
+        "title": "Skip launches its rebrand with Reddit community creative",
+        "company": "Skip",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/skip"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:skip",
+      "type": "company",
+      "name": "Skip",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "id": "campaign:skip::skip-front-page-takeover",
+      "type": "campaign",
+      "name": "Skip front-page takeover",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "id": "tactic:front-page-takeover",
+      "type": "tactic",
+      "name": "Front-page takeover",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "id": "tactic:carousel-ads",
+      "type": "tactic",
+      "name": "Carousel ads",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "id": "tactic:branded-posts",
+      "type": "tactic",
+      "name": "Branded posts",
+      "source_reference": "evidence:reddit-v21-006-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:skip",
+      "predicate": "ran",
+      "object": "campaign:skip::skip-front-page-takeover",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "subject": "campaign:skip::skip-front-page-takeover",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "subject": "campaign:skip::skip-front-page-takeover",
+      "predicate": "used",
+      "object": "tactic:front-page-takeover",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "subject": "campaign:skip::skip-front-page-takeover",
+      "predicate": "used",
+      "object": "tactic:carousel-ads",
+      "source_reference": "evidence:reddit-v21-006-01"
+    },
+    {
+      "subject": "campaign:skip::skip-front-page-takeover",
+      "predicate": "used",
+      "object": "tactic:branded-posts",
+      "source_reference": "evidence:reddit-v21-006-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-010",
+    "evidence_references": [
+      "evidence:reddit-v21-006-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-010",
+    "company_name": "Skip",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/skip",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+    "source_confidence": "low",
+    "campaign_name": "Skip front-page takeover",
+    "campaign_objective": "Mass awareness",
+    "campaign_format": [
+      "Front-page takeover",
+      "Carousel ads",
+      "Branded posts"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "brand_awareness_lift",
+          "value": 9.8,
+          "unit": "points"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.superside.com/blog/reddit-marketing-examples",
+        "excerpt": "9.8-point increase in brand awareness"
+      }
+    ],
+    "fields_not_found": [
+      "target_audience",
+      "subreddit_strategy",
+      "creative_strategy",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "low: vendor blog retelling Reddit's page"
+  }
+}
+

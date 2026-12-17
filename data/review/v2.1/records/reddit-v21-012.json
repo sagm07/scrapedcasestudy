@@ -1,0 +1,211 @@
+{
+  "case_study_id": "reddit-v21-012",
+  "source_record_id": "reddit-case-034",
+  "title": "Ulta Beauty holiday Dynamic Product Ads",
+  "company": {
+    "name": "Ulta Beauty",
+    "stable_id": "company:ulta-beauty",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Drive holiday traffic and sales",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Dynamic Product Ads"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Dynamic Product Ads"
+  ],
+  "tools": [
+    "Rise (agency, per its own page: https://meetrise.com/case-study/ulta-reddit-holiday-marketing)"
+  ],
+  "engagement_method": [
+    "Dynamic Product Ads"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "roas",
+      "value": 66,
+      "unit": "percent higher",
+      "comparison": "year over year",
+      "source_reference": "evidence:reddit-v21-012-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "roas_peak_thanksgiving",
+      "value": 9,
+      "unit": "x",
+      "source_reference": "evidence:reddit-v21-012-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "secondary_restatement_of_reddit_figures",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa",
+  "content_source_url": "https://rocketium.ai/academy/all/reddit-ad-specs",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-012-01",
+      "url": "https://rocketium.ai/academy/all/reddit-ad-specs",
+      "published": null,
+      "excerpt": "66% higher ROAS year over year and a 9x ROAS spike",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-012.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "target_audience",
+    "subreddit_strategy",
+    "creative_strategy",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-121",
+        "title": "Ulta Beauty uses Dynamic Product Ads for holiday shopping",
+        "company": "Ulta Beauty",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:ulta-beauty",
+      "type": "company",
+      "name": "Ulta Beauty",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-012-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-012-01"
+    },
+    {
+      "id": "campaign:ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+      "type": "campaign",
+      "name": "Ulta Beauty holiday Dynamic Product Ads",
+      "source_reference": "evidence:reddit-v21-012-01"
+    },
+    {
+      "id": "tactic:dynamic-product-ads",
+      "type": "tactic",
+      "name": "Dynamic Product Ads",
+      "source_reference": "evidence:reddit-v21-012-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:ulta-beauty",
+      "predicate": "ran",
+      "object": "campaign:ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+      "source_reference": "evidence:reddit-v21-012-01"
+    },
+    {
+      "subject": "campaign:ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-012-01"
+    },
+    {
+      "subject": "campaign:ulta-beauty::ulta-beauty-holiday-dynamic-product-ads",
+      "predicate": "used",
+      "object": "tactic:dynamic-product-ads",
+      "source_reference": "evidence:reddit-v21-012-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-034",
+    "evidence_references": [
+      "evidence:reddit-v21-012-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-034",
+    "company_name": "Ulta Beauty",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://rocketium.ai/academy/all/reddit-ad-specs",
+    "source_confidence": "medium",
+    "campaign_name": "Ulta Beauty holiday Dynamic Product Ads",
+    "campaign_objective": "Drive holiday traffic and sales",
+    "campaign_format": [
+      "Dynamic Product Ads"
+    ],
+    "tools_used": [
+      "Rise (agency, per its own page: https://meetrise.com/case-study/ulta-reddit-holiday-marketing)"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "roas",
+          "value": 66,
+          "unit": "percent higher",
+          "comparison": "year over year"
+        },
+        {
+          "metric": "roas_peak_thanksgiving",
+          "value": 9,
+          "unit": "x"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://rocketium.ai/academy/all/reddit-ad-specs",
+        "excerpt": "66% higher ROAS year over year and a 9x ROAS spike"
+      }
+    ],
+    "fields_not_found": [
+      "target_audience",
+      "subreddit_strategy",
+      "creative_strategy",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "secondary_restatement_of_reddit_figures"
+  }
+}
+

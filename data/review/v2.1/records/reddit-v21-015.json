@@ -1,0 +1,330 @@
+{
+  "case_study_id": "reddit-v21-015",
+  "source_record_id": "reddit-case-041",
+  "title": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+  "company": {
+    "name": "Which? (agency: Brainlabs)",
+    "stable_id": "company:which-agency-brainlabs",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Keep Which? top of mind, reach consumers looking for authentic experiences, deliver measurable return and position Which? as a consumer advocate",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Which? core audience, described as 2.2x more likely to use forums for research",
+  "subreddit_strategy": [
+    "Interest-based targeting into subreddits with high-stakes consumer discussions"
+  ],
+  "subreddits": [],
+  "campaign_formats": [
+    "Category Takeovers (Travel, Grocery & Loyalty Programs, Financial Services)",
+    "Free Form Ads"
+  ],
+  "creative_strategy": "Native, helpful, conversational copy; Free Form Ads written like short informative articles",
+  "execution_steps": [
+    "Initial campaign with strong early results",
+    "Two-year testing roadmap",
+    "Cross-agency planning across media, creative and content, with Reddit's strategy team"
+  ],
+  "tactics": [
+    "Category Takeovers (Travel, Grocery & Loyalty Programs, Financial Services)",
+    "Free Form Ads",
+    "Initial campaign with strong early results",
+    "Two-year testing roadmap",
+    "Cross-agency planning across media, creative and content, with Reddit's strategy team"
+  ],
+  "tools": [
+    "Reddit AI copywriter tools",
+    "Media Mix Modelling"
+  ],
+  "engagement_method": [
+    "Category Takeovers (Travel, Grocery & Loyalty Programs, Financial Services)",
+    "Free Form Ads"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "return on investment",
+      "value": 7.8,
+      "unit": "GBP per GBP 1 spent",
+      "comparison": "paid portfolio average £2.40; brand paid search £9.30; non-brand search £1.86",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "time on site",
+      "value": 1.6,
+      "unit": "x",
+      "comparison": "visitors from other social platforms",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "aided brand awareness lift (Category Takeovers)",
+      "value": 5.4,
+      "unit": "points",
+      "comparison": "page compares this with broad interest targeting",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "awareness lift ('Mortgage Rates' content)",
+      "value": 12.4,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "ad awareness lift (Free Form Ads)",
+      "value": 11.5,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "click-through rate rank in media mix",
+      "value": 1,
+      "unit": "rank",
+      "source_reference": "evidence:reddit-v21-015-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "agency_case_study",
+  "attribution_method": "Media Mix Modelling (MMM)",
+  "key_learnings": [
+    "Community targeting through takeovers beat broad interest targeting on aided awareness",
+    "Free Form Ads were the strongest format for ad awareness"
+  ],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+  "content_source_url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-015-01",
+      "url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+      "published": null,
+      "excerpt": "For every £1 spent on Reddit, Which? generated £7.80.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-015.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-142",
+        "title": "Which? and Brainlabs generate £7.80 ROI per pound on Reddit",
+        "company": "Which?",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:which-agency-brainlabs",
+      "type": "company",
+      "name": "Which? (agency: Brainlabs)",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "type": "campaign",
+      "name": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "tactic:category-takeovers-travel-grocery-loyalty-programs-financial-services",
+      "type": "tactic",
+      "name": "Category Takeovers (Travel, Grocery & Loyalty Programs, Financial Services)",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "tactic:free-form-ads",
+      "type": "tactic",
+      "name": "Free Form Ads",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "tactic:initial-campaign-with-strong-early-results",
+      "type": "tactic",
+      "name": "Initial campaign with strong early results",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "tactic:two-year-testing-roadmap",
+      "type": "tactic",
+      "name": "Two-year testing roadmap",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "id": "tactic:cross-agency-planning-across-media-creative-and-content-with-reddit-s-strategy-team",
+      "type": "tactic",
+      "name": "Cross-agency planning across media, creative and content, with Reddit's strategy team",
+      "source_reference": "evidence:reddit-v21-015-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:which-agency-brainlabs",
+      "predicate": "ran",
+      "object": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used",
+      "object": "tactic:category-takeovers-travel-grocery-loyalty-programs-financial-services",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used",
+      "object": "tactic:free-form-ads",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used",
+      "object": "tactic:initial-campaign-with-strong-early-results",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used",
+      "object": "tactic:two-year-testing-roadmap",
+      "source_reference": "evidence:reddit-v21-015-01"
+    },
+    {
+      "subject": "campaign:which-agency-brainlabs::which-cracking-reddit-s-culture-code-which-is-the-advertiser-brainlabs-is-its-agency",
+      "predicate": "used",
+      "object": "tactic:cross-agency-planning-across-media-creative-and-content-with-reddit-s-strategy-team",
+      "source_reference": "evidence:reddit-v21-015-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-041",
+    "evidence_references": [
+      "evidence:reddit-v21-015-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-041",
+    "company_name": "Which? (agency: Brainlabs)",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+    "source_confidence": "medium",
+    "campaign_name": "Which?: Cracking Reddit's Culture Code (Which? is the advertiser; Brainlabs is its agency)",
+    "match_note": "A third-party agency roundup (everything-pr.com) attributes the same £7.80 figure to Reddit's Brainlabs case study.",
+    "campaign_objective": "Keep Which? top of mind, reach consumers looking for authentic experiences, deliver measurable return and position Which? as a consumer advocate",
+    "target_audience": "Which? core audience, described as 2.2x more likely to use forums for research",
+    "subreddit_strategy": [
+      "Interest-based targeting into subreddits with high-stakes consumer discussions"
+    ],
+    "campaign_format": [
+      "Category Takeovers (Travel, Grocery & Loyalty Programs, Financial Services)",
+      "Free Form Ads"
+    ],
+    "creative_strategy": "Native, helpful, conversational copy; Free Form Ads written like short informative articles",
+    "tools_used": [
+      "Reddit AI copywriter tools",
+      "Media Mix Modelling"
+    ],
+    "execution_workflow": [
+      "Initial campaign with strong early results",
+      "Two-year testing roadmap",
+      "Cross-agency planning across media, creative and content, with Reddit's strategy team"
+    ],
+    "attribution_method": "Media Mix Modelling (MMM)",
+    "key_learnings": [
+      "Community targeting through takeovers beat broad interest targeting on aided awareness",
+      "Free Form Ads were the strongest format for ad awareness"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "return on investment",
+          "value": 7.8,
+          "unit": "GBP per GBP 1 spent",
+          "comparison": "paid portfolio average £2.40; brand paid search £9.30; non-brand search £1.86"
+        },
+        {
+          "metric": "time on site",
+          "value": 1.6,
+          "unit": "x",
+          "comparison": "visitors from other social platforms"
+        },
+        {
+          "metric": "aided brand awareness lift (Category Takeovers)",
+          "value": 5.4,
+          "unit": "points",
+          "comparison": "page compares this with broad interest targeting"
+        },
+        {
+          "metric": "awareness lift ('Mortgage Rates' content)",
+          "value": 12.4,
+          "unit": "points"
+        },
+        {
+          "metric": "ad awareness lift (Free Form Ads)",
+          "value": 11.5,
+          "unit": "points"
+        },
+        {
+          "metric": "click-through rate rank in media mix",
+          "value": 1,
+          "unit": "rank"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.brainlabsdigital.com/work/cracking-reddits-culture-code/",
+        "excerpt": "For every £1 spent on Reddit, Which? generated £7.80."
+      }
+    ],
+    "fields_not_found": [],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "agency_case_study"
+  }
+}
+

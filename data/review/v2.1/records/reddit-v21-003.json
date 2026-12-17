@@ -1,0 +1,332 @@
+{
+  "case_study_id": "reddit-v21-003",
+  "source_record_id": "reddit-case-007",
+  "title": "2022 Outlander launch",
+  "company": {
+    "name": "Mitsubishi",
+    "stable_id": "company:mitsubishi",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:mitsubishi::2022-outlander-launch",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Raise awareness and brand affinity and reach new audiences",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Auto enthusiasts, tech and entertainment communities",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Auction",
+    "Category takeover",
+    "Promoted video"
+  ],
+  "creative_strategy": "Outsider tone matched to Reddit conversations, highlighting new tech features",
+  "execution_steps": [],
+  "tactics": [
+    "Auction",
+    "Category takeover",
+    "Promoted video"
+  ],
+  "tools": [
+    "Jan Kelley (agency)"
+  ],
+  "engagement_method": [
+    "Auction",
+    "Category takeover",
+    "Promoted video"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "new_visitor_share_of_reddit_traffic",
+      "value": 99,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-003-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "unduplicated_audience",
+      "value": "20-50",
+      "unit": "percent",
+      "comparison": "vs other social platforms",
+      "source_reference": "evidence:reddit-v21-003-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "reach_per_dollar",
+      "value": 62,
+      "unit": "percent higher",
+      "comparison": "vs other social channels",
+      "source_reference": "evidence:reddit-v21-003-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "trade_press",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+  "content_source_url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-003-01",
+      "url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+      "published": "2021-11-11",
+      "excerpt": "audiences that we struggle to reach on other platforms",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-003.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [
+    {
+      "campaign_name": "RVR Megapost",
+      "content_source_url": "https://jankelley.com/work/mitsubishi-motors-canada/",
+      "source_confidence": "agency_reported",
+      "subreddit_strategy": [
+        "r/BananasForScale"
+      ],
+      "campaign_format": [
+        "Megapost"
+      ],
+      "creative_strategy": "iPhone photos using bananas to show RVR space",
+      "reported_metrics": [
+        {
+          "metric": "impressions",
+          "value": 5200000,
+          "unit": "minimum count"
+        },
+        {
+          "metric": "cpm_efficiency",
+          "value": 58,
+          "unit": "percent better",
+          "comparison": "vs auto benchmark"
+        },
+        {
+          "metric": "cpc_efficiency",
+          "value": 65,
+          "unit": "percent better",
+          "comparison": "vs auto benchmark"
+        },
+        {
+          "metric": "engagement_time",
+          "value": 41,
+          "unit": "percent higher",
+          "comparison": "vs industry standard"
+        }
+      ]
+    }
+  ],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "mitsubishi::2022-outlander-launch",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-092",
+        "title": "Mitsubishi answers Canadian EV questions to promote the Outlander PHEV",
+        "company": "Mitsubishi Motors Canada",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:mitsubishi",
+      "type": "company",
+      "name": "Mitsubishi",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "id": "campaign:mitsubishi::2022-outlander-launch",
+      "type": "campaign",
+      "name": "2022 Outlander launch",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "id": "tactic:auction",
+      "type": "tactic",
+      "name": "Auction",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "id": "tactic:category-takeover",
+      "type": "tactic",
+      "name": "Category takeover",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "id": "tactic:promoted-video",
+      "type": "tactic",
+      "name": "Promoted video",
+      "source_reference": "evidence:reddit-v21-003-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:mitsubishi",
+      "predicate": "ran",
+      "object": "campaign:mitsubishi::2022-outlander-launch",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "subject": "campaign:mitsubishi::2022-outlander-launch",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "subject": "campaign:mitsubishi::2022-outlander-launch",
+      "predicate": "used",
+      "object": "tactic:auction",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "subject": "campaign:mitsubishi::2022-outlander-launch",
+      "predicate": "used",
+      "object": "tactic:category-takeover",
+      "source_reference": "evidence:reddit-v21-003-01"
+    },
+    {
+      "subject": "campaign:mitsubishi::2022-outlander-launch",
+      "predicate": "used",
+      "object": "tactic:promoted-video",
+      "source_reference": "evidence:reddit-v21-003-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-007",
+    "evidence_references": [
+      "evidence:reddit-v21-003-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-007",
+    "company_name": "Mitsubishi",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+    "source_confidence": "medium",
+    "campaign_name": "2022 Outlander launch",
+    "campaign_objective": "Raise awareness and brand affinity and reach new audiences",
+    "target_audience": "Auto enthusiasts, tech and entertainment communities",
+    "campaign_format": [
+      "Auction",
+      "Category takeover",
+      "Promoted video"
+    ],
+    "creative_strategy": "Outsider tone matched to Reddit conversations, highlighting new tech features",
+    "tools_used": [
+      "Jan Kelley (agency)"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "new_visitor_share_of_reddit_traffic",
+          "value": 99,
+          "unit": "percent"
+        },
+        {
+          "metric": "unduplicated_audience",
+          "value": "20-50",
+          "unit": "percent",
+          "comparison": "vs other social platforms"
+        },
+        {
+          "metric": "reach_per_dollar",
+          "value": 62,
+          "unit": "percent higher",
+          "comparison": "vs other social channels"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://mediaincanada.com/2021/11/11/verdict-mitsubishi-reaches-new-audiences-with-reddit/",
+        "published": "2021-11-11",
+        "excerpt": "audiences that we struggle to reach on other platforms"
+      }
+    ],
+    "additional_campaigns": [
+      {
+        "campaign_name": "RVR Megapost",
+        "content_source_url": "https://jankelley.com/work/mitsubishi-motors-canada/",
+        "source_confidence": "agency_reported",
+        "subreddit_strategy": [
+          "r/BananasForScale"
+        ],
+        "campaign_format": [
+          "Megapost"
+        ],
+        "creative_strategy": "iPhone photos using bananas to show RVR space",
+        "reported_metrics": [
+          {
+            "metric": "impressions",
+            "value": 5200000,
+            "unit": "minimum count"
+          },
+          {
+            "metric": "cpm_efficiency",
+            "value": 58,
+            "unit": "percent better",
+            "comparison": "vs auto benchmark"
+          },
+          {
+            "metric": "cpc_efficiency",
+            "value": 65,
+            "unit": "percent better",
+            "comparison": "vs auto benchmark"
+          },
+          {
+            "metric": "engagement_time",
+            "value": 41,
+            "unit": "percent higher",
+            "comparison": "vs industry standard"
+          }
+        ]
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "trade_press"
+  }
+}
+

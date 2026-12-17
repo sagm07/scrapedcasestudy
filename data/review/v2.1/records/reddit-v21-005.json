@@ -1,0 +1,321 @@
+{
+  "case_study_id": "reddit-v21-005",
+  "source_record_id": "reddit-case-009",
+  "title": "Samsung Switchers Anonymous",
+  "company": {
+    "name": "Samsung",
+    "stable_id": "company:samsung",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:samsung::samsung-switchers-anonymous",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Raise Foldables awareness and purchase intent among undecided and Apple users",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Gen Z and Reddit users considering a switch from Apple",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Original video episodes from u/SamsungMobileUS"
+  ],
+  "creative_strategy": "Support-group style series answering common switching concerns",
+  "execution_steps": [
+    "Research Reddit switching conversations",
+    "Produce six episodes",
+    "Make community-inspired follow-ups"
+  ],
+  "tactics": [
+    "Original video episodes from u/SamsungMobileUS",
+    "Research Reddit switching conversations",
+    "Produce six episodes",
+    "Make community-inspired follow-ups"
+  ],
+  "tools": [
+    "Publicis (paid social)",
+    "Subtropic Studios (production)",
+    "Kantar (cited for metrics)"
+  ],
+  "engagement_method": [
+    "Original video episodes from u/SamsungMobileUS"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "brand_favorability_lift_phase_1",
+      "value": 14.7,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "purchase_intent_lift_phase_1",
+      "value": 11.6,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "brand_favorability_lift_follow_up",
+      "value": 10.1,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "purchase_intent_lift_follow_up",
+      "value": 10.2,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "purchase_intent_lift_apple_users",
+      "value": 9,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "view_through_rate",
+      "value": 1.44,
+      "unit": "x",
+      "comparison": "Reddit platform average",
+      "source_reference": "evidence:reddit-v21-005-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "award_entry_submitted_by_reddit",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+  "content_source_url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-005-01",
+      "url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+      "published": null,
+      "excerpt": "allowed people to talk about switching to Samsung without judgement",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-005.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [
+    {
+      "campaign_name": "Samsung 5G on r/explainlikeimfive (2021)",
+      "content_source_url": "https://www.marketingdive.com/news/reddit-sets-up-in-house-creative-agency-karmalab-to-scale-ad-business/600152/",
+      "source_confidence": "trade_press",
+      "subreddit_strategy": "Ask in r/explainlikeimfive, then promote the best answers site-wide"
+    }
+  ],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "samsung::samsung-switchers-anonymous",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-094",
+        "title": "Samsung uses Switchers Anonymous to promote Galaxy Z Fold devices",
+        "company": "Samsung",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:samsung",
+      "type": "company",
+      "name": "Samsung",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "campaign:samsung::samsung-switchers-anonymous",
+      "type": "campaign",
+      "name": "Samsung Switchers Anonymous",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "tactic:original-video-episodes-from-u-samsungmobileus",
+      "type": "tactic",
+      "name": "Original video episodes from u/SamsungMobileUS",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "tactic:research-reddit-switching-conversations",
+      "type": "tactic",
+      "name": "Research Reddit switching conversations",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "tactic:produce-six-episodes",
+      "type": "tactic",
+      "name": "Produce six episodes",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "id": "tactic:make-community-inspired-follow-ups",
+      "type": "tactic",
+      "name": "Make community-inspired follow-ups",
+      "source_reference": "evidence:reddit-v21-005-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:samsung",
+      "predicate": "ran",
+      "object": "campaign:samsung::samsung-switchers-anonymous",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "subject": "campaign:samsung::samsung-switchers-anonymous",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "subject": "campaign:samsung::samsung-switchers-anonymous",
+      "predicate": "used",
+      "object": "tactic:original-video-episodes-from-u-samsungmobileus",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "subject": "campaign:samsung::samsung-switchers-anonymous",
+      "predicate": "used",
+      "object": "tactic:research-reddit-switching-conversations",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "subject": "campaign:samsung::samsung-switchers-anonymous",
+      "predicate": "used",
+      "object": "tactic:produce-six-episodes",
+      "source_reference": "evidence:reddit-v21-005-01"
+    },
+    {
+      "subject": "campaign:samsung::samsung-switchers-anonymous",
+      "predicate": "used",
+      "object": "tactic:make-community-inspired-follow-ups",
+      "source_reference": "evidence:reddit-v21-005-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-009",
+    "evidence_references": [
+      "evidence:reddit-v21-005-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-009",
+    "company_name": "Samsung",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+    "source_confidence": "medium",
+    "campaign_name": "Samsung Switchers Anonymous",
+    "campaign_objective": "Raise Foldables awareness and purchase intent among undecided and Apple users",
+    "target_audience": "Gen Z and Reddit users considering a switch from Apple",
+    "campaign_format": [
+      "Original video episodes from u/SamsungMobileUS"
+    ],
+    "creative_strategy": "Support-group style series answering common switching concerns",
+    "tools_used": [
+      "Publicis (paid social)",
+      "Subtropic Studios (production)",
+      "Kantar (cited for metrics)"
+    ],
+    "execution_workflow": [
+      "Research Reddit switching conversations",
+      "Produce six episodes",
+      "Make community-inspired follow-ups"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "brand_favorability_lift_phase_1",
+          "value": 14.7,
+          "unit": "points"
+        },
+        {
+          "metric": "purchase_intent_lift_phase_1",
+          "value": 11.6,
+          "unit": "points"
+        },
+        {
+          "metric": "brand_favorability_lift_follow_up",
+          "value": 10.1,
+          "unit": "points"
+        },
+        {
+          "metric": "purchase_intent_lift_follow_up",
+          "value": 10.2,
+          "unit": "points"
+        },
+        {
+          "metric": "purchase_intent_lift_apple_users",
+          "value": 9,
+          "unit": "points"
+        },
+        {
+          "metric": "view_through_rate",
+          "value": 1.44,
+          "unit": "x",
+          "comparison": "Reddit platform average"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/17th/samsung-switchers-anonymous",
+        "excerpt": "allowed people to talk about switching to Samsung without judgement"
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "additional_campaigns": [
+      {
+        "campaign_name": "Samsung 5G on r/explainlikeimfive (2021)",
+        "content_source_url": "https://www.marketingdive.com/news/reddit-sets-up-in-house-creative-agency-karmalab-to-scale-ad-business/600152/",
+        "source_confidence": "trade_press",
+        "subreddit_strategy": "Ask in r/explainlikeimfive, then promote the best answers site-wide"
+      }
+    ],
+    "source_confidence_note": "award_entry_submitted_by_reddit"
+  }
+}
+

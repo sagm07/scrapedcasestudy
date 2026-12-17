@@ -1,0 +1,182 @@
+{
+  "case_study_id": "reddit-v21-007",
+  "source_record_id": "reddit-case-015",
+  "title": "Battlefield 6",
+  "company": {
+    "name": "Electronic Arts (Battlefield 6)",
+    "stable_id": "company:electronic-arts-battlefield-6",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:electronic-arts-battlefield-6::battlefield-6",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": null,
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Interactive ads"
+  ],
+  "creative_strategy": "Show live in-game data inside the Battlefield community via a custom API integration",
+  "execution_steps": [],
+  "tactics": [
+    "Interactive ads"
+  ],
+  "tools": [
+    "Custom API integration"
+  ],
+  "engagement_method": [
+    "Interactive ads"
+  ],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "reddit_executive_interview",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6",
+  "content_source_url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-007-01",
+      "url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+      "published": null,
+      "excerpt": "we created a custom API integration",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-007.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "campaign_objective",
+    "target_audience",
+    "subreddit_strategy",
+    "execution_workflow",
+    "results",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "electronic-arts-battlefield-6::battlefield-6",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-101",
+        "title": "EA Battlefield 6 turns player moments into launch creative",
+        "company": "Electronic Arts",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:electronic-arts-battlefield-6",
+      "type": "company",
+      "name": "Electronic Arts (Battlefield 6)",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-007-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-007-01"
+    },
+    {
+      "id": "campaign:electronic-arts-battlefield-6::battlefield-6",
+      "type": "campaign",
+      "name": "Battlefield 6",
+      "source_reference": "evidence:reddit-v21-007-01"
+    },
+    {
+      "id": "tactic:interactive-ads",
+      "type": "tactic",
+      "name": "Interactive ads",
+      "source_reference": "evidence:reddit-v21-007-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:electronic-arts-battlefield-6",
+      "predicate": "ran",
+      "object": "campaign:electronic-arts-battlefield-6::battlefield-6",
+      "source_reference": "evidence:reddit-v21-007-01"
+    },
+    {
+      "subject": "campaign:electronic-arts-battlefield-6::battlefield-6",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-007-01"
+    },
+    {
+      "subject": "campaign:electronic-arts-battlefield-6::battlefield-6",
+      "predicate": "used",
+      "object": "tactic:interactive-ads",
+      "source_reference": "evidence:reddit-v21-007-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-015",
+    "evidence_references": [
+      "evidence:reddit-v21-007-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-015",
+    "company_name": "Electronic Arts (Battlefield 6)",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+    "source_confidence": "medium",
+    "campaign_name": "Battlefield 6",
+    "campaign_format": [
+      "Interactive ads"
+    ],
+    "creative_strategy": "Show live in-game data inside the Battlefield community via a custom API integration",
+    "tools_used": [
+      "Custom API integration"
+    ],
+    "source_evidence": [
+      {
+        "url": "https://mediacat.uk/reddit-ai-hasnt-changed-our-strategy-at-all/",
+        "excerpt": "we created a custom API integration"
+      }
+    ],
+    "fields_not_found": [
+      "campaign_objective",
+      "target_audience",
+      "subreddit_strategy",
+      "execution_workflow",
+      "results",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "reddit_executive_interview"
+  }
+}
+

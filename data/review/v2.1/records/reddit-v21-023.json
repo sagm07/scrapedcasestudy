@@ -1,0 +1,295 @@
+{
+  "case_study_id": "reddit-v21-023",
+  "source_record_id": "reddit-case-069",
+  "title": "Toyota Sienna x Reddit (2021 model)",
+  "company": {
+    "name": "Toyota",
+    "stable_id": "company:toyota",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": null,
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Ad with comment prompt",
+    "Custom car designs"
+  ],
+  "creative_strategy": "Turn commenters' small-business ideas into digitally modified Siennas",
+  "execution_steps": [
+    "Post engagement prompt",
+    "Collect ideas from comments",
+    "Design five modified vehicles"
+  ],
+  "tactics": [
+    "Ad with comment prompt",
+    "Custom car designs",
+    "Post engagement prompt",
+    "Collect ideas from comments",
+    "Design five modified vehicles"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Ad with comment prompt",
+    "Custom car designs"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "click_rate",
+      "value": 7,
+      "unit": "percent higher",
+      "comparison": "vs previous Toyota campaign",
+      "source_reference": "evidence:reddit-v21-023-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "production_partner_reported",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota",
+  "content_source_url": "https://www.thekonvoy.com/reddit-x-toyota/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-023-01",
+      "url": "https://www.thekonvoy.com/reddit-x-toyota/",
+      "published": null,
+      "excerpt": "digitally modified 2021 Toyota Siennas",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-023.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [
+    {
+      "campaign_name": "RAV4 Hybrid question ads (2016)",
+      "content_source_url": "https://www.joeyoungblood.com/social-media/toyota-extending-tv-ads-case-study/",
+      "source_confidence": "independent_blogger_analysis",
+      "campaign_format": [
+        "Question-title ads with embedded video"
+      ],
+      "creative_strategy": "Ask a question, reply in comments, reward top answers with Reddit Gold",
+      "reported_metrics": [
+        {
+          "metric": "engagement_points_with_gold_mention",
+          "value": "100-165",
+          "unit": "percent higher",
+          "comparison": "vs ads without the mention"
+        }
+      ]
+    }
+  ],
+  "raw_fields_not_found": [
+    "campaign_objective",
+    "target_audience",
+    "subreddit_strategy",
+    "tools_used",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "toyota::toyota-sienna-x-reddit-2021-model",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-195",
+        "title": "Toyota Germany ran an equal-budget A/B test of Reddit Max against standard campaigns",
+        "company": "Toyota Germany",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:toyota",
+      "type": "company",
+      "name": "Toyota",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "type": "campaign",
+      "name": "Toyota Sienna x Reddit (2021 model)",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "tactic:ad-with-comment-prompt",
+      "type": "tactic",
+      "name": "Ad with comment prompt",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "tactic:custom-car-designs",
+      "type": "tactic",
+      "name": "Custom car designs",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "tactic:post-engagement-prompt",
+      "type": "tactic",
+      "name": "Post engagement prompt",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "tactic:collect-ideas-from-comments",
+      "type": "tactic",
+      "name": "Collect ideas from comments",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "id": "tactic:design-five-modified-vehicles",
+      "type": "tactic",
+      "name": "Design five modified vehicles",
+      "source_reference": "evidence:reddit-v21-023-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:toyota",
+      "predicate": "ran",
+      "object": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used",
+      "object": "tactic:ad-with-comment-prompt",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used",
+      "object": "tactic:custom-car-designs",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used",
+      "object": "tactic:post-engagement-prompt",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used",
+      "object": "tactic:collect-ideas-from-comments",
+      "source_reference": "evidence:reddit-v21-023-01"
+    },
+    {
+      "subject": "campaign:toyota::toyota-sienna-x-reddit-2021-model",
+      "predicate": "used",
+      "object": "tactic:design-five-modified-vehicles",
+      "source_reference": "evidence:reddit-v21-023-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-069",
+    "evidence_references": [
+      "evidence:reddit-v21-023-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-069",
+    "company_name": "Toyota",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.thekonvoy.com/reddit-x-toyota/",
+    "source_confidence": "medium",
+    "campaign_name": "Toyota Sienna x Reddit (2021 model)",
+    "campaign_format": [
+      "Ad with comment prompt",
+      "Custom car designs"
+    ],
+    "creative_strategy": "Turn commenters' small-business ideas into digitally modified Siennas",
+    "execution_workflow": [
+      "Post engagement prompt",
+      "Collect ideas from comments",
+      "Design five modified vehicles"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "click_rate",
+          "value": 7,
+          "unit": "percent higher",
+          "comparison": "vs previous Toyota campaign"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.thekonvoy.com/reddit-x-toyota/",
+        "excerpt": "digitally modified 2021 Toyota Siennas"
+      }
+    ],
+    "additional_campaigns": [
+      {
+        "campaign_name": "RAV4 Hybrid question ads (2016)",
+        "content_source_url": "https://www.joeyoungblood.com/social-media/toyota-extending-tv-ads-case-study/",
+        "source_confidence": "independent_blogger_analysis",
+        "campaign_format": [
+          "Question-title ads with embedded video"
+        ],
+        "creative_strategy": "Ask a question, reply in comments, reward top answers with Reddit Gold",
+        "reported_metrics": [
+          {
+            "metric": "engagement_points_with_gold_mention",
+            "value": "100-165",
+            "unit": "percent higher",
+            "comparison": "vs ads without the mention"
+          }
+        ]
+      }
+    ],
+    "fields_not_found": [
+      "campaign_objective",
+      "target_audience",
+      "subreddit_strategy",
+      "tools_used",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "production_partner_reported"
+  }
+}
+

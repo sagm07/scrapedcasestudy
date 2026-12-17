@@ -1,0 +1,190 @@
+{
+  "case_study_id": "reddit-v21-136",
+  "source_record_id": "reddit-ext-106",
+  "title": "Plain-text ad that seeded r/caliber community",
+  "company": {
+    "name": "Caliber Fitness",
+    "stable_id": "company:caliber-fitness",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:caliber-fitness::plain-text-ad-that-seeded-r-caliber-community",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Grow a brand community",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Single plain-text Reddit ad that drove people to the brand subreddit",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "upvotes",
+      "value": "15K+",
+      "source_reference": "evidence:reddit-v21-136-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "comments",
+      "value": "5K+",
+      "source_reference": "evidence:reddit-v21-136-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "subreddit members",
+      "value": "16K",
+      "source_reference": "evidence:reddit-v21-136-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-136-01",
+      "url": "https://influencermarketinghub.com/reddit-campaigns/",
+      "published": null,
+      "excerpt": "The ad exploded:  15K+ upvotes 5K+ comments Thousands of users joined the brand’s subreddit,",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-136.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 2 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "caliber-fitness::plain-text-ad-that-seeded-r-caliber-community",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 2,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-022",
+        "title": "Caliber Fitness turns a candid promoted post into a 16,000-member subreddit",
+        "company": "Caliber Fitness",
+        "source_url": "https://www.marketingexamined.com/blog/reddit-ad-built-community"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:caliber-fitness",
+      "type": "company",
+      "name": "Caliber Fitness",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-136-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-136-01"
+    },
+    {
+      "id": "campaign:caliber-fitness::plain-text-ad-that-seeded-r-caliber-community",
+      "type": "campaign",
+      "name": "Plain-text ad that seeded r/caliber community",
+      "source_reference": "evidence:reddit-v21-136-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:caliber-fitness",
+      "predicate": "ran",
+      "object": "campaign:caliber-fitness::plain-text-ad-that-seeded-r-caliber-community",
+      "source_reference": "evidence:reddit-v21-136-01"
+    },
+    {
+      "subject": "campaign:caliber-fitness::plain-text-ad-that-seeded-r-caliber-community",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-136-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-106",
+    "evidence_references": [
+      "evidence:reddit-v21-136-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-106",
+    "company_name": "Caliber Fitness",
+    "campaign_name": "Plain-text ad that seeded r/caliber community",
+    "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Grow a brand community",
+    "creative_strategy": "Single plain-text Reddit ad that drove people to the brand subreddit",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "upvotes",
+          "value": "15K+"
+        },
+        {
+          "metric": "comments",
+          "value": "5K+"
+        },
+        {
+          "metric": "subreddit members",
+          "value": "16K"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://influencermarketinghub.com/reddit-campaigns/",
+        "excerpt": "The ad exploded:  15K+ upvotes 5K+ comments Thousands of users joined the brand’s subreddit,"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

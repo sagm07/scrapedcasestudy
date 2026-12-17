@@ -1,0 +1,1416 @@
+[
+  {
+    "case_study_id": "reddit-v21-001",
+    "source_record_id": "reddit-case-003",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/noosa-yoghurt",
+    "source_capture_path": "source_captures/reddit-v21-001.md",
+    "record_path": "records/reddit-v21-001.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-002",
+    "source_record_id": "reddit-case-006",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/maybelline",
+    "source_capture_path": "source_captures/reddit-v21-002.md",
+    "record_path": "records/reddit-v21-002.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-003",
+    "source_record_id": "reddit-case-007",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/mitsubishi",
+    "source_capture_path": "source_captures/reddit-v21-003.md",
+    "record_path": "records/reddit-v21-003.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-004",
+    "source_record_id": "reddit-case-008",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki",
+    "source_capture_path": "source_captures/reddit-v21-004.md",
+    "record_path": "records/reddit-v21-004.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-005",
+    "source_record_id": "reddit-case-009",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/samsung",
+    "source_capture_path": "source_captures/reddit-v21-005.md",
+    "record_path": "records/reddit-v21-005.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-006",
+    "source_record_id": "reddit-case-010",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/skip",
+    "source_capture_path": "source_captures/reddit-v21-006.md",
+    "record_path": "records/reddit-v21-006.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-007",
+    "source_record_id": "reddit-case-015",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ea-battlefield-6",
+    "source_capture_path": "source_captures/reddit-v21-007.md",
+    "record_path": "records/reddit-v21-007.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-008",
+    "source_record_id": "reddit-case-016",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/sega",
+    "source_capture_path": "source_captures/reddit-v21-008.md",
+    "record_path": "records/reddit-v21-008.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-009",
+    "source_record_id": "reddit-case-018",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom",
+    "source_capture_path": "source_captures/reddit-v21-009.md",
+    "record_path": "records/reddit-v21-009.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-010",
+    "source_record_id": "reddit-case-019",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/imperial-london-hotels",
+    "source_capture_path": "source_captures/reddit-v21-010.md",
+    "record_path": "records/reddit-v21-010.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-011",
+    "source_record_id": "reddit-case-027",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/nespresso",
+    "source_capture_path": "source_captures/reddit-v21-011.md",
+    "record_path": "records/reddit-v21-011.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-012",
+    "source_record_id": "reddit-case-034",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ulta-dpa",
+    "source_capture_path": "source_captures/reddit-v21-012.md",
+    "record_path": "records/reddit-v21-012.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-013",
+    "source_record_id": "reddit-case-035",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/the-times-2",
+    "source_capture_path": "source_captures/reddit-v21-013.md",
+    "record_path": "records/reddit-v21-013.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-014",
+    "source_record_id": "reddit-case-038",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2",
+    "source_capture_path": "source_captures/reddit-v21-014.md",
+    "record_path": "records/reddit-v21-014.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-015",
+    "source_record_id": "reddit-case-041",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/brainlabs",
+    "source_capture_path": "source_captures/reddit-v21-015.md",
+    "record_path": "records/reddit-v21-015.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-016",
+    "source_record_id": "reddit-case-044",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/mars",
+    "source_capture_path": "source_captures/reddit-v21-016.md",
+    "record_path": "records/reddit-v21-016.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-017",
+    "source_record_id": "reddit-case-047",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/gldn",
+    "source_capture_path": "source_captures/reddit-v21-017.md",
+    "record_path": "records/reddit-v21-017.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-018",
+    "source_record_id": "reddit-case-049",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ftmo",
+    "source_capture_path": "source_captures/reddit-v21-018.md",
+    "record_path": "records/reddit-v21-018.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-019",
+    "source_record_id": "reddit-case-050",
+    "source_url": "https://www.business.reddit.com/de/success-stories/advertisers/knob-creek",
+    "source_capture_path": "source_captures/reddit-v21-019.md",
+    "record_path": "records/reddit-v21-019.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-020",
+    "source_record_id": "reddit-case-052",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/premier-boxing-champions",
+    "source_capture_path": "source_captures/reddit-v21-020.md",
+    "record_path": "records/reddit-v21-020.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-021",
+    "source_record_id": "reddit-case-053",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment",
+    "source_capture_path": "source_captures/reddit-v21-021.md",
+    "record_path": "records/reddit-v21-021.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-022",
+    "source_record_id": "reddit-case-064",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/thuisbezorgd-nl",
+    "source_capture_path": "source_captures/reddit-v21-022.md",
+    "record_path": "records/reddit-v21-022.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-023",
+    "source_record_id": "reddit-case-069",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/toyota",
+    "source_capture_path": "source_captures/reddit-v21-023.md",
+    "record_path": "records/reddit-v21-023.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-024",
+    "source_record_id": "reddit-case-071",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/castlery",
+    "source_capture_path": "source_captures/reddit-v21-024.md",
+    "record_path": "records/reddit-v21-024.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-025",
+    "source_record_id": "reddit-case-074",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/newegg",
+    "source_capture_path": "source_captures/reddit-v21-025.md",
+    "record_path": "records/reddit-v21-025.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-026",
+    "source_record_id": "reddit-case-076",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ethnotek",
+    "source_capture_path": "source_captures/reddit-v21-026.md",
+    "record_path": "records/reddit-v21-026.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-027",
+    "source_record_id": "reddit-case-080",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/policygenius",
+    "source_capture_path": "source_captures/reddit-v21-027.md",
+    "record_path": "records/reddit-v21-027.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-028",
+    "source_record_id": "reddit-case-081",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/kia",
+    "source_capture_path": "source_captures/reddit-v21-028.md",
+    "record_path": "records/reddit-v21-028.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-029",
+    "source_record_id": "reddit-case-085",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/new-balance",
+    "source_capture_path": "source_captures/reddit-v21-029.md",
+    "record_path": "records/reddit-v21-029.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-030",
+    "source_record_id": "reddit-case-096",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/rabobank",
+    "source_capture_path": "source_captures/reddit-v21-030.md",
+    "record_path": "records/reddit-v21-030.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-031",
+    "source_record_id": "reddit-ext-001",
+    "source_url": "https://shortyawards.com/12th/haunted-sketchy-as-hell",
+    "source_capture_path": "source_captures/reddit-v21-031.md",
+    "record_path": "records/reddit-v21-031.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-032",
+    "source_record_id": "reddit-ext-002",
+    "source_url": "https://shortyawards.com/12th/best-use-of-reddit-in-social-media-wwe",
+    "source_capture_path": "source_captures/reddit-v21-032.md",
+    "record_path": "records/reddit-v21-032.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-033",
+    "source_record_id": "reddit-ext-003",
+    "source_url": "https://shortyawards.com/11th/how-lego-partnered-with-reddit-to-bring-joy-to-the-holidays",
+    "source_capture_path": "source_captures/reddit-v21-033.md",
+    "record_path": "records/reddit-v21-033.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-034",
+    "source_record_id": "reddit-ext-004",
+    "source_url": "https://shortyawards.com/12th/the-rook-dear-you",
+    "source_capture_path": "source_captures/reddit-v21-034.md",
+    "record_path": "records/reddit-v21-034.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-035",
+    "source_record_id": "reddit-ext-005",
+    "source_url": "https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary",
+    "source_capture_path": "source_captures/reddit-v21-035.md",
+    "record_path": "records/reddit-v21-035.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-036",
+    "source_record_id": "reddit-ext-006",
+    "source_url": "https://shortyawards.com/11th/altered-carbon-reddit-launch",
+    "source_capture_path": "source_captures/reddit-v21-036.md",
+    "record_path": "records/reddit-v21-036.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-037",
+    "source_record_id": "reddit-ext-007",
+    "source_url": "https://shortyawards.com/12th/childs-play",
+    "source_capture_path": "source_captures/reddit-v21-037.md",
+    "record_path": "records/reddit-v21-037.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-038",
+    "source_record_id": "reddit-ext-008",
+    "source_url": "https://shortyawards.com/11th/haunting-of-hill-house-the-backstories",
+    "source_capture_path": "source_captures/reddit-v21-038.md",
+    "record_path": "records/reddit-v21-038.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-039",
+    "source_record_id": "reddit-ext-009",
+    "source_url": "https://shortyawards.com/11th/essence1",
+    "source_capture_path": "source_captures/reddit-v21-039.md",
+    "record_path": "records/reddit-v21-039.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-040",
+    "source_record_id": "reddit-ext-010",
+    "source_url": "https://shortyawards.com/13th/russell-reads-reddit-for-unhinged",
+    "source_capture_path": "source_captures/reddit-v21-040.md",
+    "record_path": "records/reddit-v21-040.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-041",
+    "source_record_id": "reddit-ext-011",
+    "source_url": "https://shortyawards.com/13th/tinuiti-and-m1-finance",
+    "source_capture_path": "source_captures/reddit-v21-041.md",
+    "record_path": "records/reddit-v21-041.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-042",
+    "source_record_id": "reddit-ext-012",
+    "source_url": "https://shortyawards.com/14th/tinuiti-x-nautica",
+    "source_capture_path": "source_captures/reddit-v21-042.md",
+    "record_path": "records/reddit-v21-042.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-043",
+    "source_record_id": "reddit-ext-013",
+    "source_url": "https://shortyawards.com/11th/cookie-monsters-ama-on-reddit",
+    "source_capture_path": "source_captures/reddit-v21-043.md",
+    "record_path": "records/reddit-v21-043.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-044",
+    "source_record_id": "reddit-ext-014",
+    "source_url": "https://shortyawards.com/14th/unfluencer-teaser-campaign",
+    "source_capture_path": "source_captures/reddit-v21-044.md",
+    "record_path": "records/reddit-v21-044.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-045",
+    "source_record_id": "reddit-ext-015",
+    "source_url": "https://shortyawards.com/15th/zales-the-one-where-she-proposed",
+    "source_capture_path": "source_captures/reddit-v21-045.md",
+    "record_path": "records/reddit-v21-045.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-046",
+    "source_record_id": "reddit-ext-016",
+    "source_url": "https://shortyawards.com/17th/astrazenecas-lynparza-healthcare-provider-reddit-takeovers-a-pharma-first-activation",
+    "source_capture_path": "source_captures/reddit-v21-046.md",
+    "record_path": "records/reddit-v21-046.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-047",
+    "source_record_id": "reddit-ext-017",
+    "source_url": "https://shortyawards.com/18th/fanduel-community-play-of-the-day-reddit",
+    "source_capture_path": "source_captures/reddit-v21-047.md",
+    "record_path": "records/reddit-v21-047.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-048",
+    "source_record_id": "reddit-ext-018",
+    "source_url": "https://www.scalerrs.co/case-studies/marq",
+    "source_capture_path": "source_captures/reddit-v21-048.md",
+    "record_path": "records/reddit-v21-048.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-049",
+    "source_record_id": "reddit-ext-019",
+    "source_url": "https://www.scalerrs.co/case-studies/onymos",
+    "source_capture_path": "source_captures/reddit-v21-049.md",
+    "record_path": "records/reddit-v21-049.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-050",
+    "source_record_id": "reddit-ext-020",
+    "source_url": "https://www.scalerrs.co/case-studies/default",
+    "source_capture_path": "source_captures/reddit-v21-050.md",
+    "record_path": "records/reddit-v21-050.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-051",
+    "source_record_id": "reddit-ext-021",
+    "source_url": "https://www.scalerrs.co/case-studies/ignition",
+    "source_capture_path": "source_captures/reddit-v21-051.md",
+    "record_path": "records/reddit-v21-051.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-052",
+    "source_record_id": "reddit-ext-022",
+    "source_url": "https://www.scalerrs.co/case-studies/scalerrs",
+    "source_capture_path": "source_captures/reddit-v21-052.md",
+    "record_path": "records/reddit-v21-052.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-053",
+    "source_record_id": "reddit-ext-023",
+    "source_url": "https://www.scalerrs.co/case-studies/pabau",
+    "source_capture_path": "source_captures/reddit-v21-053.md",
+    "record_path": "records/reddit-v21-053.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-054",
+    "source_record_id": "reddit-ext-024",
+    "source_url": "https://www.scalerrs.co/case-studies/korona-pos",
+    "source_capture_path": "source_captures/reddit-v21-054.md",
+    "record_path": "records/reddit-v21-054.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-055",
+    "source_record_id": "reddit-ext-025",
+    "source_url": "https://www.scalerrs.co/case-studies/qrvey",
+    "source_capture_path": "source_captures/reddit-v21-055.md",
+    "record_path": "records/reddit-v21-055.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-056",
+    "source_record_id": "reddit-ext-026",
+    "source_url": "https://www.scalerrs.co/case-studies/archie",
+    "source_capture_path": "source_captures/reddit-v21-056.md",
+    "record_path": "records/reddit-v21-056.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-057",
+    "source_record_id": "reddit-ext-027",
+    "source_url": "https://www.scalerrs.co/case-studies/reporting-ninja",
+    "source_capture_path": "source_captures/reddit-v21-057.md",
+    "record_path": "records/reddit-v21-057.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-058",
+    "source_record_id": "reddit-ext-028",
+    "source_url": "https://www.scalerrs.co/case-studies/millient-software",
+    "source_capture_path": "source_captures/reddit-v21-058.md",
+    "record_path": "records/reddit-v21-058.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-059",
+    "source_record_id": "reddit-ext-029",
+    "source_url": "https://www.scalerrs.co/case-studies/morgen",
+    "source_capture_path": "source_captures/reddit-v21-059.md",
+    "record_path": "records/reddit-v21-059.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-060",
+    "source_record_id": "reddit-ext-030",
+    "source_url": "https://www.scalerrs.co/case-studies/tuxcare",
+    "source_capture_path": "source_captures/reddit-v21-060.md",
+    "record_path": "records/reddit-v21-060.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-061",
+    "source_record_id": "reddit-ext-031",
+    "source_url": "https://www.scalerrs.co/case-studies/autorfp",
+    "source_capture_path": "source_captures/reddit-v21-061.md",
+    "record_path": "records/reddit-v21-061.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-062",
+    "source_record_id": "reddit-ext-032",
+    "source_url": "https://skipthenoisemedia.com/work/flare",
+    "source_capture_path": "source_captures/reddit-v21-062.md",
+    "record_path": "records/reddit-v21-062.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-063",
+    "source_record_id": "reddit-ext-033",
+    "source_url": "https://skipthenoisemedia.com/work/3d-ai-studio",
+    "source_capture_path": "source_captures/reddit-v21-063.md",
+    "record_path": "records/reddit-v21-063.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-064",
+    "source_record_id": "reddit-ext-034",
+    "source_url": "https://skipthenoisemedia.com/work/skincare-reddit-q4",
+    "source_capture_path": "source_captures/reddit-v21-064.md",
+    "record_path": "records/reddit-v21-064.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-065",
+    "source_record_id": "reddit-ext-035",
+    "source_url": "https://skipthenoisemedia.com/work/personal-safety-reddit-ads",
+    "source_capture_path": "source_captures/reddit-v21-065.md",
+    "record_path": "records/reddit-v21-065.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-066",
+    "source_record_id": "reddit-ext-036",
+    "source_url": "https://skipthenoisemedia.com/work/dtc-gifting-reddit-ads",
+    "source_capture_path": "source_captures/reddit-v21-066.md",
+    "record_path": "records/reddit-v21-066.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-067",
+    "source_record_id": "reddit-ext-037",
+    "source_url": "https://skipthenoisemedia.com/work/coffee-reddit-organic",
+    "source_capture_path": "source_captures/reddit-v21-067.md",
+    "record_path": "records/reddit-v21-067.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-068",
+    "source_record_id": "reddit-ext-038",
+    "source_url": "https://skipthenoisemedia.com/work/education-nonprofit",
+    "source_capture_path": "source_captures/reddit-v21-068.md",
+    "record_path": "records/reddit-v21-068.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-069",
+    "source_record_id": "reddit-ext-039",
+    "source_url": "https://www.interteammarketing.com/case-study/reddit-ads-for-b2b-saas",
+    "source_capture_path": "source_captures/reddit-v21-069.md",
+    "record_path": "records/reddit-v21-069.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-070",
+    "source_record_id": "reddit-ext-040",
+    "source_url": "https://techtagone.com/case-study-contiki/",
+    "source_capture_path": "source_captures/reddit-v21-070.md",
+    "record_path": "records/reddit-v21-070.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-071",
+    "source_record_id": "reddit-ext-041",
+    "source_url": "https://outreachbloom.com/case-studies/home-services-reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-071.md",
+    "record_path": "records/reddit-v21-071.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-072",
+    "source_record_id": "reddit-ext-042",
+    "source_url": "https://outreachbloom.com/case-studies/b2b-software-reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-072.md",
+    "record_path": "records/reddit-v21-072.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-073",
+    "source_record_id": "reddit-ext-043",
+    "source_url": "https://outreachbloom.com/case-studies/telehealth-reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-073.md",
+    "record_path": "records/reddit-v21-073.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-074",
+    "source_record_id": "reddit-ext-044",
+    "source_url": "https://shortyawards.com/17th/reddit-adidas-you-got-this-ama-series",
+    "source_capture_path": "source_captures/reddit-v21-074.md",
+    "record_path": "records/reddit-v21-074.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-075",
+    "source_record_id": "reddit-ext-045",
+    "source_url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+    "source_capture_path": "source_captures/reddit-v21-075.md",
+    "record_path": "records/reddit-v21-075.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-076",
+    "source_record_id": "reddit-ext-046",
+    "source_url": "https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success",
+    "source_capture_path": "source_captures/reddit-v21-076.md",
+    "record_path": "records/reddit-v21-076.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-077",
+    "source_record_id": "reddit-ext-047",
+    "source_url": "https://shortyawards.com/4th/usa-network-fall-of-sam-axe-reddit-ask-me-anything",
+    "source_capture_path": "source_captures/reddit-v21-077.md",
+    "record_path": "records/reddit-v21-077.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-078",
+    "source_record_id": "reddit-ext-048",
+    "source_url": "https://shortyawards.com/7th/talk-derby-to-me",
+    "source_capture_path": "source_captures/reddit-v21-078.md",
+    "record_path": "records/reddit-v21-078.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-079",
+    "source_record_id": "reddit-ext-049",
+    "source_url": "https://www.madfestlondon.com/amplified/articles/dove-reddit-reviews-cannes-lions/",
+    "source_capture_path": "source_captures/reddit-v21-079.md",
+    "record_path": "records/reddit-v21-079.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-080",
+    "source_record_id": "reddit-ext-050",
+    "source_url": "https://www.dvidshub.net/news/542295/us-navy-wins-gold-and-silver-cannes-lions-groundbreaking-subreddit-hunter-campaign",
+    "source_capture_path": "source_captures/reddit-v21-080.md",
+    "record_path": "records/reddit-v21-080.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-081",
+    "source_record_id": "reddit-ext-051",
+    "source_url": "https://www.immutable.com/guides/steam-ads",
+    "source_capture_path": "source_captures/reddit-v21-081.md",
+    "record_path": "records/reddit-v21-081.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-082",
+    "source_record_id": "reddit-ext-052",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-082.md",
+    "record_path": "records/reddit-v21-082.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-083",
+    "source_record_id": "reddit-ext-053",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-083.md",
+    "record_path": "records/reddit-v21-083.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-084",
+    "source_record_id": "reddit-ext-054",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-084.md",
+    "record_path": "records/reddit-v21-084.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-085",
+    "source_record_id": "reddit-ext-055",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-085.md",
+    "record_path": "records/reddit-v21-085.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-086",
+    "source_record_id": "reddit-ext-056",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-086.md",
+    "record_path": "records/reddit-v21-086.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-087",
+    "source_record_id": "reddit-ext-057",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-087.md",
+    "record_path": "records/reddit-v21-087.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-088",
+    "source_record_id": "reddit-ext-058",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_capture_path": "source_captures/reddit-v21-088.md",
+    "record_path": "records/reddit-v21-088.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-089",
+    "source_record_id": "reddit-ext-059",
+    "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+    "source_capture_path": "source_captures/reddit-v21-089.md",
+    "record_path": "records/reddit-v21-089.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-090",
+    "source_record_id": "reddit-ext-060",
+    "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+    "source_capture_path": "source_captures/reddit-v21-090.md",
+    "record_path": "records/reddit-v21-090.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-091",
+    "source_record_id": "reddit-ext-061",
+    "source_url": "https://www.superside.com/blog/reddit-marketing-examples",
+    "source_capture_path": "source_captures/reddit-v21-091.md",
+    "record_path": "records/reddit-v21-091.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-092",
+    "source_record_id": "reddit-ext-062",
+    "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+    "source_capture_path": "source_captures/reddit-v21-092.md",
+    "record_path": "records/reddit-v21-092.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-093",
+    "source_record_id": "reddit-ext-063",
+    "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+    "source_capture_path": "source_captures/reddit-v21-093.md",
+    "record_path": "records/reddit-v21-093.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-094",
+    "source_record_id": "reddit-ext-064",
+    "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+    "source_capture_path": "source_captures/reddit-v21-094.md",
+    "record_path": "records/reddit-v21-094.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-095",
+    "source_record_id": "reddit-ext-065",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-095.md",
+    "record_path": "records/reddit-v21-095.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-096",
+    "source_record_id": "reddit-ext-066",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-096.md",
+    "record_path": "records/reddit-v21-096.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-097",
+    "source_record_id": "reddit-ext-067",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-097.md",
+    "record_path": "records/reddit-v21-097.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-098",
+    "source_record_id": "reddit-ext-068",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-098.md",
+    "record_path": "records/reddit-v21-098.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-099",
+    "source_record_id": "reddit-ext-069",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-099.md",
+    "record_path": "records/reddit-v21-099.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-100",
+    "source_record_id": "reddit-ext-070",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_capture_path": "source_captures/reddit-v21-100.md",
+    "record_path": "records/reddit-v21-100.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-101",
+    "source_record_id": "reddit-ext-071",
+    "source_url": "https://thebrandhopper.com/learning-resources/reddit-marketing-and-ai-visibility-a-12-month-case-study/",
+    "source_capture_path": "source_captures/reddit-v21-101.md",
+    "record_path": "records/reddit-v21-101.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-102",
+    "source_record_id": "reddit-ext-072",
+    "source_url": "https://tanweerali.substack.com/p/reddit-marketing-case-study-from",
+    "source_capture_path": "source_captures/reddit-v21-102.md",
+    "record_path": "records/reddit-v21-102.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-103",
+    "source_record_id": "reddit-ext-073",
+    "source_url": "https://skipthenoisemedia.com/blog/reddit-ads-examples",
+    "source_capture_path": "source_captures/reddit-v21-103.md",
+    "record_path": "records/reddit-v21-103.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-104",
+    "source_record_id": "reddit-ext-074",
+    "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+    "source_capture_path": "source_captures/reddit-v21-104.md",
+    "record_path": "records/reddit-v21-104.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-105",
+    "source_record_id": "reddit-ext-075",
+    "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+    "source_capture_path": "source_captures/reddit-v21-105.md",
+    "record_path": "records/reddit-v21-105.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-106",
+    "source_record_id": "reddit-ext-076",
+    "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+    "source_capture_path": "source_captures/reddit-v21-106.md",
+    "record_path": "records/reddit-v21-106.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-107",
+    "source_record_id": "reddit-ext-077",
+    "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+    "source_capture_path": "source_captures/reddit-v21-107.md",
+    "record_path": "records/reddit-v21-107.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-108",
+    "source_record_id": "reddit-ext-078",
+    "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+    "source_capture_path": "source_captures/reddit-v21-108.md",
+    "record_path": "records/reddit-v21-108.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-109",
+    "source_record_id": "reddit-ext-079",
+    "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+    "source_capture_path": "source_captures/reddit-v21-109.md",
+    "record_path": "records/reddit-v21-109.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-110",
+    "source_record_id": "reddit-ext-080",
+    "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+    "source_capture_path": "source_captures/reddit-v21-110.md",
+    "record_path": "records/reddit-v21-110.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-111",
+    "source_record_id": "reddit-ext-081",
+    "source_url": "https://forkoff.xyz/blog/reddit-marketing/brand-ama-reddit-playbook-2026",
+    "source_capture_path": "source_captures/reddit-v21-111.md",
+    "record_path": "records/reddit-v21-111.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-112",
+    "source_record_id": "reddit-ext-082",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-112.md",
+    "record_path": "records/reddit-v21-112.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-113",
+    "source_record_id": "reddit-ext-083",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-113.md",
+    "record_path": "records/reddit-v21-113.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-114",
+    "source_record_id": "reddit-ext-084",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-114.md",
+    "record_path": "records/reddit-v21-114.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-115",
+    "source_record_id": "reddit-ext-085",
+    "source_url": "https://redditandweep.com/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-115.md",
+    "record_path": "records/reddit-v21-115.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-116",
+    "source_record_id": "reddit-ext-086",
+    "source_url": "https://howtomarketagame.com/2022/01/10/how-a-two-person-team-earned-11000-wishlists-with-one-reddit-post/",
+    "source_capture_path": "source_captures/reddit-v21-116.md",
+    "record_path": "records/reddit-v21-116.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-117",
+    "source_record_id": "reddit-ext-087",
+    "source_url": "https://blog.automagicalapps.com/reddit-ads-for-saas-1000-spent-zero-growth-heres-why/",
+    "source_capture_path": "source_captures/reddit-v21-117.md",
+    "record_path": "records/reddit-v21-117.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-118",
+    "source_record_id": "reddit-ext-088",
+    "source_url": "https://www.octane11.com/insights/insights-paylocity-reddit-case-study/",
+    "source_capture_path": "source_captures/reddit-v21-118.md",
+    "record_path": "records/reddit-v21-118.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-119",
+    "source_record_id": "reddit-ext-089",
+    "source_url": "https://www.obilityb2b.com/blog/testing-reddit-ads-for-b2b-marketing/",
+    "source_capture_path": "source_captures/reddit-v21-119.md",
+    "record_path": "records/reddit-v21-119.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-120",
+    "source_record_id": "reddit-ext-090",
+    "source_url": "https://7thgrowth.com/case-study/forget-seo-we-got-a-client-500-leads-month-using-reddit-case-study/",
+    "source_capture_path": "source_captures/reddit-v21-120.md",
+    "record_path": "records/reddit-v21-120.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-121",
+    "source_record_id": "reddit-ext-091",
+    "source_url": "https://medium.com/kolektif-gamedev/how-i-spend-1000-on-reddit-ads-f855662729a5",
+    "source_capture_path": "source_captures/reddit-v21-121.md",
+    "record_path": "records/reddit-v21-121.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-122",
+    "source_record_id": "reddit-ext-092",
+    "source_url": "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was/",
+    "source_capture_path": "source_captures/reddit-v21-122.md",
+    "record_path": "records/reddit-v21-122.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-123",
+    "source_record_id": "reddit-ext-093",
+    "source_url": "https://ppc.land/the-times-doubled-conversions-on-reddit-with-max-campaigns-heres-how/",
+    "source_capture_path": "source_captures/reddit-v21-123.md",
+    "record_path": "records/reddit-v21-123.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-124",
+    "source_record_id": "reddit-ext-094",
+    "source_url": "https://promoted.com/blog/how-to-run-reddit-ads-like-google-ads-for-a-developer-tool/",
+    "source_capture_path": "source_captures/reddit-v21-124.md",
+    "record_path": "records/reddit-v21-124.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-125",
+    "source_record_id": "reddit-ext-095",
+    "source_url": "https://42dm.net/reddit-ads-cost-for-b2b/",
+    "source_capture_path": "source_captures/reddit-v21-125.md",
+    "record_path": "records/reddit-v21-125.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-126",
+    "source_record_id": "reddit-ext-096",
+    "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+    "source_capture_path": "source_captures/reddit-v21-126.md",
+    "record_path": "records/reddit-v21-126.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-127",
+    "source_record_id": "reddit-ext-097",
+    "source_url": "https://www.withkarmic.com/reddit-seo-ai-visibility",
+    "source_capture_path": "source_captures/reddit-v21-127.md",
+    "record_path": "records/reddit-v21-127.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-128",
+    "source_record_id": "reddit-ext-098",
+    "source_url": "https://www.verticality.co/blog/best-reddit-ads-agencies/",
+    "source_capture_path": "source_captures/reddit-v21-128.md",
+    "record_path": "records/reddit-v21-128.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-129",
+    "source_record_id": "reddit-ext-099",
+    "source_url": "https://www.onely.com/blog/best-organic-reddit-marketing-agency/",
+    "source_capture_path": "source_captures/reddit-v21-129.md",
+    "record_path": "records/reddit-v21-129.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-130",
+    "source_record_id": "reddit-ext-100",
+    "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+    "source_capture_path": "source_captures/reddit-v21-130.md",
+    "record_path": "records/reddit-v21-130.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-131",
+    "source_record_id": "reddit-ext-101",
+    "source_url": "https://everything-pr.com/best-reddit-marketing-agencies",
+    "source_capture_path": "source_captures/reddit-v21-131.md",
+    "record_path": "records/reddit-v21-131.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-132",
+    "source_record_id": "reddit-ext-102",
+    "source_url": "https://www.verticality.co/blog/best-reddit-ads-agencies/",
+    "source_capture_path": "source_captures/reddit-v21-132.md",
+    "record_path": "records/reddit-v21-132.json",
+    "qualification_status": "rejected",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-133",
+    "source_record_id": "reddit-ext-103",
+    "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "source_capture_path": "source_captures/reddit-v21-133.md",
+    "record_path": "records/reddit-v21-133.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-134",
+    "source_record_id": "reddit-ext-104",
+    "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "source_capture_path": "source_captures/reddit-v21-134.md",
+    "record_path": "records/reddit-v21-134.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-135",
+    "source_record_id": "reddit-ext-105",
+    "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "source_capture_path": "source_captures/reddit-v21-135.md",
+    "record_path": "records/reddit-v21-135.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-136",
+    "source_record_id": "reddit-ext-106",
+    "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+    "source_capture_path": "source_captures/reddit-v21-136.md",
+    "record_path": "records/reddit-v21-136.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-137",
+    "source_record_id": "reddit-ext-107",
+    "source_url": "https://influencermarketinghub.com/reddit-campaigns/",
+    "source_capture_path": "source_captures/reddit-v21-137.md",
+    "record_path": "records/reddit-v21-137.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-138",
+    "source_record_id": "reddit-ext-108",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-138.md",
+    "record_path": "records/reddit-v21-138.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-139",
+    "source_record_id": "reddit-ext-109",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-139.md",
+    "record_path": "records/reddit-v21-139.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-140",
+    "source_record_id": "reddit-ext-110",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-140.md",
+    "record_path": "records/reddit-v21-140.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-141",
+    "source_record_id": "reddit-ext-111",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-141.md",
+    "record_path": "records/reddit-v21-141.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-142",
+    "source_record_id": "reddit-ext-112",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-142.md",
+    "record_path": "records/reddit-v21-142.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-143",
+    "source_record_id": "reddit-ext-113",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-143.md",
+    "record_path": "records/reddit-v21-143.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-144",
+    "source_record_id": "reddit-ext-114",
+    "source_url": "https://buzzabout.ai/blog/reddit-marketing",
+    "source_capture_path": "source_captures/reddit-v21-144.md",
+    "record_path": "records/reddit-v21-144.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-145",
+    "source_record_id": "reddit-ext-115",
+    "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+    "source_capture_path": "source_captures/reddit-v21-145.md",
+    "record_path": "records/reddit-v21-145.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-146",
+    "source_record_id": "reddit-ext-116",
+    "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+    "source_capture_path": "source_captures/reddit-v21-146.md",
+    "record_path": "records/reddit-v21-146.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-147",
+    "source_record_id": "reddit-ext-117",
+    "source_url": "https://www.marketingscoop.com/marketing/how-10-brands-are-achieving-marketing-success-on-reddit-in-2023/",
+    "source_capture_path": "source_captures/reddit-v21-147.md",
+    "record_path": "records/reddit-v21-147.json",
+    "qualification_status": "rejected",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-148",
+    "source_record_id": "reddit-ext-118",
+    "source_url": "https://shortyawards.com/15th/its-bigger-than-me-a-reddit-ask-me-anything-campaign",
+    "source_capture_path": "source_captures/reddit-v21-148.md",
+    "record_path": "records/reddit-v21-148.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-149",
+    "source_record_id": "reddit-ext-119",
+    "source_url": "https://shortyawards.com/12th/making-memory-manipulation-memorable-reimagining-research-promotion",
+    "source_capture_path": "source_captures/reddit-v21-149.md",
+    "record_path": "records/reddit-v21-149.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-150",
+    "source_record_id": "reddit-ext-120",
+    "source_url": "https://shortyawards.com/17th/verity-discover-the-complete-and-nuanced-truth-1",
+    "source_capture_path": "source_captures/reddit-v21-150.md",
+    "record_path": "records/reddit-v21-150.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-151",
+    "source_record_id": "reddit-ext-121",
+    "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+    "source_capture_path": "source_captures/reddit-v21-151.md",
+    "record_path": "records/reddit-v21-151.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-152",
+    "source_record_id": "reddit-ext-122",
+    "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+    "source_capture_path": "source_captures/reddit-v21-152.md",
+    "record_path": "records/reddit-v21-152.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-153",
+    "source_record_id": "reddit-ext-123",
+    "source_url": "https://howtomarketagame.com/2025/01/27/do-wishlists-get-old/",
+    "source_capture_path": "source_captures/reddit-v21-153.md",
+    "record_path": "records/reddit-v21-153.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-154",
+    "source_record_id": "reddit-ext-124",
+    "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-154.md",
+    "record_path": "records/reddit-v21-154.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-155",
+    "source_record_id": "reddit-ext-125",
+    "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-155.md",
+    "record_path": "records/reddit-v21-155.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-156",
+    "source_record_id": "reddit-ext-126",
+    "source_url": "https://www.undecided.agency/blog/categories/case-studies",
+    "source_capture_path": "source_captures/reddit-v21-156.md",
+    "record_path": "records/reddit-v21-156.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  },
+  {
+    "case_study_id": "reddit-v21-157",
+    "source_record_id": "reddit-ext-127",
+    "source_url": "https://growthhackers.digital/top-5-reddit-marketing-agencies-in-2026-organic-growth-ai-visibility-reddit-ads/",
+    "source_capture_path": "source_captures/reddit-v21-157.md",
+    "record_path": "records/reddit-v21-157.json",
+    "qualification_status": "review",
+    "source_capture_type": "excerpt_only_from_v2.0_export"
+  }
+]
+

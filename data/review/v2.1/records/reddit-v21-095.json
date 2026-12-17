@@ -1,0 +1,191 @@
+{
+  "case_study_id": "reddit-v21-095",
+  "source_record_id": "reddit-ext-065",
+  "title": "Organic cooking content programme (RECHO)",
+  "company": {
+    "name": "All-Clad",
+    "stable_id": "company:all-clad",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:all-clad::organic-cooking-content-programme-recho",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Attract attention with useful cooking content",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Cooking expertise posts from a brand programme",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "organic post views",
+      "value": "766,000",
+      "source_reference": "evidence:reddit-v21-095-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "debut post views",
+      "value": "171,000",
+      "source_reference": "evidence:reddit-v21-095-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "debut post upvotes",
+      "value": "307",
+      "source_reference": "evidence:reddit-v21-095-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-095-01",
+      "url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+      "published": null,
+      "excerpt": "stageAppropriate interpretation All-Clad  766,000 organic post views; debut post received 171,000 views, 307 upvotes,",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-095.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "The source_url is shared by 6 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "all-clad::organic-cooking-content-programme-recho",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 6,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-021",
+        "title": "All-Clad brings factory experts into r/cookware for an AMA",
+        "company": "All-Clad",
+        "source_url": "https://recho.co/case-studies/all-clad-reddit-ama"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:all-clad",
+      "type": "company",
+      "name": "All-Clad",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-095-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-095-01"
+    },
+    {
+      "id": "campaign:all-clad::organic-cooking-content-programme-recho",
+      "type": "campaign",
+      "name": "Organic cooking content programme (RECHO)",
+      "source_reference": "evidence:reddit-v21-095-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:all-clad",
+      "predicate": "ran",
+      "object": "campaign:all-clad::organic-cooking-content-programme-recho",
+      "source_reference": "evidence:reddit-v21-095-01"
+    },
+    {
+      "subject": "campaign:all-clad::organic-cooking-content-programme-recho",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-095-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-065",
+    "evidence_references": [
+      "evidence:reddit-v21-095-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-065",
+    "company_name": "All-Clad",
+    "campaign_name": "Organic cooking content programme (RECHO)",
+    "source_url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "reddit_role": "primary",
+    "campaign_objective": "Attract attention with useful cooking content",
+    "creative_strategy": "Cooking expertise posts from a brand programme",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "organic post views",
+          "value": "766,000"
+        },
+        {
+          "metric": "debut post views",
+          "value": "171,000"
+        },
+        {
+          "metric": "debut post upvotes",
+          "value": "307"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://recho.co/blog/reddit-marketing-benchmarks-2026",
+        "excerpt": "stageAppropriate interpretation All-Clad  766,000 organic post views; debut post received 171,000 views, 307 upvotes,"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

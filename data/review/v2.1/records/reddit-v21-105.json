@@ -1,0 +1,183 @@
+{
+  "case_study_id": "reddit-v21-105",
+  "source_record_id": "reddit-ext-075",
+  "title": "CEO Ethan Brown AMA",
+  "company": {
+    "name": "Beyond Meat",
+    "stable_id": "company:beyond-meat",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:beyond-meat::ceo-ethan-brown-ama",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": null,
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Paid-supported founder AMA",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "comments",
+      "value": "1.4k+",
+      "source_reference": "evidence:reddit-v21-105-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "upvotes",
+      "value": "646",
+      "source_reference": "evidence:reddit-v21-105-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "upvote rate",
+      "value": "80%",
+      "source_reference": "evidence:reddit-v21-105-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-105-01",
+      "url": "https://upvotepartners.com/en/blog/reddit-ama",
+      "published": null,
+      "excerpt": "Brown 1.4k+ comments,  646 upvotes, 80% upvote rate Wise Co-founder and CEO, for its",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-105.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "campaign_objective",
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 4 export records; campaign-level distinction needs review."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "beyond-meat::ceo-ethan-brown-ama",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 4,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:beyond-meat",
+      "type": "company",
+      "name": "Beyond Meat",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-105-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-105-01"
+    },
+    {
+      "id": "campaign:beyond-meat::ceo-ethan-brown-ama",
+      "type": "campaign",
+      "name": "CEO Ethan Brown AMA",
+      "source_reference": "evidence:reddit-v21-105-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:beyond-meat",
+      "predicate": "ran",
+      "object": "campaign:beyond-meat::ceo-ethan-brown-ama",
+      "source_reference": "evidence:reddit-v21-105-01"
+    },
+    {
+      "subject": "campaign:beyond-meat::ceo-ethan-brown-ama",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-105-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-075",
+    "evidence_references": [
+      "evidence:reddit-v21-105-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-075",
+    "company_name": "Beyond Meat",
+    "campaign_name": "CEO Ethan Brown AMA",
+    "source_url": "https://upvotepartners.com/en/blog/reddit-ama",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "creative_strategy": "Paid-supported founder AMA",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "comments",
+          "value": "1.4k+"
+        },
+        {
+          "metric": "upvotes",
+          "value": "646"
+        },
+        {
+          "metric": "upvote rate",
+          "value": "80%"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://upvotepartners.com/en/blog/reddit-ama",
+        "excerpt": "Brown 1.4k+ comments,  646 upvotes, 80% upvote rate Wise Co-founder and CEO, for its"
+      }
+    ],
+    "fields_not_extracted": [
+      "campaign_objective",
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

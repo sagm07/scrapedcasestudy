@@ -1,0 +1,181 @@
+{
+  "case_study_id": "reddit-v21-019",
+  "source_record_id": "reddit-case-050",
+  "title": "Bold Picks with Eli Manning (2025-26)",
+  "company": {
+    "name": "Knob Creek",
+    "stable_id": "company:knob-creek",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:knob-creek::bold-picks-with-eli-manning-2025-26",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Promote a limited bourbon release through a season-long fantasy football campaign",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Fantasy football players",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Organic content and ads across social, including Reddit"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Organic content and ads across social, including Reddit"
+  ],
+  "tools": [
+    "PXP (creative agency, per MediaPost: https://www.mediapost.com/publications/article/412075/eli-manning-picks-knob-creek-as-big-game-bourbon.html?edition=141310)"
+  ],
+  "engagement_method": [
+    "Organic content and ads across social, including Reddit"
+  ],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "trade_press",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/de/success-stories/advertisers/knob-creek",
+  "content_source_url": "https://thedailypour.com/whiskey/bourbon/knob-creek-eli-manning-fantasy-football-2025/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-019-01",
+      "url": "https://thedailypour.com/whiskey/bourbon/knob-creek-eli-manning-fantasy-football-2025/",
+      "published": null,
+      "excerpt": "target fantasy football players through platforms such as Reddit",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-019.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "creative_strategy",
+    "execution_workflow",
+    "results",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "knob-creek::bold-picks-with-eli-manning-2025-26",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-164",
+        "title": "Knob Creek’s AMA strategy builds engagement for its 21-Year Bourbon",
+        "company": "Knob Creek",
+        "source_url": "https://www.business.reddit.com/de/success-stories/advertisers/knob-creek"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:knob-creek",
+      "type": "company",
+      "name": "Knob Creek",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-019-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-019-01"
+    },
+    {
+      "id": "campaign:knob-creek::bold-picks-with-eli-manning-2025-26",
+      "type": "campaign",
+      "name": "Bold Picks with Eli Manning (2025-26)",
+      "source_reference": "evidence:reddit-v21-019-01"
+    },
+    {
+      "id": "tactic:organic-content-and-ads-across-social-including-reddit",
+      "type": "tactic",
+      "name": "Organic content and ads across social, including Reddit",
+      "source_reference": "evidence:reddit-v21-019-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:knob-creek",
+      "predicate": "ran",
+      "object": "campaign:knob-creek::bold-picks-with-eli-manning-2025-26",
+      "source_reference": "evidence:reddit-v21-019-01"
+    },
+    {
+      "subject": "campaign:knob-creek::bold-picks-with-eli-manning-2025-26",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-019-01"
+    },
+    {
+      "subject": "campaign:knob-creek::bold-picks-with-eli-manning-2025-26",
+      "predicate": "used",
+      "object": "tactic:organic-content-and-ads-across-social-including-reddit",
+      "source_reference": "evidence:reddit-v21-019-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-050",
+    "evidence_references": [
+      "evidence:reddit-v21-019-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-050",
+    "company_name": "Knob Creek",
+    "source_url": "https://www.business.reddit.com/de/success-stories/advertisers/knob-creek",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://thedailypour.com/whiskey/bourbon/knob-creek-eli-manning-fantasy-football-2025/",
+    "source_confidence": "medium",
+    "campaign_name": "Bold Picks with Eli Manning (2025-26)",
+    "campaign_objective": "Promote a limited bourbon release through a season-long fantasy football campaign",
+    "target_audience": "Fantasy football players",
+    "campaign_format": [
+      "Organic content and ads across social, including Reddit"
+    ],
+    "tools_used": [
+      "PXP (creative agency, per MediaPost: https://www.mediapost.com/publications/article/412075/eli-manning-picks-knob-creek-as-big-game-bourbon.html?edition=141310)"
+    ],
+    "source_evidence": [
+      {
+        "url": "https://thedailypour.com/whiskey/bourbon/knob-creek-eli-manning-fantasy-football-2025/",
+        "excerpt": "target fantasy football players through platforms such as Reddit"
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "creative_strategy",
+      "execution_workflow",
+      "results",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "trade_press"
+  }
+}
+

@@ -1,0 +1,181 @@
+{
+  "case_study_id": "reddit-v21-152",
+  "source_record_id": "reddit-ext-122",
+  "title": "Lost Pokemon binder response",
+  "company": {
+    "name": "United Airlines",
+    "stable_id": "company:united-airlines",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:united-airlines::lost-pokemon-binder-response",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": null,
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Employees rebuilt a child's lost card collection after a post",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "employees donating",
+      "value": "more than 88",
+      "source_reference": "evidence:reddit-v21-152-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cards donated",
+      "value": "17,569",
+      "source_reference": "evidence:reddit-v21-152-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-152-01",
+      "url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+      "published": null,
+      "excerpt": "than 88 employees  donated 17,569 cards to rebuild the collection.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-152.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "campaign_objective",
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 2 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "united-airlines::lost-pokemon-binder-response",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 2,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-190",
+        "title": "United turned a lost Pokémon card story into an authentic Reddit campaign",
+        "company": "United Airlines",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/united-airlines"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:united-airlines",
+      "type": "company",
+      "name": "United Airlines",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-152-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-152-01"
+    },
+    {
+      "id": "campaign:united-airlines::lost-pokemon-binder-response",
+      "type": "campaign",
+      "name": "Lost Pokemon binder response",
+      "source_reference": "evidence:reddit-v21-152-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:united-airlines",
+      "predicate": "ran",
+      "object": "campaign:united-airlines::lost-pokemon-binder-response",
+      "source_reference": "evidence:reddit-v21-152-01"
+    },
+    {
+      "subject": "campaign:united-airlines::lost-pokemon-binder-response",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-152-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-122",
+    "evidence_references": [
+      "evidence:reddit-v21-152-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-122",
+    "company_name": "United Airlines",
+    "campaign_name": "Lost Pokemon binder response",
+    "source_url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "creative_strategy": "Employees rebuilt a child's lost card collection after a post",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "employees donating",
+          "value": "more than 88"
+        },
+        {
+          "metric": "cards donated",
+          "value": "17,569"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://searchverseinsights.substack.com/p/better-social-media-marketing-starts",
+        "excerpt": "than 88 employees  donated 17,569 cards to rebuild the collection."
+      }
+    ],
+    "fields_not_extracted": [
+      "campaign_objective",
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

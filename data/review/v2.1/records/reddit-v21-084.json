@@ -1,0 +1,206 @@
+{
+  "case_study_id": "reddit-v21-084",
+  "source_record_id": "reddit-ext-054",
+  "title": "CEO AMA around Nasdaq listing",
+  "company": {
+    "name": "Wise",
+    "stable_id": "company:wise",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:wise::ceo-ama-around-nasdaq-listing",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Hold a two-way conversation with investors",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "CEO AMA supported by ads and a category takeover",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "AMA views",
+      "value": "20 million+",
+      "source_reference": "evidence:reddit-v21-084-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "event reminders",
+      "value": "2,500",
+      "source_reference": "evidence:reddit-v21-084-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "comments",
+      "value": "600",
+      "source_reference": "evidence:reddit-v21-084-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "brand favourability lift",
+      "value": "11.8 points",
+      "source_reference": "evidence:reddit-v21-084-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-084-01",
+      "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+      "published": null,
+      "excerpt": "More than  20 million AMA views, 2,500 event reminders, and 600 comments.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-084.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 7 export records; campaign-level distinction needs review.",
+    "Potential overlap with 2 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "wise::ceo-ama-around-nasdaq-listing",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 7,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-037",
+        "title": "Wise uses Reddit Max and app-event optimization to scale installs",
+        "company": "Wise",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/wise-max-campaigns"
+      },
+      {
+        "case_study_id": "reddit-case-041",
+        "title": "Wise turns its Nasdaq debut into a Reddit AMA",
+        "company": "Wise",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/wise-ama"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:wise",
+      "type": "company",
+      "name": "Wise",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-084-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-084-01"
+    },
+    {
+      "id": "campaign:wise::ceo-ama-around-nasdaq-listing",
+      "type": "campaign",
+      "name": "CEO AMA around Nasdaq listing",
+      "source_reference": "evidence:reddit-v21-084-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:wise",
+      "predicate": "ran",
+      "object": "campaign:wise::ceo-ama-around-nasdaq-listing",
+      "source_reference": "evidence:reddit-v21-084-01"
+    },
+    {
+      "subject": "campaign:wise::ceo-ama-around-nasdaq-listing",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-084-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-054",
+    "evidence_references": [
+      "evidence:reddit-v21-084-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-054",
+    "company_name": "Wise",
+    "campaign_name": "CEO AMA around Nasdaq listing",
+    "source_url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Hold a two-way conversation with investors",
+    "creative_strategy": "CEO AMA supported by ads and a category takeover",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "AMA views",
+          "value": "20 million+"
+        },
+        {
+          "metric": "event reminders",
+          "value": "2,500"
+        },
+        {
+          "metric": "comments",
+          "value": "600"
+        },
+        {
+          "metric": "brand favourability lift",
+          "value": "11.8 points"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.reddireach.com/blog/reddit-marketing-case-studies-2026",
+        "excerpt": "More than  20 million AMA views, 2,500 event reminders, and 600 comments."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

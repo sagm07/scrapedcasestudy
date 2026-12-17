@@ -1,0 +1,184 @@
+{
+  "case_study_id": "reddit-v21-043",
+  "source_record_id": "reddit-ext-013",
+  "title": "Cookie Monster AMA with Omaze",
+  "company": {
+    "name": "Sesame Workshop",
+    "stable_id": "company:sesame-workshop",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:sesame-workshop::cookie-monster-ama-with-omaze",
+  "case_study_type": "award_entry",
+  "campaign_objective": "Promote a fundraising trip sweepstake to adult fans",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": {
+    "subreddits": [
+      "r/IAmA"
+    ]
+  },
+  "subreddits": [
+    "r/IAmA"
+  ],
+  "campaign_formats": [],
+  "creative_strategy": "In-character Cookie Monster AMA",
+  "execution_steps": [],
+  "tactics": [
+    "Targeting r/IAmA"
+  ],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "front page time",
+      "value": "more than 17 hours",
+      "source_reference": "evidence:reddit-v21-043-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://shortyawards.com/11th/cookie-monsters-ama-on-reddit",
+  "content_source_url": null,
+  "source_type": "award_entry",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-043-01",
+      "url": "https://shortyawards.com/11th/cookie-monsters-ama-on-reddit",
+      "published": null,
+      "excerpt": "on the Reddit  front page for more than 17 hours and was also No.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-043.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "sesame-workshop::cookie-monster-ama-with-omaze",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:sesame-workshop",
+      "type": "company",
+      "name": "Sesame Workshop",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-043-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-043-01"
+    },
+    {
+      "id": "campaign:sesame-workshop::cookie-monster-ama-with-omaze",
+      "type": "campaign",
+      "name": "Cookie Monster AMA with Omaze",
+      "source_reference": "evidence:reddit-v21-043-01"
+    },
+    {
+      "id": "tactic:targeting-r-iama",
+      "type": "tactic",
+      "name": "Targeting r/IAmA",
+      "source_reference": "evidence:reddit-v21-043-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:sesame-workshop",
+      "predicate": "ran",
+      "object": "campaign:sesame-workshop::cookie-monster-ama-with-omaze",
+      "source_reference": "evidence:reddit-v21-043-01"
+    },
+    {
+      "subject": "campaign:sesame-workshop::cookie-monster-ama-with-omaze",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-043-01"
+    },
+    {
+      "subject": "campaign:sesame-workshop::cookie-monster-ama-with-omaze",
+      "predicate": "used",
+      "object": "tactic:targeting-r-iama",
+      "source_reference": "evidence:reddit-v21-043-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-013",
+    "evidence_references": [
+      "evidence:reddit-v21-043-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-013",
+    "company_name": "Sesame Workshop",
+    "campaign_name": "Cookie Monster AMA with Omaze",
+    "source_url": "https://shortyawards.com/11th/cookie-monsters-ama-on-reddit",
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Promote a fundraising trip sweepstake to adult fans",
+    "creative_strategy": "In-character Cookie Monster AMA",
+    "subreddit_strategy": {
+      "subreddits": [
+        "r/IAmA"
+      ]
+    },
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "front page time",
+          "value": "more than 17 hours"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/11th/cookie-monsters-ama-on-reddit",
+        "excerpt": "on the Reddit  front page for more than 17 hours and was also No."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

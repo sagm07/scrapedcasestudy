@@ -1,0 +1,181 @@
+{
+  "case_study_id": "reddit-v21-093",
+  "source_record_id": "reddit-ext-063",
+  "title": "Founder's long-run posting for first customers",
+  "company": {
+    "name": "OpenPhone",
+    "stable_id": "company:openphone",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:openphone::founder-s-long-run-posting-for-first-customers",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Win early customers",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Co-founder posted in startup communities from 2018",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "customers reached with Reddit help",
+      "value": "first 1,000",
+      "source_reference": "evidence:reddit-v21-093-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "posts",
+      "value": "103",
+      "source_reference": "evidence:reddit-v21-093-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-093-01",
+      "url": "https://www.mediafa.st/reddit-marketing-case-studies",
+      "published": null,
+      "excerpt": "OpenPhone reached its  first 1,000 customers through Reddit, an indie app got 55 signups",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-093.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "The source_url is shared by 3 export records; campaign-level distinction needs review.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "openphone::founder-s-long-run-posting-for-first-customers",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 3,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-019",
+        "title": "OpenPhone's founder uses Reddit and customer conversations to acquire early customers",
+        "company": "OpenPhone",
+        "source_url": "https://readfoundertofounder.com/p/how-i-used-reddit-to-get-our-first-1-000-customers"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:openphone",
+      "type": "company",
+      "name": "OpenPhone",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-093-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-093-01"
+    },
+    {
+      "id": "campaign:openphone::founder-s-long-run-posting-for-first-customers",
+      "type": "campaign",
+      "name": "Founder's long-run posting for first customers",
+      "source_reference": "evidence:reddit-v21-093-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:openphone",
+      "predicate": "ran",
+      "object": "campaign:openphone::founder-s-long-run-posting-for-first-customers",
+      "source_reference": "evidence:reddit-v21-093-01"
+    },
+    {
+      "subject": "campaign:openphone::founder-s-long-run-posting-for-first-customers",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-093-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-063",
+    "evidence_references": [
+      "evidence:reddit-v21-093-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-063",
+    "company_name": "OpenPhone",
+    "campaign_name": "Founder's long-run posting for first customers",
+    "source_url": "https://www.mediafa.st/reddit-marketing-case-studies",
+    "source_type": "third_party_summary",
+    "source_confidence": "low",
+    "reddit_role": "primary",
+    "campaign_objective": "Win early customers",
+    "creative_strategy": "Co-founder posted in startup communities from 2018",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "customers reached with Reddit help",
+          "value": "first 1,000"
+        },
+        {
+          "metric": "posts",
+          "value": "103"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.mediafa.st/reddit-marketing-case-studies",
+        "excerpt": "OpenPhone reached its  first 1,000 customers through Reddit, an indie app got 55 signups"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

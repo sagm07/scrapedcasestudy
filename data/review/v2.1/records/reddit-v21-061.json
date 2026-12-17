@@ -1,0 +1,162 @@
+{
+  "case_study_id": "reddit-v21-061",
+  "source_record_id": "reddit-ext-031",
+  "title": "Reddit threads within SEO/AEO programme",
+  "company": {
+    "name": "AutoRFP",
+    "stable_id": "company:autorfp",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:autorfp::reddit-threads-within-seo-aeo-programme",
+  "case_study_type": "agency_case_study",
+  "campaign_objective": "Get cited in search and AI answers",
+  "reddit_role": "one_channel",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Targeted Reddit threads for core category terms",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "in-bound leads increase",
+      "value": "2x",
+      "source_reference": "evidence:reddit-v21-061-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.scalerrs.co/case-studies/autorfp",
+  "content_source_url": null,
+  "source_type": "agency_case_study",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-061-01",
+      "url": "https://www.scalerrs.co/case-studies/autorfp",
+      "published": null,
+      "excerpt": "result, we saw  2x increase in-bound leads since September, with users saying they found",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-061.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "autorfp::reddit-threads-within-seo-aeo-programme",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:autorfp",
+      "type": "company",
+      "name": "AutoRFP",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-061-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-061-01"
+    },
+    {
+      "id": "campaign:autorfp::reddit-threads-within-seo-aeo-programme",
+      "type": "campaign",
+      "name": "Reddit threads within SEO/AEO programme",
+      "source_reference": "evidence:reddit-v21-061-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:autorfp",
+      "predicate": "ran",
+      "object": "campaign:autorfp::reddit-threads-within-seo-aeo-programme",
+      "source_reference": "evidence:reddit-v21-061-01"
+    },
+    {
+      "subject": "campaign:autorfp::reddit-threads-within-seo-aeo-programme",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-061-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-031",
+    "evidence_references": [
+      "evidence:reddit-v21-061-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-031",
+    "company_name": "AutoRFP",
+    "campaign_name": "Reddit threads within SEO/AEO programme",
+    "source_url": "https://www.scalerrs.co/case-studies/autorfp",
+    "source_type": "agency_case_study",
+    "source_confidence": "low",
+    "reddit_role": "one_channel",
+    "campaign_objective": "Get cited in search and AI answers",
+    "creative_strategy": "Targeted Reddit threads for core category terms",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "in-bound leads increase",
+          "value": "2x"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://www.scalerrs.co/case-studies/autorfp",
+        "excerpt": "result, we saw  2x increase in-bound leads since September, with users saying they found"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

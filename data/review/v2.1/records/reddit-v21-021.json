@@ -1,0 +1,249 @@
+{
+  "case_study_id": "reddit-v21-021",
+  "source_record_id": "reddit-case-053",
+  "title": "Spider-Man: Across the Spider-Verse (Germany)",
+  "company": {
+    "name": "Sony Pictures Entertainment",
+    "stable_id": "company:sony-pictures-entertainment",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Build excitement for the German release",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Spider-Man fan communities",
+  "subreddit_strategy": "Exclusive content posted in Spider-Man subreddits",
+  "subreddits": [],
+  "campaign_formats": [
+    "Organic posts from u/MilesMorales",
+    "AMA with the German voice actor",
+    "Promoted video"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Organic posts from u/MilesMorales",
+    "AMA with the German voice actor",
+    "Promoted video"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Organic posts from u/MilesMorales",
+    "AMA with the German voice actor",
+    "Promoted video"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "ctr",
+      "value": 344,
+      "unit": "percent higher",
+      "comparison": "vs standard paid media",
+      "source_reference": "evidence:reddit-v21-021-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "upvotes",
+      "value": 831,
+      "unit": "count",
+      "source_reference": "evidence:reddit-v21-021-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "impressions",
+      "value": 618000,
+      "unit": "count",
+      "source_reference": "evidence:reddit-v21-021-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "trade_press_restatement",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment",
+  "content_source_url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-021-01",
+      "url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+      "published": null,
+      "excerpt": "combined organic and promoted content",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-021.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "creative_strategy",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-167",
+        "title": "Sony Pictures uses Reddit ads for full-funnel lift across its 2026 theatrical slate",
+        "company": "Sony Pictures Entertainment",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:sony-pictures-entertainment",
+      "type": "company",
+      "name": "Sony Pictures Entertainment",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "id": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "type": "campaign",
+      "name": "Spider-Man: Across the Spider-Verse (Germany)",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "id": "tactic:organic-posts-from-u-milesmorales",
+      "type": "tactic",
+      "name": "Organic posts from u/MilesMorales",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "id": "tactic:ama-with-the-german-voice-actor",
+      "type": "tactic",
+      "name": "AMA with the German voice actor",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "id": "tactic:promoted-video",
+      "type": "tactic",
+      "name": "Promoted video",
+      "source_reference": "evidence:reddit-v21-021-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:sony-pictures-entertainment",
+      "predicate": "ran",
+      "object": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "subject": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "subject": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "predicate": "used",
+      "object": "tactic:organic-posts-from-u-milesmorales",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "subject": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "predicate": "used",
+      "object": "tactic:ama-with-the-german-voice-actor",
+      "source_reference": "evidence:reddit-v21-021-01"
+    },
+    {
+      "subject": "campaign:sony-pictures-entertainment::spider-man-across-the-spider-verse-germany",
+      "predicate": "used",
+      "object": "tactic:promoted-video",
+      "source_reference": "evidence:reddit-v21-021-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-053",
+    "evidence_references": [
+      "evidence:reddit-v21-021-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-053",
+    "company_name": "Sony Pictures Entertainment",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/sony-pictures-entertainment",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+    "source_confidence": "medium",
+    "campaign_name": "Spider-Man: Across the Spider-Verse (Germany)",
+    "campaign_objective": "Build excitement for the German release",
+    "target_audience": "Spider-Man fan communities",
+    "subreddit_strategy": "Exclusive content posted in Spider-Man subreddits",
+    "campaign_format": [
+      "Organic posts from u/MilesMorales",
+      "AMA with the German voice actor",
+      "Promoted video"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "ctr",
+          "value": 344,
+          "unit": "percent higher",
+          "comparison": "vs standard paid media"
+        },
+        {
+          "metric": "upvotes",
+          "value": 831,
+          "unit": "count"
+        },
+        {
+          "metric": "impressions",
+          "value": 618000,
+          "unit": "count"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://searchenginejournal.com/why-every-marketer-reddit/515667",
+        "excerpt": "combined organic and promoted content"
+      }
+    ],
+    "fields_not_found": [
+      "creative_strategy",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "trade_press_restatement"
+  }
+}
+

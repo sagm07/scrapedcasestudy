@@ -1,0 +1,268 @@
+{
+  "case_study_id": "reddit-v21-014",
+  "source_record_id": "reddit-case-038",
+  "title": "Love, Your Mind Bot",
+  "company": {
+    "name": "Ad Council (Love, Your Mind)",
+    "stable_id": "company:ad-council-love-your-mind",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Raise mental health awareness and reduce stigma, especially in AAPI communities",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Reddit users seeking advice and resources, particularly AAPI",
+  "subreddit_strategy": [
+    "Interest and community targeting (subreddits not named)"
+  ],
+  "subreddits": [],
+  "campaign_formats": [
+    "Chatbot",
+    "Reddit posts with comments"
+  ],
+  "creative_strategy": "Chatbot returning mental health resources matched to the user's challenge",
+  "execution_steps": [],
+  "tactics": [
+    "Chatbot",
+    "Reddit posts with comments"
+  ],
+  "tools": [
+    "Reddit KarmaLab",
+    "Reddit Brand Lift",
+    "loveyourmindtoday.org"
+  ],
+  "engagement_method": [
+    "Chatbot",
+    "Reddit posts with comments"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "upvote_rate",
+      "value": 88,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-014-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "shares",
+      "value": 6500,
+      "unit": "count",
+      "source_reference": "evidence:reddit-v21-014-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "average_time_on_post",
+      "value": 42,
+      "unit": "seconds",
+      "comparison": "2.5x benchmark",
+      "source_reference": "evidence:reddit-v21-014-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "bot_traffic_conversion_rate",
+      "value": 27,
+      "unit": "percent",
+      "comparison": "7% site average",
+      "source_reference": "evidence:reddit-v21-014-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "aided_awareness_lift",
+      "value": 1.6,
+      "unit": "points",
+      "source_reference": "evidence:reddit-v21-014-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "award_entry_submitted_by_reddit",
+  "attribution_method": "Reddit Brand Lift for lift figures; conversion attribution not described",
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2",
+  "content_source_url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-014-01",
+      "url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+      "published": null,
+      "excerpt": "chatbot sparks engagement and fosters a safe space",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-014.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "execution_workflow",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "ad-council-love-your-mind::love-your-mind-bot",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-129",
+        "title": "Ad Council’s Love, Your Mind uses interactive Reddit ads",
+        "company": "Ad Council / Love, Your Mind",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:ad-council-love-your-mind",
+      "type": "company",
+      "name": "Ad Council (Love, Your Mind)",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "id": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+      "type": "campaign",
+      "name": "Love, Your Mind Bot",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "id": "tactic:chatbot",
+      "type": "tactic",
+      "name": "Chatbot",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "id": "tactic:reddit-posts-with-comments",
+      "type": "tactic",
+      "name": "Reddit posts with comments",
+      "source_reference": "evidence:reddit-v21-014-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:ad-council-love-your-mind",
+      "predicate": "ran",
+      "object": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "subject": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "subject": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+      "predicate": "used",
+      "object": "tactic:chatbot",
+      "source_reference": "evidence:reddit-v21-014-01"
+    },
+    {
+      "subject": "campaign:ad-council-love-your-mind::love-your-mind-bot",
+      "predicate": "used",
+      "object": "tactic:reddit-posts-with-comments",
+      "source_reference": "evidence:reddit-v21-014-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-038",
+    "evidence_references": [
+      "evidence:reddit-v21-014-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-038",
+    "company_name": "Ad Council (Love, Your Mind)",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ad-council-love-your-mind-2",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+    "source_confidence": "medium",
+    "campaign_name": "Love, Your Mind Bot",
+    "campaign_objective": "Raise mental health awareness and reduce stigma, especially in AAPI communities",
+    "target_audience": "Reddit users seeking advice and resources, particularly AAPI",
+    "subreddit_strategy": [
+      "Interest and community targeting (subreddits not named)"
+    ],
+    "campaign_format": [
+      "Chatbot",
+      "Reddit posts with comments"
+    ],
+    "creative_strategy": "Chatbot returning mental health resources matched to the user's challenge",
+    "tools_used": [
+      "Reddit KarmaLab",
+      "Reddit Brand Lift",
+      "loveyourmindtoday.org"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "upvote_rate",
+          "value": 88,
+          "unit": "percent"
+        },
+        {
+          "metric": "shares",
+          "value": 6500,
+          "unit": "count"
+        },
+        {
+          "metric": "average_time_on_post",
+          "value": 42,
+          "unit": "seconds",
+          "comparison": "2.5x benchmark"
+        },
+        {
+          "metric": "bot_traffic_conversion_rate",
+          "value": 27,
+          "unit": "percent",
+          "comparison": "7% site average"
+        },
+        {
+          "metric": "aided_awareness_lift",
+          "value": 1.6,
+          "unit": "points"
+        }
+      ]
+    },
+    "attribution_method": "Reddit Brand Lift for lift figures; conversion attribution not described",
+    "source_evidence": [
+      {
+        "url": "https://d3f8w85pjd4o8c.cloudfront.net/17th/love-your-mind-bot",
+        "excerpt": "chatbot sparks engagement and fosters a safe space"
+      }
+    ],
+    "fields_not_found": [
+      "execution_workflow",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "award_entry_submitted_by_reddit"
+  }
+}
+

@@ -1,0 +1,218 @@
+{
+  "case_study_id": "reddit-v21-075",
+  "source_record_id": "reddit-ext-045",
+  "title": "Hailey Van Lith AMA",
+  "company": {
+    "name": "adidas",
+    "stable_id": "company:adidas",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:adidas::hailey-van-lith-ama",
+  "case_study_type": "award_entry",
+  "campaign_objective": "A candid athlete conversation for women’s basketball fans",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": {
+    "subreddits": [
+      "r/WNBA"
+    ]
+  },
+  "subreddits": [
+    "r/WNBA"
+  ],
+  "campaign_formats": [],
+  "creative_strategy": "AMA built from community questions on r/WNBA and across Reddit",
+  "execution_steps": [],
+  "tactics": [
+    "Targeting r/WNBA"
+  ],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "viewable impressions",
+      "value": "252K",
+      "source_reference": "evidence:reddit-v21-075-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "upvote rate",
+      "value": "98.3%",
+      "source_reference": "evidence:reddit-v21-075-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "post shares",
+      "value": "977",
+      "source_reference": "evidence:reddit-v21-075-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+  "content_source_url": null,
+  "source_type": "award_entry",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-075-01",
+      "url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+      "published": null,
+      "excerpt": "viewable impressions a  98.3% upvote rate, 977 individual shares of the AMA post From",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-075.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Potential overlap with 2 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "adidas::hailey-van-lith-ama",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-013",
+        "title": "adidas launches its 4DFWD running shoe with an AMA and supporting ads",
+        "company": "adidas",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/adidas-takeover"
+      },
+      {
+        "case_study_id": "reddit-case-057",
+        "title": "adidas launches X Speedportal soccer cleat with Reddit placements and themed creative",
+        "company": "adidas",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/adidas-ama"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:adidas",
+      "type": "company",
+      "name": "adidas",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-075-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-075-01"
+    },
+    {
+      "id": "campaign:adidas::hailey-van-lith-ama",
+      "type": "campaign",
+      "name": "Hailey Van Lith AMA",
+      "source_reference": "evidence:reddit-v21-075-01"
+    },
+    {
+      "id": "tactic:targeting-r-wnba",
+      "type": "tactic",
+      "name": "Targeting r/WNBA",
+      "source_reference": "evidence:reddit-v21-075-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:adidas",
+      "predicate": "ran",
+      "object": "campaign:adidas::hailey-van-lith-ama",
+      "source_reference": "evidence:reddit-v21-075-01"
+    },
+    {
+      "subject": "campaign:adidas::hailey-van-lith-ama",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-075-01"
+    },
+    {
+      "subject": "campaign:adidas::hailey-van-lith-ama",
+      "predicate": "used",
+      "object": "tactic:targeting-r-wnba",
+      "source_reference": "evidence:reddit-v21-075-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-045",
+    "evidence_references": [
+      "evidence:reddit-v21-075-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-045",
+    "company_name": "adidas",
+    "campaign_name": "Hailey Van Lith AMA",
+    "source_url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "A candid athlete conversation for women’s basketball fans",
+    "creative_strategy": "AMA built from community questions on r/WNBA and across Reddit",
+    "subreddit_strategy": {
+      "subreddits": [
+        "r/WNBA"
+      ]
+    },
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "viewable impressions",
+          "value": "252K"
+        },
+        {
+          "metric": "upvote rate",
+          "value": "98.3%"
+        },
+        {
+          "metric": "post shares",
+          "value": "977"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/18th/adidas-x-reddit-hailey-van-lith-ama-2",
+        "excerpt": "viewable impressions a  98.3% upvote rate, 977 individual shares of the AMA post From"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

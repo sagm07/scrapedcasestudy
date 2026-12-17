@@ -1,0 +1,202 @@
+{
+  "case_study_id": "reddit-v21-135",
+  "source_record_id": "reddit-ext-105",
+  "title": "Developer-subreddit demo video",
+  "company": {
+    "name": "OpsLevel",
+    "stable_id": "company:opslevel",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:opslevel::developer-subreddit-demo-video",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Book demos for an internal developer portal",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "60-second subtitled demo in ICP subreddits",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "full video views",
+      "value": "172",
+      "source_reference": "evidence:reddit-v21-135-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "spend",
+      "value": "$110",
+      "source_reference": "evidence:reddit-v21-135-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per view",
+      "value": "$0.64",
+      "source_reference": "evidence:reddit-v21-135-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "booked demos",
+      "value": "3",
+      "source_reference": "evidence:reddit-v21-135-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cost per lead",
+      "value": "$36.67",
+      "source_reference": "evidence:reddit-v21-135-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-135-01",
+      "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+      "published": null,
+      "excerpt": "the campaign delivered  172 full video views on $110 in spend — a $0.64",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-135.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 3 export records; campaign-level distinction needs review."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "opslevel::developer-subreddit-demo-video",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 3,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:opslevel",
+      "type": "company",
+      "name": "OpsLevel",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-135-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-135-01"
+    },
+    {
+      "id": "campaign:opslevel::developer-subreddit-demo-video",
+      "type": "campaign",
+      "name": "Developer-subreddit demo video",
+      "source_reference": "evidence:reddit-v21-135-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:opslevel",
+      "predicate": "ran",
+      "object": "campaign:opslevel::developer-subreddit-demo-video",
+      "source_reference": "evidence:reddit-v21-135-01"
+    },
+    {
+      "subject": "campaign:opslevel::developer-subreddit-demo-video",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-135-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-105",
+    "evidence_references": [
+      "evidence:reddit-v21-135-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-105",
+    "company_name": "OpsLevel",
+    "campaign_name": "Developer-subreddit demo video",
+    "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Book demos for an internal developer portal",
+    "creative_strategy": "60-second subtitled demo in ICP subreddits",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "full video views",
+          "value": "172"
+        },
+        {
+          "metric": "spend",
+          "value": "$110"
+        },
+        {
+          "metric": "cost per view",
+          "value": "$0.64"
+        },
+        {
+          "metric": "booked demos",
+          "value": "3"
+        },
+        {
+          "metric": "cost per lead",
+          "value": "$36.67"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "excerpt": "the campaign delivered  172 full video views on $110 in spend — a $0.64"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

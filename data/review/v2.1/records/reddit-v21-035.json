@@ -1,0 +1,149 @@
+{
+  "case_study_id": "reddit-v21-035",
+  "source_record_id": "reddit-ext-005",
+  "title": "u/RealWWE brand profile",
+  "company": {
+    "name": "WWE",
+    "stable_id": "company:wwe",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:wwe::u-realwwe-brand-profile",
+  "case_study_type": "award_entry",
+  "campaign_objective": "Engage WWE subreddits and connect with individual fans",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Official user profile with archive photos, humour, AMAs and fan gifts",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary",
+  "content_source_url": null,
+  "source_type": "award_entry",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-035-01",
+      "url": "https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary",
+      "published": null,
+      "excerpt": "WWE to have  a direct pipeline to the fans and interact with them like",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-035.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "wwe::u-realwwe-brand-profile",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:wwe",
+      "type": "company",
+      "name": "WWE",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-035-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-035-01"
+    },
+    {
+      "id": "campaign:wwe::u-realwwe-brand-profile",
+      "type": "campaign",
+      "name": "u/RealWWE brand profile",
+      "source_reference": "evidence:reddit-v21-035-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:wwe",
+      "predicate": "ran",
+      "object": "campaign:wwe::u-realwwe-brand-profile",
+      "source_reference": "evidence:reddit-v21-035-01"
+    },
+    {
+      "subject": "campaign:wwe::u-realwwe-brand-profile",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-035-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-005",
+    "evidence_references": [
+      "evidence:reddit-v21-035-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-005",
+    "company_name": "WWE",
+    "campaign_name": "u/RealWWE brand profile",
+    "source_url": "https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary",
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Engage WWE subreddits and connect with individual fans",
+    "creative_strategy": "Official user profile with archive photos, humour, AMAs and fan gifts",
+    "results": {
+      "reported_metrics": []
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/11th/wwe-launches-urealwwe-for-raws-25th-anniversary",
+        "excerpt": "WWE to have  a direct pipeline to the fans and interact with them like"
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

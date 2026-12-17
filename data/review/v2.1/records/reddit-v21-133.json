@@ -1,0 +1,172 @@
+{
+  "case_study_id": "reddit-v21-133",
+  "source_record_id": "reddit-ext-103",
+  "title": "Sponsored discussion thread on chairs",
+  "company": {
+    "name": "Haworth",
+    "stable_id": "company:haworth",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:haworth::sponsored-discussion-thread-on-chairs",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Sell considered, higher-price furniture",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": "Sponsored Q&A thread in gaming and programming subreddits",
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "responses",
+      "value": "nearly 400",
+      "source_reference": "evidence:reddit-v21-133-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "repeat campaigns",
+      "value": "roughly 30",
+      "source_reference": "evidence:reddit-v21-133-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+  "content_source_url": null,
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-133-01",
+      "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+      "published": null,
+      "excerpt": "interactive Q&A, drawing  nearly 400 responses from users asking real product questions.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-133.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "subreddit_strategy",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "The source_url is shared by 3 export records; campaign-level distinction needs review."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "haworth::sponsored-discussion-thread-on-chairs",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 3,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:haworth",
+      "type": "company",
+      "name": "Haworth",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-133-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-133-01"
+    },
+    {
+      "id": "campaign:haworth::sponsored-discussion-thread-on-chairs",
+      "type": "campaign",
+      "name": "Sponsored discussion thread on chairs",
+      "source_reference": "evidence:reddit-v21-133-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:haworth",
+      "predicate": "ran",
+      "object": "campaign:haworth::sponsored-discussion-thread-on-chairs",
+      "source_reference": "evidence:reddit-v21-133-01"
+    },
+    {
+      "subject": "campaign:haworth::sponsored-discussion-thread-on-chairs",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-133-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-103",
+    "evidence_references": [
+      "evidence:reddit-v21-133-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-103",
+    "company_name": "Haworth",
+    "campaign_name": "Sponsored discussion thread on chairs",
+    "source_url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+    "source_type": "third_party_summary",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Sell considered, higher-price furniture",
+    "creative_strategy": "Sponsored Q&A thread in gaming and programming subreddits",
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "responses",
+          "value": "nearly 400"
+        },
+        {
+          "metric": "repeat campaigns",
+          "value": "roughly 30"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://business.quora.com/marketing-advertising-resources/reddit-ads-case-studies-b2b",
+        "excerpt": "interactive Q&A, drawing  nearly 400 responses from users asking real product questions."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "subreddit_strategy",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+

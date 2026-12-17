@@ -1,0 +1,250 @@
+{
+  "case_study_id": "reddit-v21-004",
+  "source_record_id": "reddit-case-008",
+  "title": "Contiki 8-month Reddit campaign",
+  "company": {
+    "name": "Contiki",
+    "stable_id": "company:contiki",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:contiki::contiki-8-month-reddit-campaign",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Improve Gen Z brand perception and drive conversions",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Gen Z travellers",
+  "subreddit_strategy": "Travel-focused subreddits",
+  "subreddits": [],
+  "campaign_formats": [
+    "Category takeovers",
+    "Carousel ads",
+    "Video ads"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Category takeovers",
+    "Carousel ads",
+    "Video ads"
+  ],
+  "tools": [],
+  "engagement_method": [
+    "Category takeovers",
+    "Carousel ads",
+    "Video ads"
+  ],
+  "reported_metrics": [
+    {
+      "metric": "roas",
+      "value": 305,
+      "unit": "percent",
+      "source_reference": "evidence:reddit-v21-004-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "ctr",
+      "value": 11,
+      "unit": "percent higher",
+      "comparison": "vs industry",
+      "source_reference": "evidence:reddit-v21-004-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "cpc_efficiency",
+      "value": 8,
+      "unit": "percent better",
+      "source_reference": "evidence:reddit-v21-004-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": "low: unverified vendor page; its role in the campaign is not established",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki",
+  "content_source_url": "https://techtagone.com/case-study-contiki/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-004-01",
+      "url": "https://techtagone.com/case-study-contiki/",
+      "published": null,
+      "excerpt": "305% Return on Ad Spend (ROAS)",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-004.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "creative_strategy",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "all_core_fields_present_in_export_excerpt",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "contiki::contiki-8-month-reddit-campaign",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-093",
+        "title": "Contiki combines Reddit takeovers and traveler stories to drive bookings",
+        "company": "Contiki",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:contiki",
+      "type": "company",
+      "name": "Contiki",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "id": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "type": "campaign",
+      "name": "Contiki 8-month Reddit campaign",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "id": "tactic:category-takeovers",
+      "type": "tactic",
+      "name": "Category takeovers",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "id": "tactic:carousel-ads",
+      "type": "tactic",
+      "name": "Carousel ads",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "id": "tactic:video-ads",
+      "type": "tactic",
+      "name": "Video ads",
+      "source_reference": "evidence:reddit-v21-004-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:contiki",
+      "predicate": "ran",
+      "object": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "subject": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "subject": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "predicate": "used",
+      "object": "tactic:category-takeovers",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "subject": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "predicate": "used",
+      "object": "tactic:carousel-ads",
+      "source_reference": "evidence:reddit-v21-004-01"
+    },
+    {
+      "subject": "campaign:contiki::contiki-8-month-reddit-campaign",
+      "predicate": "used",
+      "object": "tactic:video-ads",
+      "source_reference": "evidence:reddit-v21-004-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-008",
+    "evidence_references": [
+      "evidence:reddit-v21-004-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-008",
+    "company_name": "Contiki",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/contiki",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://techtagone.com/case-study-contiki/",
+    "source_confidence": "low",
+    "campaign_name": "Contiki 8-month Reddit campaign",
+    "campaign_objective": "Improve Gen Z brand perception and drive conversions",
+    "target_audience": "Gen Z travellers",
+    "subreddit_strategy": "Travel-focused subreddits",
+    "campaign_format": [
+      "Category takeovers",
+      "Carousel ads",
+      "Video ads"
+    ],
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "roas",
+          "value": 305,
+          "unit": "percent"
+        },
+        {
+          "metric": "ctr",
+          "value": 11,
+          "unit": "percent higher",
+          "comparison": "vs industry"
+        },
+        {
+          "metric": "cpc_efficiency",
+          "value": 8,
+          "unit": "percent better"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://techtagone.com/case-study-contiki/",
+        "excerpt": "305% Return on Ad Spend (ROAS)"
+      }
+    ],
+    "fields_not_found": [
+      "creative_strategy",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "low: unverified vendor page; its role in the campaign is not established"
+  }
+}
+

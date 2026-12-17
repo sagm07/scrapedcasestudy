@@ -1,0 +1,206 @@
+{
+  "case_study_id": "reddit-v21-009",
+  "source_record_id": "reddit-case-018",
+  "title": "Monster Hunter Wilds: Join the Hunt (EMEA)",
+  "company": {
+    "name": "Capcom",
+    "stable_id": "company:capcom",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Drive awareness, open beta recruitment and pre-orders (whole multi-channel campaign)",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Returning and new players in the UK, France, Spain, Italy and the Netherlands",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [
+    "Video",
+    "Targeted placements in a multi-channel campaign"
+  ],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [
+    "Video",
+    "Targeted placements in a multi-channel campaign"
+  ],
+  "tools": [
+    "Biborg (agency)",
+    "Mediacom"
+  ],
+  "engagement_method": [
+    "Video",
+    "Targeted placements in a multi-channel campaign"
+  ],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "low",
+  "source_confidence_note": "agency_project_listing",
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom",
+  "content_source_url": "https://www.adsoftheworld.com/campaigns/join-the-hunt",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-009-01",
+      "url": "https://www.adsoftheworld.com/campaigns/join-the-hunt",
+      "published": null,
+      "excerpt": "Reddit in particular serving as a key platform for driving conversions",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-009.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "creative_strategy",
+    "execution_workflow",
+    "results",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "Source confidence is low according to the raw export.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 2 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "capcom::monster-hunter-wilds-join-the-hunt-emea",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-104",
+        "title": "Capcom launches Resident Evil Village with a Reddit profile ARG",
+        "company": "Capcom",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom"
+      },
+      {
+        "case_study_id": "reddit-case-108",
+        "title": "Capcom launches Monster Hunter Wilds with Reddit free-form ads",
+        "company": "Capcom",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom-freeform"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:capcom",
+      "type": "company",
+      "name": "Capcom",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "id": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+      "type": "campaign",
+      "name": "Monster Hunter Wilds: Join the Hunt (EMEA)",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "id": "tactic:video",
+      "type": "tactic",
+      "name": "Video",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "id": "tactic:targeted-placements-in-a-multi-channel-campaign",
+      "type": "tactic",
+      "name": "Targeted placements in a multi-channel campaign",
+      "source_reference": "evidence:reddit-v21-009-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:capcom",
+      "predicate": "ran",
+      "object": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "subject": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "subject": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+      "predicate": "used",
+      "object": "tactic:video",
+      "source_reference": "evidence:reddit-v21-009-01"
+    },
+    {
+      "subject": "campaign:capcom::monster-hunter-wilds-join-the-hunt-emea",
+      "predicate": "used",
+      "object": "tactic:targeted-placements-in-a-multi-channel-campaign",
+      "source_reference": "evidence:reddit-v21-009-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-018",
+    "evidence_references": [
+      "evidence:reddit-v21-009-01"
+    ],
+    "raw_export_source_confidence": "low",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-018",
+    "company_name": "Capcom",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/capcom",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.adsoftheworld.com/campaigns/join-the-hunt",
+    "source_confidence": "low",
+    "campaign_name": "Monster Hunter Wilds: Join the Hunt (EMEA)",
+    "campaign_objective": "Drive awareness, open beta recruitment and pre-orders (whole multi-channel campaign)",
+    "target_audience": "Returning and new players in the UK, France, Spain, Italy and the Netherlands",
+    "campaign_format": [
+      "Video",
+      "Targeted placements in a multi-channel campaign"
+    ],
+    "tools_used": [
+      "Biborg (agency)",
+      "Mediacom"
+    ],
+    "source_evidence": [
+      {
+        "url": "https://www.adsoftheworld.com/campaigns/join-the-hunt",
+        "excerpt": "Reddit in particular serving as a key platform for driving conversions"
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "creative_strategy",
+      "execution_workflow",
+      "results",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "agency_project_listing"
+  }
+}
+

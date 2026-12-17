@@ -1,0 +1,165 @@
+{
+  "case_study_id": "reddit-v21-018",
+  "source_record_id": "reddit-case-049",
+  "title": "FTMO Love campaign (February)",
+  "company": {
+    "name": "FTMO",
+    "stable_id": "company:ftmo",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:ftmo::ftmo-love-campaign-february",
+  "case_study_type": "third_party_summary",
+  "campaign_objective": "Reach traders researching prop firms",
+  "reddit_role": "unknown_not_extracted",
+  "target_audience": "Traders who use Reddit to research prop firms",
+  "subreddit_strategy": null,
+  "subreddits": [],
+  "campaign_formats": [],
+  "creative_strategy": null,
+  "execution_steps": [],
+  "tactics": [],
+  "tools": [
+    "Aleph (partner)"
+  ],
+  "engagement_method": [],
+  "reported_metrics": [],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": "advertiser_staff_post",
+  "attribution_method": null,
+  "key_learnings": [
+    "FTMO's head of paid media says the campaign did really well; no Reddit-specific figures confirmed"
+  ],
+  "source_url": "https://www.business.reddit.com/success-stories/advertisers/ftmo",
+  "content_source_url": "https://www.linkedin.com/in/martin-najbrt-23874015/",
+  "source_type": "third_party_summary",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-018-01",
+      "url": "https://www.linkedin.com/in/martin-najbrt-23874015/",
+      "published": null,
+      "excerpt": "Reddit has published a case study about it",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-018.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [
+    "subreddit_strategy",
+    "campaign_format",
+    "creative_strategy",
+    "execution_workflow",
+    "results",
+    "attribution_method"
+  ],
+  "raw_fields_not_extracted": [],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified.",
+    "reddit_role is missing from the record; it is left unknown rather than inferred from the summary.",
+    "Potential overlap with 1 legacy record(s); this is a review lead, not an automatic duplicate decision."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "ftmo::ftmo-love-campaign-february",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [
+      {
+        "case_study_id": "reddit-case-163",
+        "title": "FTMO uses Reddit Max campaigns to reach high-intent traders",
+        "company": "FTMO",
+        "source_url": "https://www.business.reddit.com/success-stories/advertisers/ftmo"
+      }
+    ],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:ftmo",
+      "type": "company",
+      "name": "FTMO",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-018-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-018-01"
+    },
+    {
+      "id": "campaign:ftmo::ftmo-love-campaign-february",
+      "type": "campaign",
+      "name": "FTMO Love campaign (February)",
+      "source_reference": "evidence:reddit-v21-018-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:ftmo",
+      "predicate": "ran",
+      "object": "campaign:ftmo::ftmo-love-campaign-february",
+      "source_reference": "evidence:reddit-v21-018-01"
+    },
+    {
+      "subject": "campaign:ftmo::ftmo-love-campaign-february",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-018-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-case-049",
+    "evidence_references": [
+      "evidence:reddit-v21-018-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-case-049",
+    "company_name": "FTMO",
+    "source_url": "https://www.business.reddit.com/success-stories/advertisers/ftmo",
+    "source_type": "third_party_summary",
+    "match_to_official_case_study": "unverified",
+    "content_source_url": "https://www.linkedin.com/in/martin-najbrt-23874015/",
+    "source_confidence": "medium",
+    "campaign_name": "FTMO Love campaign (February)",
+    "campaign_objective": "Reach traders researching prop firms",
+    "target_audience": "Traders who use Reddit to research prop firms",
+    "tools_used": [
+      "Aleph (partner)"
+    ],
+    "key_learnings": [
+      "FTMO's head of paid media says the campaign did really well; no Reddit-specific figures confirmed"
+    ],
+    "source_evidence": [
+      {
+        "url": "https://www.linkedin.com/in/martin-najbrt-23874015/",
+        "excerpt": "Reddit has published a case study about it"
+      }
+    ],
+    "fields_not_found": [
+      "subreddit_strategy",
+      "campaign_format",
+      "creative_strategy",
+      "execution_workflow",
+      "results",
+      "attribution_method"
+    ],
+    "scrape_status": "partially_extracted",
+    "source_confidence_note": "advertiser_staff_post"
+  }
+}
+

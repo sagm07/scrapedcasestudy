@@ -1,0 +1,194 @@
+{
+  "case_study_id": "reddit-v21-076",
+  "source_record_id": "reddit-ext-046",
+  "title": "We're Nerds, Too organic presence",
+  "company": {
+    "name": "Audible",
+    "stable_id": "company:audible",
+    "anonymized": false
+  },
+  "campaign_id": "campaign:audible::we-re-nerds-too-organic-presence",
+  "case_study_type": "award_entry",
+  "campaign_objective": "Build organic brand presence from very little",
+  "reddit_role": "primary",
+  "target_audience": null,
+  "subreddit_strategy": {
+    "subreddits": [
+      "r/HarryPotter"
+    ]
+  },
+  "subreddits": [
+    "r/HarryPotter"
+  ],
+  "campaign_formats": [],
+  "creative_strategy": "Brand account joining book and fandom communities",
+  "execution_steps": [],
+  "tactics": [
+    "Targeting r/HarryPotter"
+  ],
+  "tools": [],
+  "engagement_method": [],
+  "reported_metrics": [
+    {
+      "metric": "total karma",
+      "value": "10.6K by January 2026",
+      "source_reference": "evidence:reddit-v21-076-01",
+      "independently_verified": false
+    },
+    {
+      "metric": "karma target",
+      "value": "8,000",
+      "source_reference": "evidence:reddit-v21-076-01",
+      "independently_verified": false
+    }
+  ],
+  "reported_outcomes": [],
+  "source_confidence": "medium",
+  "source_confidence_note": null,
+  "attribution_method": null,
+  "key_learnings": [],
+  "source_url": "https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success",
+  "content_source_url": null,
+  "source_type": "award_entry",
+  "source_evidence": [
+    {
+      "source_reference": "evidence:reddit-v21-076-01",
+      "url": "https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success",
+      "published": null,
+      "excerpt": "account achieved over  9,500 total karma in 2025, reaching 10.6K in January 2026.",
+      "evidence_type": "excerpt_from_raw_export",
+      "full_source_content_saved": false
+    }
+  ],
+  "source_capture_path": "source_captures/reddit-v21-076.md",
+  "source_capture_type": "excerpt_only_from_v2.0_export",
+  "full_source_content_saved": false,
+  "source_validation_status": "not_independently_verified_no_full_source_in_export",
+  "conflicts": [],
+  "related_campaigns": [],
+  "raw_fields_not_found": [],
+  "raw_fields_not_extracted": [
+    "target_audience",
+    "campaign_format",
+    "tools_used",
+    "execution_workflow",
+    "attribution_method",
+    "key_learnings"
+  ],
+  "content_screen": "one_or_more_core_fields_not_established",
+  "qualification_status": "review",
+  "qualification_reasons": [
+    "Exported fields and excerpts do not establish every required case-study element.",
+    "Raw export marks the record partially_extracted.",
+    "Full public source content was not included in v2.0; this audit did not fetch it, so the record cannot be promoted to qualified."
+  ],
+  "duplicate_review": {
+    "normalized_company_campaign_key": "audible::we-re-nerds-too-organic-presence",
+    "same_key_record_count": 1,
+    "same_source_url_record_count": 1,
+    "legacy_overlap_candidates": [],
+    "decision": "review_without_automatic_merge"
+  },
+  "entities": [
+    {
+      "id": "company:audible",
+      "type": "company",
+      "name": "Audible",
+      "anonymized": false,
+      "source_reference": "evidence:reddit-v21-076-01"
+    },
+    {
+      "id": "platform:reddit",
+      "type": "platform",
+      "name": "Reddit",
+      "source_reference": "evidence:reddit-v21-076-01"
+    },
+    {
+      "id": "campaign:audible::we-re-nerds-too-organic-presence",
+      "type": "campaign",
+      "name": "We're Nerds, Too organic presence",
+      "source_reference": "evidence:reddit-v21-076-01"
+    },
+    {
+      "id": "tactic:targeting-r-harrypotter",
+      "type": "tactic",
+      "name": "Targeting r/HarryPotter",
+      "source_reference": "evidence:reddit-v21-076-01"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "company:audible",
+      "predicate": "ran",
+      "object": "campaign:audible::we-re-nerds-too-organic-presence",
+      "source_reference": "evidence:reddit-v21-076-01"
+    },
+    {
+      "subject": "campaign:audible::we-re-nerds-too-organic-presence",
+      "predicate": "used_platform",
+      "object": "platform:reddit",
+      "source_reference": "evidence:reddit-v21-076-01"
+    },
+    {
+      "subject": "campaign:audible::we-re-nerds-too-organic-presence",
+      "predicate": "used",
+      "object": "tactic:targeting-r-harrypotter",
+      "source_reference": "evidence:reddit-v21-076-01"
+    }
+  ],
+  "provenance": {
+    "raw_export_path": "outputs/v2.0_raw/Pasted text.txt",
+    "raw_export_record_id": "reddit-ext-046",
+    "evidence_references": [
+      "evidence:reddit-v21-076-01"
+    ],
+    "raw_export_source_confidence": "medium",
+    "analytical_inferences": [],
+    "fetched_in_this_audit": false
+  },
+  "processing_status": "normalized_v2.1_reviewed_from_export_only",
+  "raw_export_record": {
+    "case_study_id": "reddit-ext-046",
+    "company_name": "Audible",
+    "campaign_name": "We're Nerds, Too organic presence",
+    "source_url": "https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success",
+    "source_type": "award_entry",
+    "source_confidence": "medium",
+    "reddit_role": "primary",
+    "campaign_objective": "Build organic brand presence from very little",
+    "creative_strategy": "Brand account joining book and fandom communities",
+    "subreddit_strategy": {
+      "subreddits": [
+        "r/HarryPotter"
+      ]
+    },
+    "results": {
+      "reported_metrics": [
+        {
+          "metric": "total karma",
+          "value": "10.6K by January 2026"
+        },
+        {
+          "metric": "karma target",
+          "value": "8,000"
+        }
+      ]
+    },
+    "source_evidence": [
+      {
+        "url": "https://shortyawards.com/18th/audible-declares-were-nerds-too-with-reddit-success",
+        "excerpt": "account achieved over  9,500 total karma in 2025, reaching 10.6K in January 2026."
+      }
+    ],
+    "fields_not_extracted": [
+      "target_audience",
+      "campaign_format",
+      "tools_used",
+      "execution_workflow",
+      "attribution_method",
+      "key_learnings"
+    ],
+    "scrape_status": "partially_extracted"
+  }
+}
+
