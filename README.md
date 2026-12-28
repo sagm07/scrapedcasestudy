@@ -8,6 +8,7 @@ An evidence-tracked collection of Reddit marketing campaign candidates, prepared
 |---|---:|---|
 | v2.0 raw extraction | 157 | Preserved as supplied |
 | v2.1 review set | 155 review, 2 rejected, 0 qualified | Normalized from v2.0; full pages not independently fetched |
+| Additions, 2026-12-28 | 13 (10 tier A, 3 tier B) | Summarised from source pages; all in review, not merged into v2.1 |
 | v2.2 source recovery | 30 prioritized from 155 review candidates | Queue prepared; retrieval not started |
 
 The v2.0 export reports metrics for 132 records. It marks 81 sources medium confidence and 76 low confidence; 33 company/client identities are anonymized. These are export-level counts, not independent validation results. The record-level Reddit role summary is unresolved: 112 say `primary`, 15 `one_channel`, and 30 have no role extracted, despite the raw summary claiming 142 primary.
@@ -25,6 +26,8 @@ The v2.0 export reports metrics for 132 records. It marks 81 sources medium conf
 - [v2.2 ranked recovery queue JSON](research/recovery/v2.2/recovery_queue.json)
 - [v2.2 recovery queue CSV](research/recovery/v2.2/recovery_queue.csv)
 - [v2.2 status and scoring](research/recovery/v2.2/source_recovery_status.json)
+- [New records, 2026-12-28](data/additions/2026-12-28/reddit_case_studies.json)
+- [GTM strategies from the new records](data/additions/2026-12-28/gtm_playbook.md)
 - [Data dictionary](docs/data-dictionary.md)
 - [Methodology](docs/methodology.md)
 - [Changelog](docs/changelog.md)
