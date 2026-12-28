@@ -1,0 +1,829 @@
+{
+  "records_count": 13,
+  "collected": "2026-12-28",
+  "notes": "Added after v2.0. Paraphrased from source pages; full page content and excerpts are not saved, so no record is qualified. Metrics are source-reported.",
+  "records": [
+    {
+      "case_study_id": "reddit-ext-128",
+      "company_name": "Doritos (Golden Sriracha)",
+      "source_url": "https://shortyawards.com/18th/doritos-golden-sriracha-spicybut-not-too-spicy-reddit-campaign",
+      "source_type": "award_entry",
+      "content_source_url": "https://shortyawards.com/18th/doritos-golden-sriracha-spicybut-not-too-spicy-reddit-campaign",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Show the new flavor is milder than its name suggests",
+      "subreddits": [],
+      "campaign_format": [
+        "Long-form video",
+        "Blurred carousel",
+        "Gated \"mature content\" unit",
+        "User stories reused as ads"
+      ],
+      "creative_strategy": "Mimic Reddit NSFW conventions as a self-aware joke",
+      "execution_workflow": [
+        "Launch a fake \"adult film\" video",
+        "Run a carousel blurred like censored posts",
+        "Put an ad behind a viewer-discretion screen",
+        "Invite user stories and turn them into ads"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "impressions",
+            "value": 189000000,
+            "unit": "count"
+          },
+          {
+            "metric": "clicks",
+            "value": 500000,
+            "unit": "count",
+            "comparison": "reported as over this figure"
+          },
+          {
+            "metric": "ctr_lift",
+            "value": 870,
+            "unit": "percent higher",
+            "comparison": "vs campaign benchmark"
+          }
+        ]
+      },
+      "key_learnings": "Borrow the platform's own interface habits to earn curiosity",
+      "reddit_role": "primary",
+      "gtm_mode": "paid",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Entry by Reddit's in-house creative team and the brand; self-reported",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://shortyawards.com/18th/doritos-golden-sriracha-spicybut-not-too-spicy-reddit-campaign",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-129",
+      "company_name": "Prairie Fresh (agency: Bader Rutter)",
+      "source_url": "https://shortyawards.com/19th/rbbqurious-reddit-page",
+      "source_type": "award_entry",
+      "content_source_url": "https://shortyawards.com/19th/rbbqurious-reddit-page",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Become a trusted pork BBQ resource; earn AI-search visibility",
+      "subreddits": [
+        "r/BBQurious (brand-run)",
+        "established BBQ, pork and meat subreddits (unnamed)"
+      ],
+      "campaign_format": [
+        "Q&A subreddit",
+        "Comments in existing communities",
+        "Question-led posts"
+      ],
+      "creative_strategy": "Unbranded help-first community, brand named quietly in the description",
+      "execution_workflow": [
+        "Create r/BBQurious",
+        "Answer questions with pitmaster expertise, assisted by an internal LLM",
+        "Seed question posts with real photos",
+        "Give advice in established subreddits"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "weekly_visitors_low",
+            "value": 130,
+            "unit": "count",
+            "comparison": "goal 50"
+          },
+          {
+            "metric": "weekly_visitors_high",
+            "value": 150,
+            "unit": "count",
+            "comparison": "goal 50"
+          },
+          {
+            "metric": "brand_mentions_lift",
+            "value": 22,
+            "unit": "percent",
+            "comparison": "vs pre-launch"
+          },
+          {
+            "metric": "positive_or_neutral_sentiment",
+            "value": 100,
+            "unit": "percent"
+          },
+          {
+            "metric": "tips_and_conversations",
+            "value": 300,
+            "unit": "count",
+            "comparison": "reported as 300+"
+          }
+        ]
+      },
+      "key_learnings": "Measure trust (mentions, sentiment, visits) before sales; a 90-day test became always-on",
+      "reddit_role": "primary",
+      "gtm_mode": "organic, owned subreddit",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Agency self-reported; small absolute traffic; no sales measured",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://shortyawards.com/19th/rbbqurious-reddit-page",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-130",
+      "company_name": "Ore-Ida",
+      "source_url": "https://shortyawards.com/17th/ore-ida-deliciously-predictable-redditors-2",
+      "source_type": "award_entry",
+      "content_source_url": "https://shortyawards.com/17th/ore-ida-deliciously-predictable-redditors-2",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Get redditors engaging with the \"Deliciously Predictable\" platform",
+      "subreddits": [],
+      "campaign_format": [
+        "Promoted post with comments on"
+      ],
+      "creative_strategy": "Predict how redditors will heckle the ad and make that the joke",
+      "execution_workflow": [
+        "Write an ad anticipating the replies",
+        "Turn comments on (off by default)"
+      ],
+      "results": {
+        "reported_metrics": []
+      },
+      "key_learnings": "Comments-on can work when the creative expects snark",
+      "reddit_role": "primary",
+      "gtm_mode": "paid",
+      "quality_tier": "B",
+      "source_confidence": "low",
+      "source_confidence_note": "Entered by Reddit; no metrics",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://shortyawards.com/17th/ore-ida-deliciously-predictable-redditors-2",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-131",
+      "company_name": "SaaSOffers",
+      "source_url": "https://www.indiehackers.com/post/how-i-grew-a-startup-perks-platform-to-2-000-users-purely-through-reddit-TPNHowzhTMEbCipuyO4Z",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/how-i-grew-a-startup-perks-platform-to-2-000-users-purely-through-reddit-TPNHowzhTMEbCipuyO4Z",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Get founders onto a software perks marketplace with no ad budget",
+      "subreddits": [
+        "not named"
+      ],
+      "campaign_format": [
+        "Answer posts",
+        "Perk breakdowns"
+      ],
+      "creative_strategy": "Give specific free savings advice; link only when relevant",
+      "execution_workflow": [
+        "Find subreddits where founders ask about tool costs",
+        "Answer and publish breakdowns",
+        "Drop the link occasionally",
+        "Support with SEO pages, partnerships and a $30 affiliate incentive"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "signups",
+            "value": 2000,
+            "unit": "count",
+            "comparison": "2,000+, all channels"
+          },
+          {
+            "metric": "cumulative_revenue",
+            "value": 35000,
+            "unit": "USD",
+            "comparison": "all channels"
+          },
+          {
+            "metric": "newsletter_subscribers",
+            "value": 300,
+            "unit": "count",
+            "comparison": "300+"
+          }
+        ]
+      },
+      "key_learnings": "Reddit plus SEO, partner listings and affiliates compound",
+      "reddit_role": "one_channel",
+      "gtm_mode": "organic",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Totals are all-channel despite the headline; Reddit share not measured",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/how-i-grew-a-startup-perks-platform-to-2-000-users-purely-through-reddit-TPNHowzhTMEbCipuyO4Z",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-132",
+      "company_name": null,
+      "source_url": "https://www.indiehackers.com/post/how-to-go-viral-on-reddit-725-000-views-5-7k-upvotes-1-000-signups-d029809634",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/how-to-go-viral-on-reddit-725-000-views-5-7k-upvotes-1-000-signups-d029809634",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Launch the app to a broad audience",
+      "subreddits": [
+        "r/InternetIsBeautiful"
+      ],
+      "campaign_format": [
+        "Single launch post"
+      ],
+      "creative_strategy": "Adapt the product to the subreddit's no-download rule",
+      "execution_workflow": [
+        "Read top posts of all time for headline patterns",
+        "Build a web version in about 10 hours",
+        "Draft about 20 headlines, pick a day later",
+        "Answer every comment and fix bugs live"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "views",
+            "value": 725000,
+            "unit": "count"
+          },
+          {
+            "metric": "app_downloads",
+            "value": 3000,
+            "unit": "count"
+          },
+          {
+            "metric": "registrations",
+            "value": 1500,
+            "unit": "count",
+            "comparison": "1,500+"
+          },
+          {
+            "metric": "upvotes",
+            "value": 5700,
+            "unit": "count"
+          }
+        ]
+      },
+      "key_learnings": "Fit the product to the rules; momentum took hours to build",
+      "reddit_role": "primary",
+      "gtm_mode": "organic launch",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Founder self-reported",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/how-to-go-viral-on-reddit-725-000-views-5-7k-upvotes-1-000-signups-d029809634",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-133",
+      "company_name": "SlotSwap",
+      "source_url": "https://www.indiehackers.com/post/how-i-launched-on-reddit-and-got-over-50-signups-65875db3c6",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/how-i-launched-on-reddit-and-got-over-50-signups-65875db3c6",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Fill a waitlist for a newsletter cross-promotion tool",
+      "subreddits": [
+        "r/substack"
+      ],
+      "campaign_format": [
+        "Launch post",
+        "Thank-you follow-up post"
+      ],
+      "creative_strategy": "Casual post using the founder's own newsletter record as proof",
+      "execution_workflow": [
+        "Screen subreddits: 100K+ members (10K for niche), 10+ posts/day, 10+ comments and 15+ upvotes on top posts",
+        "Post a quickly written, unpolished story",
+        "Follow up days later with a thank-you"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "waitlist_signups",
+            "value": 50,
+            "unit": "count",
+            "comparison": "50+, two posts"
+          },
+          {
+            "metric": "first_post_comments",
+            "value": 17,
+            "unit": "count"
+          }
+        ]
+      },
+      "key_learnings": "Comment activity matters more than member count; a second post adds reach",
+      "reddit_role": "primary",
+      "gtm_mode": "organic launch",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Founder self-reported",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/how-i-launched-on-reddit-and-got-over-50-signups-65875db3c6",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-134",
+      "company_name": "PressPulse AI",
+      "source_url": "https://www.indiehackers.com/post/my-reddit-post-brought-me-70-leads-here-s-the-process-i-used-1dddf74e05",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/my-reddit-post-brought-me-70-leads-here-s-the-process-i-used-1dddf74e05",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Find first customers for an MVP",
+      "subreddits": [
+        "r/SEO"
+      ],
+      "campaign_format": [
+        "Story post"
+      ],
+      "creative_strategy": "Problem-solving story with usable AI ideas, not a pitch",
+      "execution_workflow": [
+        "Cross-post the Hacker News article",
+        "Capture leads with a form",
+        "DM sign-up link to interested commenters",
+        "Comment again after 12 hours",
+        "Offer trials to detailed profiles first"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "views",
+            "value": 24000,
+            "unit": "count"
+          },
+          {
+            "metric": "comments",
+            "value": 300,
+            "unit": "count",
+            "comparison": "same post also cites about 150"
+          },
+          {
+            "metric": "emails_captured",
+            "value": 70,
+            "unit": "count"
+          },
+          {
+            "metric": "detailed_profiles",
+            "value": 40,
+            "unit": "count"
+          },
+          {
+            "metric": "paying_users",
+            "value": 4,
+            "unit": "count",
+            "comparison": "in one day"
+          }
+        ]
+      },
+      "key_learnings": "A form beats a long sign-up path and paces onboarding",
+      "reddit_role": "primary",
+      "gtm_mode": "organic launch",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Self-reported; comment counts differ within the post",
+      "conflicts": [
+        {
+          "url": "https://www.indiehackers.com/post/my-reddit-post-brought-me-70-leads-here-s-the-process-i-used-1dddf74e05",
+          "note": "Self-reported; comment counts differ within the post"
+        }
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/my-reddit-post-brought-me-70-leads-here-s-the-process-i-used-1dddf74e05",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-135",
+      "company_name": "DocuTalk",
+      "source_url": "https://www.indiehackers.com/post/learnings-from-launching-on-reddit-f407e932fe",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/learnings-from-launching-on-reddit-f407e932fe",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Launch a customer-support chatbot builder",
+      "subreddits": [
+        "r/ChatGPT"
+      ],
+      "campaign_format": [
+        "Launch post"
+      ],
+      "creative_strategy": "Show the tool in a large topical subreddit",
+      "execution_workflow": [
+        "Post the MVP",
+        "Share link by DM",
+        "Add a waitlist after about 10 hours"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "views",
+            "value": 950000,
+            "unit": "count"
+          },
+          {
+            "metric": "upvotes",
+            "value": 2000,
+            "unit": "count",
+            "comparison": "2,000+"
+          },
+          {
+            "metric": "comments",
+            "value": 800,
+            "unit": "count"
+          },
+          {
+            "metric": "waitlist_signups",
+            "value": 150,
+            "unit": "count"
+          },
+          {
+            "metric": "paying_customers",
+            "value": 0,
+            "unit": "count"
+          }
+        ]
+      },
+      "key_learnings": "FAILURE CASE: broad audience and vague post did not convert; copy-paste DMs got a 3-day suspension",
+      "reddit_role": "primary",
+      "gtm_mode": "organic launch",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Self-reported",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/learnings-from-launching-on-reddit-f407e932fe",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-136",
+      "company_name": "Supademo",
+      "source_url": "https://supademo.com/content/get-users-reddit",
+      "source_type": "first_party_blog",
+      "content_source_url": "https://supademo.com/content/get-users-reddit",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Get first 100 users without spending",
+      "subreddits": [
+        "r/SaaS",
+        "r/startups",
+        "r/Entrepreneur",
+        "r/IndieHackers",
+        "r/SideProject",
+        "r/webdev"
+      ],
+      "campaign_format": [
+        "Free-work offer post",
+        "90/10 story post",
+        "Comments"
+      ],
+      "creative_strategy": "Offer to build a free demo for anyone who drops their URL",
+      "execution_workflow": [
+        "Warm the account to 10+ karma",
+        "Comment helpfully for three days",
+        "Post the offer in r/SaaS",
+        "Build demos and reply publicly",
+        "Follow up with polished demos",
+        "Post a week recap"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "offer_post_views",
+            "value": 11000,
+            "unit": "count",
+            "comparison": "11,000+ within 24 hours"
+          }
+        ]
+      },
+      "key_learnings": "Do visible free work in the thread; it sells to lurkers",
+      "reddit_role": "primary",
+      "gtm_mode": "organic",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Company self-reported; signup figure inconsistent",
+      "conflicts": [
+        {
+          "url": "https://supademo.com/content/get-users-reddit",
+          "note": "Company self-reported; signup figure inconsistent"
+        }
+      ],
+      "source_evidence": [
+        {
+          "url": "https://supademo.com/content/get-users-reddit",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-137",
+      "company_name": "Reddit Toolbox (wappkit)",
+      "source_url": "https://hackernoon.com/reddit-marketing-for-solo-founders-a-3-month-retrospective",
+      "source_type": "first_person",
+      "content_source_url": "https://hackernoon.com/reddit-marketing-for-solo-founders-a-3-month-retrospective",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Make Reddit work for a solo founder's desktop app",
+      "subreddits": [
+        "r/SaaS",
+        "r/SideProject",
+        "r/Entrepreneur",
+        "r/startups"
+      ],
+      "campaign_format": [
+        "Comments"
+      ],
+      "creative_strategy": "Reply early on quiet threads in a casual voice",
+      "execution_workflow": [
+        "Filter for threads with 0-5 comments",
+        "Write short, informal replies and admit uncertainty",
+        "Spend 30 minutes a day, 5 days a week"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "month_1_visits",
+            "value": 12,
+            "unit": "count",
+            "comparison": "approximate"
+          },
+          {
+            "metric": "share_of_signups",
+            "value": 20,
+            "unit": "percent",
+            "comparison": "approximate"
+          },
+          {
+            "metric": "best_day_signups",
+            "value": 15,
+            "unit": "count"
+          }
+        ]
+      },
+      "key_learnings": "Quiet threads beat 100+ comment threads",
+      "reddit_role": "primary",
+      "gtm_mode": "organic",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Self-reported by the maker of a Reddit research tool",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://hackernoon.com/reddit-marketing-for-solo-founders-a-3-month-retrospective",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-138",
+      "company_name": "EmailOctopus",
+      "source_url": "https://www.indiehackers.com/post/weve-bootstrapped-to-1-6m-arr-in-a-crowded-market-ama-d0aa0f68bc",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/weve-bootstrapped-to-1-6m-arr-in-a-crowded-market-ama-d0aa0f68bc",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Early sign-ups in a crowded email market",
+      "subreddits": [
+        "not named"
+      ],
+      "campaign_format": [
+        "Launch post (Feb 2015)"
+      ],
+      "creative_strategy": "Announce the then-free product",
+      "execution_workflow": [
+        "Post launch on Reddit"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "daily_signups_before",
+            "value": 10,
+            "unit": "count",
+            "comparison": "approximate"
+          },
+          {
+            "metric": "launch_day_signups",
+            "value": 25,
+            "unit": "count"
+          }
+        ]
+      },
+      "key_learnings": "Launch spikes are short; founder rates paid search as the best channel for new customers",
+      "reddit_role": "one_channel",
+      "gtm_mode": "organic launch",
+      "quality_tier": "A",
+      "source_confidence": "medium",
+      "source_confidence_note": "Founder AMA; Reddit a small part",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/weve-bootstrapped-to-1-6m-arr-in-a-crowded-market-ama-d0aa0f68bc",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-139",
+      "company_name": "ABC (Abbott Elementary S5)",
+      "source_url": "https://shortyawards.com/18th/abbott-elementary-reddit-disruptor",
+      "source_type": "award_entry",
+      "content_source_url": "https://shortyawards.com/18th/abbott-elementary-reddit-disruptor",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Drive season premiere tune-in",
+      "subreddits": [],
+      "campaign_format": [
+        "Feed-breaking video ad"
+      ],
+      "creative_strategy": "Object appears to fly out of the feed",
+      "execution_workflow": [
+        "Run a disruptor video ad"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "impressions",
+            "value": 4500000,
+            "unit": "count"
+          },
+          {
+            "metric": "clicks",
+            "value": 17300,
+            "unit": "count"
+          },
+          {
+            "metric": "ctr",
+            "value": 0.29,
+            "unit": "percent",
+            "comparison": "benchmark 0.22 percent"
+          }
+        ]
+      },
+      "key_learnings": "Motion that breaks the feed lifted CTR",
+      "reddit_role": "primary",
+      "gtm_mode": "paid",
+      "quality_tier": "B",
+      "source_confidence": "low",
+      "source_confidence_note": "Thin entry; no targeting detail",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://shortyawards.com/18th/abbott-elementary-reddit-disruptor",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    },
+    {
+      "case_study_id": "reddit-ext-140",
+      "company_name": "reddbot.ai",
+      "source_url": "https://www.indiehackers.com/post/i-posted-daily-on-reddit-for-3-months-zero-customers-heres-what-i-missed-9b3aece6c0",
+      "source_type": "first_person",
+      "content_source_url": "https://www.indiehackers.com/post/i-posted-daily-on-reddit-for-3-months-zero-customers-heres-what-i-missed-9b3aece6c0",
+      "match_to_official_case_study": "unverified",
+      "campaign_objective": "Win customers for a first SaaS",
+      "subreddits": [
+        "r/SaaS",
+        "r/startups",
+        "r/Entrepreneur"
+      ],
+      "campaign_format": [
+        "Daily posts, then targeted replies"
+      ],
+      "creative_strategy": "Stop broadcasting; reply where buyers complain",
+      "execution_workflow": [
+        "90 days of daily posting",
+        "Switch to monitoring for problem threads and replying"
+      ],
+      "results": {
+        "reported_metrics": [
+          {
+            "metric": "paying_customers_first_90_days",
+            "value": 0,
+            "unit": "count"
+          },
+          {
+            "metric": "warm_leads",
+            "value": 4,
+            "unit": "count",
+            "comparison": "following 2 months"
+          },
+          {
+            "metric": "paying_customers",
+            "value": 2,
+            "unit": "count",
+            "comparison": "following 2 months"
+          }
+        ]
+      },
+      "key_learnings": "Founder subreddits hold builders, not buyers",
+      "reddit_role": "primary",
+      "gtm_mode": "organic",
+      "quality_tier": "B",
+      "source_confidence": "low",
+      "source_confidence_note": "Post also promotes the author's tool",
+      "conflicts": [],
+      "source_evidence": [
+        {
+          "url": "https://www.indiehackers.com/post/i-posted-daily-on-reddit-for-3-months-zero-customers-heres-what-i-missed-9b3aece6c0",
+          "retrieved": "2026-12-28",
+          "excerpt": null
+        }
+      ],
+      "scrape_status": "summarised_from_source_page",
+      "qualification_status": "review"
+    }
+  ],
+  "enrichments_for_existing_records": [
+    {
+      "company": "Philadelphia Cream Cheese",
+      "source_url": "https://shortyawards.com/18th/philadelphia-cream-cheese-x-reddit-chivelord-saga",
+      "add": "One low-key ad referencing an r/KitchenConfidential saga, then a no-strings care package. Reported 168,000 upvotes, 2,600 comments, +2,380% brand mentions in that subreddit."
+    },
+    {
+      "company": "The Washington Post",
+      "source_url": "https://shortyawards.com/10th/the-washington-post-reddit",
+      "add": "Creator-style brand profile: newsroom AMAs, memes, replying to critics, joining live controversies. Outcomes mostly qualitative."
+    },
+    {
+      "company": "Audi",
+      "source_url": "https://shortyawards.com/10th/audi",
+      "add": "Think Faster: celebrity AMAs broadcast live from a car at 130 mph, questions sourced from Reddit. Outcomes qualitative."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "Anonymous MentionFast client",
+      "reason": "Tool advert, company not named"
+    },
+    {
+      "name": "Anonymous 500-user startup (Seyi)",
+      "reason": "Company not named, no execution detail"
+    },
+    {
+      "name": "Leadmore AI",
+      "reason": "Mostly product promotion, few Reddit tactics"
+    },
+    {
+      "name": "Samsung Circle to Search",
+      "reason": "No measured outcome"
+    },
+    {
+      "name": "Samsung Switchers Anonymous",
+      "reason": "Campaign already in your dataset"
+    },
+    {
+      "name": "Abbott Elementary season 4 carousel",
+      "reason": "Outcome not attributable to Reddit"
+    },
+    {
+      "name": "#TeamTrees",
+      "reason": "Began on Reddit but not a Reddit campaign"
+    }
+  ]
+}

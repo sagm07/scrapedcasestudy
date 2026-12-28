@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — Additional case studies
+
+- Added 13 records (`reddit-ext-128` to `reddit-ext-140`) under `data/additions/2026-12-28/`, against a target of 200.
+- Included fuller sources for 3 existing companies and a list of rejected candidates.
+- Raw v2.0, v2.1 and v2.2 files are unchanged. No record is promoted to `qualified`.
+
 ## v2.2 — Source recovery queue
 
 - Ranked 155 v2.1 review candidates and selected 30 for source recovery.
