@@ -9,7 +9,9 @@ An evidence-tracked collection of Reddit marketing campaign candidates, prepared
 | v2.0 raw extraction | 157 | Preserved as supplied |
 | v2.1 review set | 155 review, 2 rejected, 0 qualified | Normalized from v2.0; full pages not independently fetched |
 | Additions, 2026-12-28 | 13 (10 tier A, 3 tier B) | Summarised from source pages; all in review, not merged into v2.1 |
+| Official-source additions, 2026-12-30 | 180 (171 qualified, 9 review) | Direct Reddit Ads case pages; metrics are source-reported; campaign overlap leads are flagged |
 | v2.2 source recovery | 30 prioritized from 155 review candidates | Queue prepared; retrieval not started |
+| File-level collection | 350 (157 raw + 13 prior additions + 180 official additions) | v2.1 is a normalized view of the raw set; addition files remain separate |
 
 The v2.0 export reports metrics for 132 records. It marks 81 sources medium confidence and 76 low confidence; 33 company/client identities are anonymized. These are export-level counts, not independent validation results. The record-level Reddit role summary is unresolved: 112 say `primary`, 15 `one_channel`, and 30 have no role extracted, despite the raw summary claiming 142 primary.
 
@@ -27,6 +29,7 @@ The v2.0 export reports metrics for 132 records. It marks 81 sources medium conf
 - [v2.2 recovery queue CSV](research/recovery/v2.2/recovery_queue.csv)
 - [v2.2 status and scoring](research/recovery/v2.2/source_recovery_status.json)
 - [New records, 2026-12-28](data/additions/2026-12-28/reddit_case_studies.json)
+- [Official-source additions, 2026-12-30](data/additions/2026-12-30/reddit_case_studies.json)
 - [GTM strategies from the new records](data/additions/2026-12-28/gtm_playbook.md)
 - [Data dictionary](docs/data-dictionary.md)
 - [Methodology](docs/methodology.md)
@@ -47,15 +50,15 @@ Do not treat a non-null field as independently verified: check its cited source 
 
 ## Collection and qualification
 
-The raw v2.0 export is retained unchanged. v2.1 normalizes its extracted fields and preserves the raw record, excerpts, confidence, conflicts, and provenance. Its Markdown captures are generated from the export excerpts; they are not full source pages. v2.2 ranks recovery candidates only. No source retrieval occurred during queue creation.
+The raw v2.0 export is retained unchanged. v2.1 normalizes its extracted fields and preserves the raw record, excerpts, confidence, conflicts, and provenance. Its Markdown captures are generated from the export excerpts; they are not full source pages. v2.2 ranked recovery candidates only; retrieval had not started when that queue was created. The 2026-12-30 additions were retrieved directly from Reddit for Business case pages.
 
-Candidate records are leads. `review` means evidence or extraction needs further checking; `rejected` means the item does not currently meet the case-study bar; `qualified` requires source evidence for an identifiable company/campaign, objective or problem, actual Reddit strategy and execution, specific tactics or a concrete execution description, and reported outcomes or concrete lessons. No v2.1 record is currently qualified.
+Candidate records are leads. `review` means evidence or extraction needs further checking; `rejected` means the item does not currently meet the case-study bar; `qualified` requires source evidence for an identifiable company/campaign, objective or problem, actual Reddit strategy and execution, specific tactics or a concrete execution description, and reported outcomes or concrete lessons. No v2.1 record is currently qualified. The separate 2026-12-30 addition contains 171 qualified and 9 review records; its official source pages are linked, while full page copies are not stored.
 
 Missing values remain null or empty when the export did not provide them. Source-reported metrics, conflicts, and analytical assessments are kept distinct. Reddit's presence in a multi-channel campaign is not sufficient to attribute its outcomes to Reddit.
 
 ## Knowledge graph objective
 
-The intended graph will connect evidence-backed companies, campaigns, audiences, subreddits, strategies, tactics, tools, metrics, outcomes, and sources. Graph construction is planned; this repository does not yet contain a production graph or a qualified dataset. See [knowledge-graph/README.md](knowledge-graph/README.md).
+The intended graph will connect evidence-backed companies, campaigns, audiences, subreddits, strategies, tactics, tools, metrics, outcomes, and sources. Graph construction is planned; the repository does not yet contain a production graph. The qualified additions remain outside the v2.1 master file. See [knowledge-graph/README.md](knowledge-graph/README.md).
 
 ## Provenance and use
 
