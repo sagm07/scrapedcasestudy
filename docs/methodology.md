@@ -14,6 +14,10 @@ The v2.1 build retains the original export record in each normalized record and 
 
 All 155 review candidates were ranked for source recovery. Thirty were selected using source credibility, campaign detail, explicit Reddit role, measurable outcomes, original-source availability, and GTM usefulness. The score is a triage heuristic, not a quality certification. No retrieval has yet been performed and no record has been promoted.
 
+### v2.3 — official-source additions
+
+The 2026-12-30 addition contains 180 unique Reddit-hosted advertiser case pages. Exact source-URL overlaps with v2.0 and the 2026-12-28 additions were excluded. Twelve likely same-campaign entries and two unavailable URLs were replaced with other official pages. 171 records meet the qualification bar and 9 remain in review. Source pages were retrieved, but full page copies are not stored in the repository; each record links to its source. Same-company and alternate-campaign overlaps are flagged for review rather than automatically merged. Metrics and outcomes remain Reddit/client reported and were not independently audited.
+
 ## Qualification bar
 
 A record can be qualified only when source material documents:
