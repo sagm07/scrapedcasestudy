@@ -639,7 +639,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-148",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "AllTrails",
@@ -786,7 +786,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-150",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "H&M",
@@ -1011,7 +1011,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-153",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Dell",
@@ -1240,7 +1240,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-156",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "got2b",
@@ -1636,7 +1636,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-161",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Brooks",
@@ -1780,7 +1780,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-163",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "TOPdesk",
@@ -1940,7 +1940,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-165",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Allianz",
@@ -2261,7 +2261,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-169",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Starbucks",
@@ -2482,7 +2482,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-172",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Jan Kelley",
@@ -2641,7 +2641,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-174",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "DERMASENCE",
@@ -2783,7 +2783,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-176",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -3300,7 +3300,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-183",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Kingbull",
@@ -3429,7 +3429,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-185",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Vital Proteins",
@@ -3570,7 +3570,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-187",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Great Wolf Lodge",
@@ -3776,7 +3776,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-190",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [
@@ -3868,7 +3868,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-191",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Taxfix",
@@ -4083,7 +4083,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-194",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Lenovo",
@@ -4237,7 +4237,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-196",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Dolphin Air Fresheners",
@@ -4307,7 +4307,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-197",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Mitsubishi Motors Canada",
@@ -4383,7 +4383,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-198",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Arizona State University",
@@ -4450,7 +4450,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-199",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "UKTV",
@@ -4602,7 +4602,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-201",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Ledger",
@@ -4922,7 +4922,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-205",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [
@@ -5077,7 +5077,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-207",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Culligan Water",
@@ -5233,7 +5233,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-209",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Storytel",
@@ -5683,7 +5683,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-215",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "The Haunted Walk",
@@ -5744,7 +5744,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-216",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Coolsculpting",
@@ -5901,7 +5901,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-218",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [
@@ -6073,7 +6073,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-220",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Zenni Optical",
@@ -6149,7 +6149,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-221",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "StreetEasy",
@@ -6312,7 +6312,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-223",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Focus Entertainment",
@@ -6394,7 +6394,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-224",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "BRP",
@@ -6547,7 +6547,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-226",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Angus Reid Group",
@@ -6929,7 +6929,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-231",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "HiFi Klubben",
@@ -6990,7 +6990,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-232",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Namdong",
@@ -7228,7 +7228,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-235",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Fospha & CarParts",
@@ -7307,7 +7307,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-236",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Lifeblood Australia",
@@ -7377,7 +7377,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-237",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Foundation Marketing",
@@ -7438,7 +7438,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-238",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "FOX",
@@ -7709,7 +7709,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-242",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Enthusiast Gaming",
@@ -7919,7 +7919,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-245",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "MSC Industrial Supply",
@@ -7981,7 +7981,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-246",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "COBS Bread",
@@ -8247,7 +8247,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-250",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "De'Longhi",
@@ -8547,7 +8547,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-254",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "VistaPrint",
@@ -8696,7 +8696,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-256",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "HSBC",
@@ -8840,7 +8840,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-258",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Kapten & Son",
@@ -8912,7 +8912,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-259",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -9142,7 +9142,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-262",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Princess Auto",
@@ -9277,7 +9277,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-264",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "The Rock & Roll Hall of Fame",
@@ -9344,7 +9344,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-265",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Adobe",
@@ -9420,7 +9420,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-266",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Ubank",
@@ -9501,7 +9501,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-267",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "e.l.f.",
@@ -9743,7 +9743,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-270",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Hootsuite",
@@ -10130,7 +10130,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-275",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "UK Department for Transport",
@@ -10351,7 +10351,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-278",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -10432,7 +10432,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-279",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "FootJoy",
@@ -10899,7 +10899,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-285",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -10989,7 +10989,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-286",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Hume Health",
@@ -11059,7 +11059,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-287",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Erno Laszlo",
@@ -11136,7 +11136,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-288",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Burger King",
@@ -11353,7 +11353,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-291",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -11853,7 +11853,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-297",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Nanit",
@@ -12004,7 +12004,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-299",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Bethesda",
@@ -12071,7 +12071,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-300",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -12448,7 +12448,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-305",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
@@ -12540,7 +12540,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-306",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Gamestop",
@@ -12828,7 +12828,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-310",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Factofly",
@@ -12974,7 +12974,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-312",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Displate",
@@ -13274,7 +13274,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-316",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "MediaMarktSaturn",
@@ -13427,7 +13427,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "review",
       "case_study_id": "reddit-ext-318",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     },
     {
       "company_name": "Big Fig",
@@ -13587,7 +13587,7 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-320",
-      "campaign_objective_basis": "analytical_inference_from_source_metrics"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
     }
   ]
 }
