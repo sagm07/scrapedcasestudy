@@ -91,7 +91,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-141",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Trading 212",
@@ -172,7 +173,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-142",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Engineered Sleep",
@@ -235,7 +237,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-143",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Kapten & Son",
@@ -305,10 +308,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-259"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-259: Cyber Weekend purchase-ROAS case and the separate creative/engagement case have different campaign titles, tactics, and outcomes.",
         "case_study_id": "reddit-ext-144"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Sharpie",
@@ -388,7 +392,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-145",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Chubbies",
@@ -468,7 +473,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-146",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Mitsubishi",
@@ -555,10 +561,11 @@
           }
         ],
         "same_company_new_case_study_ids": [],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_related_campaign",
+        "note": "Reviewed against reddit-case-007: both involve Mitsubishi’s Outlander PHEV in Canada, but the source pages describe the 2023 launch creative and a separate Landing Page Optimization test; retain a related-campaign link.",
         "case_study_id": "reddit-ext-147"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "dbrand",
@@ -639,7 +646,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-148",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "AllTrails",
@@ -719,7 +727,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-149",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Otter",
@@ -786,7 +795,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-150",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "H&M",
@@ -862,7 +872,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-151",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "AMC+",
@@ -932,7 +943,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-152",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "M&M'S",
@@ -1011,7 +1023,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-153",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Dell",
@@ -1081,7 +1094,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-154",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "XPENG",
@@ -1161,7 +1175,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-155",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Takis",
@@ -1240,7 +1255,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-156",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "got2b",
@@ -1316,7 +1332,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-157",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Popote",
@@ -1396,7 +1413,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-158",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "PLAION",
@@ -1473,7 +1491,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-159",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Otrium",
@@ -1554,7 +1573,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-160",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Kiehl's",
@@ -1636,7 +1656,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-161",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Brooks",
@@ -1717,7 +1738,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-162",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "3D Mats",
@@ -1780,7 +1802,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-163",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "TOPdesk",
@@ -1861,7 +1884,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-164",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Telekom",
@@ -1940,7 +1964,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-165",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Allianz",
@@ -2020,7 +2045,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-166",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Storytel",
@@ -2097,10 +2123,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-210"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-210: the page reports an AMA dated May–June 2025 with author Erik Engelv; reddit-ext-210 reports a separate 2026 multi-phase AMA campaign.",
         "case_study_id": "reddit-ext-167"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Raw Fury",
@@ -2186,10 +2213,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-284"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-284: the holistic campaign reports purchase outcomes, while the other page is a separate Countdown activation for the Games to Announce showcase.",
         "case_study_id": "reddit-ext-168"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "DocMorris",
@@ -2261,7 +2289,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-169",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Starbucks",
@@ -2333,7 +2362,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-170",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Snowprint",
@@ -2403,7 +2433,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-171",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "WarpStream",
@@ -2482,7 +2513,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-172",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Jan Kelley",
@@ -2565,7 +2597,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-173",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Foursquare",
@@ -2641,7 +2674,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-174",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "DERMASENCE",
@@ -2709,7 +2743,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-175",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Levi's",
@@ -2790,10 +2825,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-228"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-228: EMEA visibility campaign and UK Spring collection Redditor Highlights campaign have different objectives, markets, and executions.",
         "case_study_id": "reddit-ext-176"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Zero Company",
@@ -2863,7 +2899,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-177",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "The Northman",
@@ -2945,7 +2982,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-178",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Sharpie S-Gel",
@@ -3022,7 +3060,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-179",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lucid Motors",
@@ -3084,7 +3123,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-180",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Hooded Horse",
@@ -3160,7 +3200,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-181",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "UK Government",
@@ -3230,7 +3271,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-182",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Brello Health",
@@ -3300,7 +3342,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-183",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Kingbull",
@@ -3359,7 +3402,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-184",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "CMI",
@@ -3429,7 +3473,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-185",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Vital Proteins",
@@ -3509,7 +3554,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-186",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Undecided",
@@ -3570,7 +3616,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-187",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Great Wolf Lodge",
@@ -3642,7 +3689,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-188",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Montana Fire Pits",
@@ -3700,7 +3748,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-189",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Wise",
@@ -3789,10 +3838,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-218"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-218 and reddit-ext-054: the Max install campaign is distinct from the carousel/video Predicted Brand Lift campaign and the CEO AMA.",
         "case_study_id": "reddit-ext-190"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Universal Pictures",
@@ -3868,7 +3918,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-191",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Taxfix",
@@ -3935,7 +3986,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-192",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Shoppers Drug Mart",
@@ -4016,7 +4068,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-193",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Octane11 & Just Global",
@@ -4083,7 +4136,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-194",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lenovo",
@@ -4167,10 +4221,11 @@
           "reddit-ext-278",
           "reddit-ext-305"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-278 and reddit-ext-305: the EMEA Max test, multi-placement site-visit campaign, and Australia CAPI measurement implementation are separate cases.",
         "case_study_id": "reddit-ext-195"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Virtual Gaming World",
@@ -4237,7 +4292,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-196",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Dolphin Air Fresheners",
@@ -4307,7 +4363,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-197",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Mitsubishi Motors Canada",
@@ -4383,7 +4440,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-198",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Arizona State University",
@@ -4450,7 +4508,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-199",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "UKTV",
@@ -4532,7 +4591,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-200",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Medik8",
@@ -4602,7 +4662,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-201",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Ledger",
@@ -4672,7 +4733,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-202",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Bird & Blend",
@@ -4751,7 +4813,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-203",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Ad Council",
@@ -4842,10 +4905,11 @@
           }
         ],
         "same_company_new_case_study_ids": [],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-107: the Love Your Mind mental-health resource chatbot is separate from the COVID-19 vaccine education AMAs.",
         "case_study_id": "reddit-ext-204"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Knob Creek",
@@ -4933,10 +4997,11 @@
           }
         ],
         "same_company_new_case_study_ids": [],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-case-050: the Knob Creek 21-Year Bourbon AMA with Master Distiller Freddie Noe is separate from the Bold Picks/Eli Manning campaign.",
         "case_study_id": "reddit-ext-205"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "SunGod",
@@ -4998,7 +5063,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-206",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Auvik Networks",
@@ -5077,7 +5143,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-207",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Culligan Water",
@@ -5153,7 +5220,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-208",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "OREO",
@@ -5233,7 +5301,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-209",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Storytel",
@@ -5309,10 +5378,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-167"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-167: this page reports a 2026 multi-phase author AMA; reddit-ext-167 reports the May–June 2025 Erik Engelv AMA.",
         "case_study_id": "reddit-ext-210"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "JOE & THE JUICE",
@@ -5382,7 +5452,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-211",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Can-Am",
@@ -5464,7 +5535,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-212",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "TodayTix",
@@ -5528,7 +5600,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-213",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Stringjoy",
@@ -5607,7 +5680,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-214",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Ally Financial",
@@ -5689,7 +5763,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-215",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "The Haunted Walk",
@@ -5750,7 +5824,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-216",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Coolsculpting",
@@ -5826,7 +5901,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-217",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Wise",
@@ -5920,10 +5996,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-190"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-190 and reddit-ext-054: the CPI/install and predicted-lift campaign differs from the Max optimization test and the CEO AMA.",
         "case_study_id": "reddit-ext-218"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lucid",
@@ -5999,7 +6076,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-219",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Mazda",
@@ -6079,7 +6157,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-220",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Zenni Optical",
@@ -6155,7 +6234,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-221",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "StreetEasy",
@@ -6237,7 +6317,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-222",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Capital One",
@@ -6318,7 +6399,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-223",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Focus Entertainment",
@@ -6400,7 +6482,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-224",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "BRP",
@@ -6477,7 +6560,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-225",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Dabble",
@@ -6553,7 +6637,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-226",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Angus Reid Group",
@@ -6634,7 +6719,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-227",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Levi's",
@@ -6722,10 +6808,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-176"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-176: this case is the UK Spring collection and Redditor Highlights activation; the other page covers EMEA brand visibility and conversation placements.",
         "case_study_id": "reddit-ext-228"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Warp",
@@ -6788,7 +6875,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-229",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "HP AI",
@@ -6868,7 +6956,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-230",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Within",
@@ -6935,7 +7024,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-231",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "HiFi Klubben",
@@ -6996,7 +7086,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-232",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Namdong",
@@ -7080,7 +7171,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-233",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Wero",
@@ -7153,7 +7245,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-234",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Rituals",
@@ -7234,7 +7327,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-235",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Fospha & CarParts",
@@ -7313,7 +7407,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-236",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lifeblood Australia",
@@ -7383,7 +7478,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-237",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Foundation Marketing",
@@ -7444,7 +7540,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-238",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "FOX",
@@ -7515,7 +7612,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-239",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "SONAX",
@@ -7587,7 +7685,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-240",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "MagBak",
@@ -7648,7 +7747,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-241",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Brondell",
@@ -7715,7 +7815,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-242",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Enthusiast Gaming",
@@ -7791,7 +7892,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-243",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Polestar",
@@ -7858,7 +7960,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-244",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "KFC & Smartly",
@@ -7925,7 +8028,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-245",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "MSC Industrial Supply",
@@ -7987,7 +8091,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-246",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "COBS Bread",
@@ -8057,7 +8162,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-247",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Pull-Ups",
@@ -8127,7 +8233,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-248",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "BETA Technologies",
@@ -8207,7 +8314,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-249",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Wayfair",
@@ -8273,7 +8381,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-250",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "De'Longhi",
@@ -8344,7 +8452,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-251",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Cotopaxi",
@@ -8414,7 +8523,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-252",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Tiger Brokers",
@@ -8494,7 +8604,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-253",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "QuickBooks",
@@ -8573,7 +8684,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-254",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "VistaPrint",
@@ -8640,7 +8752,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-255",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "ROLI",
@@ -8722,7 +8835,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-256",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "HSBC",
@@ -8796,7 +8910,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-257",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Takeda",
@@ -8866,7 +8981,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-258",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Kapten & Son",
@@ -8945,10 +9061,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-144"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-144: the ongoing creative/engagement case is separate from the Cyber Weekend purchase-ROAS campaign.",
         "case_study_id": "reddit-ext-259"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Jackbox Games",
@@ -9027,10 +9144,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-291"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-291: the general Jackbox targeting/performance page is separate from the Party Pack 11 Steam-wishlist launch.",
         "case_study_id": "reddit-ext-260"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Nexters",
@@ -9097,7 +9215,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-261",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Vicarious PR",
@@ -9168,7 +9287,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-262",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Princess Auto",
@@ -9227,7 +9347,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-263",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Total War: Warhammer 3",
@@ -9303,7 +9424,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-264",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "The Rock & Roll Hall of Fame",
@@ -9370,7 +9492,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-265",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Adobe",
@@ -9451,7 +9574,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-266",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Ubank",
@@ -9533,7 +9656,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-267",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "e.l.f.",
@@ -9619,10 +9742,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-272"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-272: the Secret Santa holiday giveaway and the later interactive video AMA are separate e.l.f. activations.",
         "case_study_id": "reddit-ext-268"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Santander",
@@ -9704,7 +9828,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-269",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Flink",
@@ -9775,7 +9900,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-270",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Hootsuite",
@@ -9845,7 +9971,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-271",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "e.l.f.",
@@ -9934,10 +10061,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-268"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-268: this interactive video AMA followed the earlier Secret Santa campaign and has its own source page and outcomes.",
         "case_study_id": "reddit-ext-272"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Chargeblast",
@@ -10018,7 +10146,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-273",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Canada Goose",
@@ -10095,7 +10224,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-274",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "SharkNinja Creami Swirl",
@@ -10181,7 +10311,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-275",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "UK Department for Transport",
@@ -10253,7 +10383,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-276",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "BYD",
@@ -10335,7 +10466,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-277",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lenovo",
@@ -10410,10 +10542,11 @@
           "reddit-ext-195",
           "reddit-ext-305"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-195 and reddit-ext-305: the multi-placement site-visit case is distinct from Lenovo’s EMEA Max test and Australia CAPI implementation.",
         "case_study_id": "reddit-ext-278"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Huntress",
@@ -10483,7 +10616,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-279",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "FootJoy",
@@ -10560,7 +10694,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-280",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Canadian Auto Performance",
@@ -10618,7 +10753,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-281",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Fender",
@@ -10698,7 +10834,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-282",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "TurboTax",
@@ -10779,7 +10916,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-283",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Raw Fury",
@@ -10866,10 +11004,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-168"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-168: the Countdown showcase activation is distinct from the broader Raw Fury campaign reporting purchase outcomes.",
         "case_study_id": "reddit-ext-284"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lieferando",
@@ -10959,10 +11098,10 @@
           "reddit-ext-304"
         ],
         "decision": "reviewed_distinct_campaigns",
-        "note": "Verified as distinct from reddit-ext-304: the source pages describe different campaign objectives and executions.",
+        "note": "Reviewed against reddit-ext-304: this German city restaurant-poll Brand Lift campaign uses locked-comment polls; the other page describes a separate multi-placement activation.",
         "case_study_id": "reddit-ext-285"
       },
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Jaffa Cakes",
@@ -11043,7 +11182,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-286",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Hume Health",
@@ -11113,7 +11252,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-287",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Erno Laszlo",
@@ -11190,7 +11330,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-288",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Burger King",
@@ -11262,7 +11403,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-289",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Leroy Merlin",
@@ -11344,7 +11486,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-290",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Jackbox Games",
@@ -11414,10 +11557,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-260"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-260: this page focuses on Party Pack 11 and Steam wishlist growth; the other covers broader Jackbox audience targeting.",
         "case_study_id": "reddit-ext-291"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Cozey",
@@ -11488,7 +11632,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-292",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Adidas",
@@ -11585,10 +11730,11 @@
           }
         ],
         "same_company_new_case_study_ids": [],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-044 and reddit-ext-045: the 4DFWD runner launch and product-expert AMA is separate from the “You Got This” series and Hailey Van Lith AMA.",
         "case_study_id": "reddit-ext-293"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Oatly",
@@ -11665,7 +11811,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-294",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Just Eat Takeaway",
@@ -11750,7 +11897,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-295",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Smartwool",
@@ -11831,7 +11979,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-296",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "NEON",
@@ -11907,7 +12056,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-297",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Nanit",
@@ -11977,7 +12127,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-298",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "McFIT",
@@ -12058,7 +12209,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-299",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Bethesda",
@@ -12132,10 +12284,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-301"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-301: the Category Takeover game-launch case is separate from the Redditor Highlights alpha test for The Elder Scrolls Online.",
         "case_study_id": "reddit-ext-300"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Bethesda",
@@ -12205,10 +12358,10 @@
           "reddit-ext-300"
         ],
         "decision": "reviewed_distinct_campaigns",
-        "note": "Verified as distinct from reddit-ext-300: Redditor Highlights alpha test and Category Takeover are separate source pages and campaign tactics.",
+        "note": "Reviewed against reddit-ext-300: the Redditor Highlights alpha test for The Elder Scrolls Online is separate from the Category Takeover game-launch case.",
         "case_study_id": "reddit-ext-301"
       },
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "VTAMA Cream",
@@ -12284,7 +12437,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-302",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Paydirt Games",
@@ -12354,7 +12508,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-303",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lieferando",
@@ -12437,10 +12592,11 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-285"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-285: this Lieferando page describes a separate multi-placement activation; reddit-ext-285 covers the German city restaurant-poll Brand Lift test.",
         "case_study_id": "reddit-ext-304"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Lenovo",
@@ -12515,10 +12671,11 @@
           "reddit-ext-195",
           "reddit-ext-278"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Reviewed against reddit-ext-195 and reddit-ext-278: the Australia CAPI signal-quality implementation is distinct from Lenovo’s EMEA Max test and multi-placement site-visit campaign.",
         "case_study_id": "reddit-ext-305"
-      }
+      },
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "NLfx",
@@ -12599,7 +12756,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-306",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Gamestop",
@@ -12677,7 +12835,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-307",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Melious",
@@ -12744,7 +12903,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-308",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "260 Sample Sale",
@@ -12817,7 +12977,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-309",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Omni Advertising",
@@ -12887,7 +13048,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-310",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Factofly",
@@ -12963,7 +13125,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-311",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Fjällräven",
@@ -13033,7 +13196,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-312",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Displate",
@@ -13104,7 +13268,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-313",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Kate Somerville",
@@ -13185,7 +13350,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-314",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "ZDF",
@@ -13257,7 +13423,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-315",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Uber",
@@ -13333,7 +13500,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-316",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "MediaMarktSaturn",
@@ -13410,7 +13578,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-317",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Rexulti",
@@ -13503,7 +13672,7 @@
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-318",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
-      "source_validation_status": "source_page_checked_2026-12-31"
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Big Fig",
@@ -13582,7 +13751,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-319",
-      "campaign_objective_basis": "source_stated_in_case_page"
+      "campaign_objective_basis": "source_stated_in_case_page",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     },
     {
       "company_name": "Tushbaby",
@@ -13663,7 +13833,8 @@
       "scrape_status": "summarised_from_official_source_page",
       "qualification_status": "qualified",
       "case_study_id": "reddit-ext-320",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "official_source_page_fetched_2026-12-31; every listed metric value matched source text"
     }
   ]
 }
