@@ -5611,23 +5611,28 @@
     },
     {
       "company_name": "Ally Financial",
-      "campaign_name": "Ally Financial — ally financial",
+      "campaign_name": "Ally Financial’s always-on Reddit Pixel campaign",
       "campaign_id": "campaign:ally-financial::ally-financial",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/ally-financial",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/ally-financial",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Drive app installs while improving acquisition efficiency.",
-      "target_audience": null,
+      "campaign_objective": "Maintain category awareness and brand affinity while driving new customer growth amid 2022 financial-sector headwinds.",
+      "target_audience": "Prospective customers in Reddit’s personal-finance communities.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Reddit Ads"
+      "subreddit_strategy": [
+        "Reached Reddit personal-finance communities using audience and keyword insights; the source does not name specific subreddits."
       ],
-      "creative_strategy": "Used Reddit Ads and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "Carousel Ads",
+        "Conversation Placement",
+        "Video"
+      ],
+      "creative_strategy": "Used an always-on Reddit approach with personal-finance community and keyword insights, then assessed performance with a 28-day view and click attribution window.",
       "execution_workflow": [
-        "Ran Reddit Ads on Reddit.",
-        "Tracked more efficient cpia than social competitive partner average across tactics, more efficient cpia than ally’s broader media plan benchmark, higher ctrs than similar financial service campaigns on reddit."
+        "Ran an always-on Reddit campaign during 2022 to build awareness and affinity while seeking new customers.",
+        "Used Reddit Pixel and a 28-day view and click attribution window to measure performance.",
+        "Used carousel, conversation-placement, and video products; the case page does not specify individual creative executions."
       ],
       "results": {
         "reported_metrics": [
@@ -5658,12 +5663,12 @@
         ]
       },
       "reported_outcomes": [
-        "Reported more efficient cpia than social competitive partner average across tactics: 57%.",
-        "Reported more efficient cpia than ally’s broader media plan benchmark: 31%.",
-        "Reported higher ctrs than similar financial service campaigns on reddit: 44%."
+        "Reported CPIA was 57% more efficient than the social competitive partner average across tactics.",
+        "Reported CPIA was 31% more efficient than Ally’s broader media-plan benchmark.",
+        "Reported CTRs were 44% higher than similar financial-services campaigns on Reddit."
       ],
       "key_learnings": [
-        "The case pairs reddit ads and reports more efficient cpia than social competitive partner average across tactics as a key outcome. Figures are source-reported."
+        "An always-on presence in personal-finance communities, paired with pixel measurement and a 28-day attribution window, helped Ally compare Reddit with its internal and competitive benchmarks."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -5675,15 +5680,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/ally-financial",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "Ally sought an always-on approach to build awareness and affinity while driving new customer growth in Reddit’s Personal Finance communities.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-215",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "The Haunted Walk",
@@ -8205,29 +8211,48 @@
     },
     {
       "company_name": "Wayfair",
-      "campaign_name": "Wayfair — Reddit Pro",
+      "campaign_name": "Wayfair’s organic Reddit advice and Reddit Pro Trends programme",
       "campaign_id": "campaign:wayfair::wayfair",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/wayfair",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/wayfair",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Drive qualified visits and engagement.",
-      "target_audience": null,
+      "campaign_objective": "Diversify referral traffic to Wayfair’s Ideas & Advice blog and build customer trust through useful participation in Reddit conversations.",
+      "target_audience": "Reddit users asking about furniture, product quality, suppliers, interior decorating, and related home topics.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Reddit Pro"
+      "subreddit_strategy": [
+        "Used Reddit Pro Trends to find brand mentions and relevant discussions in interior-decorating and female-living-space communities; specific subreddit names are not stated."
       ],
-      "creative_strategy": "Used Reddit Pro and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "Organic Reddit participation",
+        "Reddit Pro Trends"
+      ],
+      "creative_strategy": "Answered product questions with practical shopping advice and shared Ideas & Advice articles only when relevant to the ongoing conversation.",
       "execution_workflow": [
-        "Ran Reddit Pro on Reddit."
+        "Used Reddit Pro Trends to discover conversations where Wayfair could contribute.",
+        "Replied with practical product and supplier advice; linked to an Ideas & Advice article only when it directly helped the discussion.",
+        "Tracked monthly quality comments through Reddit Pro’s dashboard."
       ],
       "results": {
-        "reported_metrics": []
+        "reported_metrics": [
+          {
+            "metric": "Increase in Reddit profile followers",
+            "value": "50%+",
+            "unit": "percent",
+            "comparison": "since organic engagement began",
+            "source_reference": "evidence:reddit-ext-250-01",
+            "independently_verified": false
+          }
+        ],
+        "reported_outcomes": [
+          "Wayfair reported steady month-over-month growth in Reddit referral traffic to its Ideas & Advice blog.",
+          "Wayfair reported a 50%+ increase in Reddit profile followers."
+        ],
+        "independently_verified": false
       },
       "reported_outcomes": [],
       "key_learnings": [
-        "Use the documented Reddit execution and source-stated outcome as a planning reference; confirm measurement context on the linked page."
+        "Wayfair’s case emphasizes answering questions helpfully first, keeping brand links relevant, and using Reddit Pro Trends to find conversations worth joining."
       ],
       "reddit_role": "primary",
       "gtm_mode": "organic",
@@ -8239,15 +8264,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/wayfair",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "The team offers practical shopping advice and shares its Ideas & Advice articles only when they naturally fit the conversation.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-250",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "De'Longhi",
@@ -9348,23 +9374,27 @@
     },
     {
       "company_name": "Adobe",
-      "campaign_name": "Adobe — adobe",
+      "campaign_name": "Adobe Creative Cloud’s “Native” Reddit Ads",
       "campaign_id": "campaign:adobe::adobe",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/adobe",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/adobe",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Grow purchases or revenue while meeting efficiency goals.",
-      "target_audience": null,
+      "campaign_objective": "Increase awareness and consideration for Adobe Creative Cloud and Photoshop with Reddit-native advertising.",
+      "target_audience": "Reddit users interested in design, creativity, Photoshop, and Creative Cloud; the page does not list a specific subreddit.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Reddit Ads"
+      "subreddit_strategy": [
+        "The source page does not identify specific subreddit or audience-targeting settings."
       ],
-      "creative_strategy": "Used Reddit Ads and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "Promoted Feed Post",
+        "Front Page Takeover"
+      ],
+      "creative_strategy": "Partnered with Reddit’s KarmaLab to build platform-native creative, including a playful Cat Cowboy Photoshop character and an invitation to use Photoshop in Reddit’s Photoshop Battle.",
       "execution_workflow": [
-        "Ran Reddit Ads on Reddit.",
-        "Tracked conversion rate compared to adobe's other top-performing platforms, higher ctr for front page takeovers using reddit-built ads vs. standard creative, higher ctr for promoted posts using reddit-built ads vs. standard creative."
+        "Worked with Reddit’s KarmaLab on Reddit-native creative for Creative Cloud and Photoshop.",
+        "Ran Promoted Feed Posts and Front Page Takeovers, comparing Reddit-built ads with standard creative.",
+        "Measured conversion rate and CTR against Adobe’s other platforms and standard creative."
       ],
       "results": {
         "reported_metrics": [
@@ -9400,7 +9430,7 @@
         "Reported higher ctr for promoted posts using reddit-built ads vs. standard creative: 40%."
       ],
       "key_learnings": [
-        "The case pairs reddit ads and reports conversion rate compared to adobe's other top-performing platforms as a key outcome. Figures are source-reported."
+        "Reddit-built, platform-native creative outperformed standard creative on CTR in both Front Page Takeovers and Promoted Posts, while the campaign’s conversion rate also compared favorably."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -9412,40 +9442,41 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/adobe",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "Adobe partnered with Reddit’s KarmaLab to tap design talent from Reddit and create platform-native ads.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-266",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "Ubank",
-      "campaign_name": "Ubank — Free-Form Ads + Video Ads",
+      "campaign_name": "Ubank’s Reddit free-form home-loan and everyday-money campaign",
       "campaign_id": "campaign:ubank::ubank",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/ubank",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/ubank",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Grow purchases or revenue while meeting efficiency goals.",
-      "target_audience": null,
+      "campaign_objective": "Make detailed home-loan and everyday-money information engaging while supporting acquisition across social channels.",
+      "target_audience": "Australian prospective home buyers and people seeking everyday-money guidance.",
       "subreddits": [],
       "subreddit_strategy": [
-        "Interest targeting",
-        "Location targeting"
+        "Used interest and location targeting; the case page does not identify specific subreddits."
       ],
       "campaign_format": [
         "Free-Form Ads",
-        "Video Ads"
+        "Video Ads",
+        "Image Ads"
       ],
-      "creative_strategy": "Used Free-Form Ads and Video Ads with interest targeting, location targeting; the source reports campaign outcomes against its stated measures.",
+      "creative_strategy": "Combined Reddit-native free-form posts with video and image ads, including practical first-home-buyer advice, and used interest and location targeting.",
       "execution_workflow": [
-        "Ran Free-Form Ads and Video Ads on Reddit.",
-        "Applied interest targeting, location targeting as described on the source page.",
-        "Tracked more efficient cpa on average, vs. other social acquisition channels, higher install-to-account creation rate compared to the #2 social channel, of new customers acquired through social channels came from reddit across a single quarter."
+        "Ran a comprehensive Reddit campaign supporting home-loan and everyday-money products.",
+        "Used free-form ads alongside video and image ads; an example post shared first-home-buyer guidance.",
+        "Applied interest and location targeting and measured acquisition efficiency and install-to-account creation."
       ],
       "results": {
         "reported_metrics": [
@@ -9481,7 +9512,7 @@
         "Reported of new customers acquired through social channels came from reddit across a single quarter: 32%."
       ],
       "key_learnings": [
-        "The case pairs free-form ads and video ads with interest targeting, location targeting and reports more efficient cpa on average, vs. other social acquisition channels as a key outcome. Figures are source-reported."
+        "Ubank paired practical, information-rich creative with Reddit targeting and reported stronger acquisition efficiency than other social channels."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -9493,15 +9524,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/ubank",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "Ubank launched a comprehensive Reddit campaign and tapped a unique-to-Reddit free-form ad strategy, complemented by video and image ads.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-267",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "e.l.f.",
@@ -10067,23 +10099,28 @@
     },
     {
       "company_name": "SharkNinja Creami Swirl",
-      "campaign_name": "SharkNinja Creami Swirl — sharkninja creami",
+      "campaign_name": "SharkNinja Creami Swirl’s Reddit-first flavor co-creation experience",
       "campaign_id": "campaign:sharkninja-creami-swirl::sharkninja-creami",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/sharkninja-creami",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/sharkninja-creami",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Increase brand awareness, consideration, or intent.",
-      "target_audience": null,
+      "campaign_objective": "Launch Creami Swirl by connecting with dessert-focused Reddit communities and inviting users to co-create an exclusive flavor.",
+      "target_audience": "Reddit users interested in frozen desserts, ice cream makers, and the Ninja CREAMi.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Reddit Ads"
+      "subreddit_strategy": [
+        "Targeted relevant ice-cream and frozen-dessert audiences; the source highlights r/ninjacreami community growth but does not name all targeting segments."
       ],
-      "creative_strategy": "Used Reddit Ads and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "Interactive Reddit experience",
+        "Category Takeover",
+        "Video"
+      ],
+      "creative_strategy": "Invited Reddit users to create a Reddit-only ice-cream flavor, amplified the interaction with a Category Takeover, and targeted both prospective buyers and existing ice-cream fans.",
       "execution_workflow": [
-        "Ran Reddit Ads on Reddit.",
-        "Tracked lift in ad awareness for the custom asset, experience completions for the custom asset."
+        "Partnered with Horizon Media and Reddit’s KarmaLab to build a Reddit-only flavor co-creation experience.",
+        "Amplified the activation with a Category Takeover and targeted relevant frozen-dessert audiences.",
+        "Measured brand awareness, completions, and growth of r/ninjacreami."
       ],
       "results": {
         "reported_metrics": [
@@ -10102,15 +10139,28 @@
             "comparison": null,
             "source_reference": "evidence:reddit-ext-275-01",
             "independently_verified": false
+          },
+          {
+            "metric": "r/ninjacreami subscribers",
+            "value": "70 to 85k+",
+            "unit": "subscribers",
+            "comparison": "community growth reported after the activation",
+            "source_reference": "evidence:reddit-ext-275-01",
+            "independently_verified": false
           }
-        ]
+        ],
+        "reported_outcomes": [
+          "The custom experience recorded 4,000 completions and a +5 point lift in Ad Awareness.",
+          "The source reports r/ninjacreami grew from 70 subscribers to more than 85,000."
+        ],
+        "independently_verified": false
       },
       "reported_outcomes": [
         "Reported lift in ad awareness for the custom asset: +5pt.",
         "Reported experience completions for the custom asset: 4k."
       ],
       "key_learnings": [
-        "The case pairs reddit ads and reports lift in ad awareness for the custom asset as a key outcome. Figures are source-reported."
+        "A Reddit-first co-creation concept can pair product launch awareness with community building when the activation gives users a role in the product idea."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -10122,15 +10172,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/sharkninja-creami",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "SharkNinja and Horizon Media worked with Reddit’s KarmaLab to invite users to co-create an exclusive ice-cream flavor.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-275",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "UK Department for Transport",
@@ -10822,28 +10873,29 @@
     },
     {
       "company_name": "Lieferando",
-      "campaign_name": "Lieferando — Conversation Ads + Carousel Ads",
+      "campaign_name": "Lieferando’s German city restaurant-poll brand-lift campaign",
       "campaign_id": "campaign:lieferando::lieferando",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/lieferando",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/lieferando",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Increase brand awareness, consideration, or intent.",
-      "target_audience": null,
+      "campaign_objective": "Strengthen cultural relevance in key German cities and stand out in a crowded food-delivery market.",
+      "target_audience": "Reddit users in urban Germany interested in food delivery and local restaurants.",
       "subreddits": [],
       "subreddit_strategy": [
-        "Community targeting",
-        "Interest targeting"
+        "Used community and interest targeting, with geographic targeting across German urban hubs."
       ],
       "campaign_format": [
+        "Carousel Ads",
         "Conversation Ads",
-        "Carousel Ads"
+        "Feed Ads",
+        "Static image ads"
       ],
-      "creative_strategy": "Used Conversation Ads and Carousel Ads with community targeting, interest targeting; the source reports campaign outcomes against its stated measures.",
+      "creative_strategy": "Tested Reddit-native carousels with locked-comment polls against humorous static imagery; both used locally relevant restaurant references.",
       "execution_workflow": [
-        "Ran Conversation Ads and Carousel Ads on Reddit.",
-        "Applied community targeting, interest targeting as described on the source page.",
-        "Tracked higher ad awareness lift compared to emea benchmark, lift in action intent for karmalab created content, lift in ad awareness for conversation ads."
+        "Ran a multi-cell Reddit Brand Lift study to compare two creative approaches.",
+        "Used KarmaLab carousels with locked-comment polls asking users to guess local restaurants, and in-house static images with German cultural humor.",
+        "Placed both creative approaches in Feed and Conversation Ads and geo-targeted urban hubs, layered with Interest and Community targeting."
       ],
       "results": {
         "reported_metrics": [
@@ -10879,7 +10931,7 @@
         "Reported lift in ad awareness for conversation ads: +6pt."
       ],
       "key_learnings": [
-        "The case pairs conversation ads and carousel ads with community targeting, interest targeting and reports higher ad awareness lift compared to emea benchmark as a key outcome. Figures are source-reported."
+        "The locked-comment poll carousel produced a +5 point Action Intent lift, while both creative approaches contributed to awareness; the case is distinct from the Lieferando/McDonald’s promotion record."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -10891,13 +10943,13 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/lieferando",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "The test compared Reddit-native carousels with locked-comment polls against locally humorous static images.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-285",
       "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
@@ -10906,34 +10958,35 @@
         "same_company_new_case_study_ids": [
           "reddit-ext-304"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Verified as distinct from reddit-ext-304: the source pages describe different campaign objectives and executions.",
         "case_study_id": "reddit-ext-285"
-      }
+      },
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "Jaffa Cakes",
-      "campaign_name": "Jaffa Cakes — Video Ads",
+      "campaign_name": "Jaffa Cakes’ “Jaffa Cakes” Reddit debate campaign",
       "campaign_id": "campaign:jaffa-cakes::jaffa-cakes",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/jaffa-cakes",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/jaffa-cakes",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Increase brand awareness, consideration, or intent.",
-      "target_audience": null,
+      "campaign_objective": "Introduce Jaffa Cakes on Reddit and invite UK audiences to debate the product’s long-running cake-versus-biscuit identity.",
+      "target_audience": "UK Reddit users, including people interested in food and British snack culture.",
       "subreddits": [],
       "subreddit_strategy": [
-        "Community targeting",
-        "Interest targeting"
+        "Used Interest and Community targeting; the case page does not name specific subreddits."
       ],
       "campaign_format": [
-        "Video Ads"
+        "In-feed video ads",
+        "Conversation Ads"
       ],
-      "creative_strategy": "Used Video Ads with community targeting, interest targeting; the source reports campaign outcomes against its stated measures.",
+      "creative_strategy": "Used bold product-led video and left comments enabled so users could debate whether Jaffa Cakes are truly cakes.",
       "execution_workflow": [
-        "Ran Video Ads on Reddit.",
-        "Applied community targeting, interest targeting as described on the source page.",
-        "Tracked ad awareness lift higher than uk benchmark, lift in ad awareness for in-feed ads, lift in ad awareness for conversation ads."
+        "Partnered with MG OMD to create Reddit-first video creative around the cake-versus-biscuit debate.",
+        "Ran in-feed and Conversation Ads with comments enabled, using Interest and Community targeting.",
+        "Measured Ad Awareness and gathered themes from user comments."
       ],
       "results": {
         "reported_metrics": [
@@ -10969,7 +11022,7 @@
         "Reported lift in ad awareness for conversation ads: +9pt."
       ],
       "key_learnings": [
-        "The case pairs video ads with community targeting, interest targeting and reports ad awareness lift higher than uk benchmark as a key outcome. Figures are source-reported."
+        "Open comments helped the brand learn about cultural associations and audience sentiment while the campaign exceeded the UK Ad Awareness benchmark."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -10981,15 +11034,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/jaffa-cakes",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "With comments on, the brand encouraged Reddit users to share opinions and settle a long-standing debate about the product.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-286",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "Hume Health",
@@ -12085,23 +12139,27 @@
     },
     {
       "company_name": "Bethesda",
-      "campaign_name": "Bethesda — Redditor Highlights",
+      "campaign_name": "Bethesda’s Redditor Highlights test for The Elder Scrolls Online",
       "campaign_id": "campaign:bethesda::bethesda-softworks-2",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/bethesda-softworks-2",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/bethesda-softworks-2",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Innovation and differentiating their brand and the Elder Scrolls Online game.",
-      "target_audience": null,
+      "campaign_objective": "Test whether Redditor Highlights could deepen consideration and differentiate The Elder Scrolls Online among legacy, lapsed, and new players.",
+      "target_audience": "Legacy, lapsed, and prospective players of The Elder Scrolls Online.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Redditor Highlights"
+      "subreddit_strategy": [
+        "Used Community targeting; the case page does not name specific communities."
       ],
-      "creative_strategy": "Used Redditor Highlights and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "Redditor Highlights",
+        "Conversation Placement"
+      ],
+      "creative_strategy": "Tested Redditor Highlights, a Reddit ad feature that surfaces real positive user reviews and sentiment summaries, within a multi-phase game launch.",
       "execution_workflow": [
-        "Ran Redditor Highlights on Reddit.",
-        "Tracked higher ctr with alpha add-on vs control."
+        "As an alpha partner, Bethesda tested Redditor Highlights for The Elder Scrolls Online.",
+        "Targeted legacy players while also reaching lapsed and new players through a multi-phase launch.",
+        "Compared click-through rate after adding Redditor Highlights."
       ],
       "results": {
         "reported_metrics": [
@@ -12119,7 +12177,7 @@
         "Reported higher ctr with alpha add-on vs control: 15%."
       ],
       "key_learnings": [
-        "The case pairs redditor highlights and reports higher ctr with alpha add-on vs control as a key outcome. Figures are source-reported."
+        "The reported 15% CTR increase is tied to the Redditor Highlights alpha add-on; this is a separate Bethesda campaign from the Category Takeover case."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -12131,25 +12189,26 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/bethesda-softworks-2",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "Bethesda tested a feature that integrates real positive reviews and sentiment summaries into ads.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-301",
-      "campaign_objective_basis": "source_stated_in_case_page",
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
       "duplicate_review": {
         "same_source_url_record_count": 0,
         "legacy_overlap_candidates": [],
         "same_company_new_case_study_ids": [
           "reddit-ext-300"
         ],
-        "decision": "review_without_automatic_merge",
-        "note": "Shared brand identity is an overlap lead. Campaign objective, period, execution, and outcome remain the comparison basis.",
+        "decision": "reviewed_distinct_campaigns",
+        "note": "Verified as distinct from reddit-ext-300: Redditor Highlights alpha test and Category Takeover are separate source pages and campaign tactics.",
         "case_study_id": "reddit-ext-301"
-      }
+      },
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "VTAMA Cream",
@@ -13355,23 +13414,26 @@
     },
     {
       "company_name": "Rexulti",
-      "campaign_name": "Rexulti — Takeover",
+      "campaign_name": "REXULTI’s World Alzheimer’s Day First View takeover",
       "campaign_id": "campaign:rexulti::rexulti",
       "source_url": "https://www.business.reddit.com/success-stories/advertisers/rexulti",
       "source_type": "official_platform_case_study",
       "content_source_url": "https://www.business.reddit.com/success-stories/advertisers/rexulti",
       "match_to_official_case_study": "direct_official_source",
-      "campaign_objective": "Drive qualified visits and engagement.",
-      "target_audience": null,
+      "campaign_objective": "Reach caregivers with information about agitation associated with Alzheimer’s dementia around World Alzheimer’s Day.",
+      "target_audience": "Caregivers and Reddit users seeking information about agitation associated with Alzheimer’s dementia.",
       "subreddits": [],
-      "subreddit_strategy": [],
-      "campaign_format": [
-        "Takeover"
+      "subreddit_strategy": [
+        "Used Reddit First View placement on the Home or Popular page; no subreddit targeting is specified."
       ],
-      "creative_strategy": "Used Takeover and assessed performance against the source-stated campaign goals.",
+      "campaign_format": [
+        "First View Takeover"
+      ],
+      "creative_strategy": "Timed a high-impact First View takeover to World Alzheimer’s Day and directed users to caregiver education and treatment information.",
       "execution_workflow": [
-        "Ran Takeover on Reddit.",
-        "Tracked increase in month-over-month site visits, more high value engagements on-site, month-over-month, higher high value on-site engagements following the takeover."
+        "Ran a Reddit First View takeover around September 21, World Alzheimer’s Day.",
+        "Used the takeover to make caregiver information the first content users saw on Reddit Home or Popular.",
+        "Measured site visits and high-value on-site engagement in the following weeks."
       ],
       "results": {
         "reported_metrics": [
@@ -13398,8 +13460,21 @@
             "comparison": null,
             "source_reference": "evidence:reddit-ext-318-01",
             "independently_verified": false
+          },
+          {
+            "metric": "Share of on-site engagements that were valuable mid-funnel actions",
+            "value": "51%",
+            "unit": "percent",
+            "comparison": null,
+            "source_reference": "evidence:reddit-ext-318-01",
+            "independently_verified": false
           }
-        ]
+        ],
+        "reported_outcomes": [
+          "The page reports a 5.5x month-over-month increase in site visits, 2x more high-value engagements, and a 45% increase in high-value on-site engagements after the takeover.",
+          "The page says 51% of on-site engagements were valuable mid-funnel actions."
+        ],
+        "independently_verified": false
       },
       "reported_outcomes": [
         "Reported increase in month-over-month site visits: 5.5x.",
@@ -13407,7 +13482,7 @@
         "Reported higher high value on-site engagements following the takeover: 45%."
       ],
       "key_learnings": [
-        "The case pairs takeover and reports increase in month-over-month site visits as a key outcome. Figures are source-reported."
+        "A timed First View placement drove traffic and sustained engagement beyond the campaign period; the figures are client/platform-reported."
       ],
       "reddit_role": "primary",
       "gtm_mode": "paid",
@@ -13419,15 +13494,16 @@
         {
           "url": "https://www.business.reddit.com/success-stories/advertisers/rexulti",
           "retrieved": "2026-12-30",
-          "excerpt": null,
+          "excerpt": "REXULTI ran a Reddit First View strategy timed to World Alzheimer’s Day to reach caregivers with information.",
           "evidence_type": "retrieved_official_case_page",
           "full_source_content_saved": false
         }
       ],
       "scrape_status": "summarised_from_official_source_page",
-      "qualification_status": "review",
+      "qualification_status": "qualified",
       "case_study_id": "reddit-ext-318",
-      "campaign_objective_basis": "source_problem_or_goal_paraphrase"
+      "campaign_objective_basis": "source_problem_or_goal_paraphrase",
+      "source_validation_status": "source_page_checked_2026-12-31"
     },
     {
       "company_name": "Big Fig",
