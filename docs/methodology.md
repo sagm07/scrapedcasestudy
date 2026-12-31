@@ -1,26 +1,36 @@
 # Collection and validation methodology
 
-## Dataset stages
+## Dataset generations
 
-### v2.0 — raw extraction
+### v2.0 — supplied extraction
 
-The supplied export contains 157 records, source URLs, extraction fields, excerpts, confidence labels, and some reported metrics. It is preserved byte-for-byte at `data/raw/v2.0/reddit_case_studies.json`. Its excerpts are not complete source captures.
+The original 157-record export remains preserved unchanged at `data/raw/v2.0/reddit_case_studies.json`. It contains source references, excerpts, confidence labels, and extracted claims; its excerpts are not complete source captures.
 
-### v2.1 — normalized review set
+### v2.1 — historical normalized review set
 
-The v2.1 build retains the original export record in each normalized record and assigns stable v2.1 IDs. It preserves source URLs, excerpts, reported metrics, confidence, conflicts, and provenance. Each Markdown capture is explicitly excerpt-only. It contains 155 review records, 2 rejected records, and 0 qualified records. No pages were independently fetched during that build.
+The v2.1 build normalized the 157 raw records when full pages had not yet been retrieved. Its historical status was 155 review, 2 rejected, and 0 qualified. That report describes the v2.1 build and is not the current curated status.
 
-### v2.2 — recovery queue
+### v2.2 — historical recovery queue
 
-All 155 review candidates were ranked for source recovery. Thirty were selected using source credibility, campaign detail, explicit Reddit role, measurable outcomes, original-source availability, and GTM usefulness. The score is a triage heuristic, not a quality certification. No retrieval has yet been performed and no record has been promoted.
+The v2.2 queue ranked 155 review candidates for source retrieval. v3.0 supersedes the queue with a source-based review and the curated master.
 
-### v2.3 — official-source additions
+### v2.3 — additions
 
-The 2026-12-30 addition contains 180 unique Reddit-hosted advertiser case pages. Exact source-URL overlaps with v2.0 and the 2026-12-28 additions were excluded. Twelve likely same-campaign entries and two unavailable URLs were replaced with other official pages. 171 records meet the qualification bar and 9 remain in review. Source pages were retrieved, but full page copies are not stored in the repository; each record links to its source. Same-company and alternate-campaign overlaps are flagged for review rather than automatically merged. Metrics and outcomes remain Reddit/client reported and were not independently audited.
+The 2026-12-28 file has 13 candidates; 10 cleared review and 3 remain in review. The 2026-12-30 file contains 180 official Reddit for Business case pages; all 180 are qualified after page retrieval and source-text metric checks.
 
-## Qualification bar
+### v3.0 — curated master
 
-A record can be qualified only when source material documents:
+The curated master contains exactly 350 qualified case studies:
+
+| Source group | Records |
+|---|---:|
+| Legacy cases retained from v2.0 after source review | 72 |
+| Qualified additions from 2026-12-28 | 10 |
+| Official Reddit pages from 2026-12-30 | 180 |
+| Additional official Reddit pages | 88 |
+| **Total** | **350** |
+
+A record qualifies when its source material documents:
 
 1. An identifiable company, product, or campaign.
 2. A clear objective or problem.
@@ -28,18 +38,27 @@ A record can be qualified only when source material documents:
 4. Specific tactics/tools or a concrete execution description.
 5. Reported outcomes, metrics, or concrete lessons.
 
-Generic guides, listicles, service pages, thin testimonials, duplicates, tool promotions, and sources that only mention Reddit do not qualify by themselves.
+## Source review and metric checks
 
-## Evidence handling
+- Reviewed all 350 records in the earlier collection and 97 newly discovered official Reddit case URLs; the selection audit records a decision for all 447 records/pages.
+- Retrieved 309 distinct source URLs referenced by the earlier collection, plus supporting evidence pages. The original Capcom and Nespresso Reddit case URLs returned 404. Capcom was not carried into v3.0; Nespresso is supported by its fetched AdExchanger interview.
+- Of the 97 newly discovered official Reddit URLs, 95 returned a full case page and 2 returned 404. Eighty-eight were added to v3.0. Seven reachable pages were excluded due to a same-campaign record already being present or because the page did not identify one advertiser campaign.
+- The 180 official additions contain 437 listed metrics; all 437 values matched the retrieved page text.
+- The raw v2.0 export contains 296 listed metric items. 292 matched the retrieved source text exactly, two were supported after display-format normalization (6,500 shown as 6.5k and 1,200,000 shown as 1.2M), and two Karmic counts did not reconcile. Karmic stays outside v3.0.
+- Nudge Security is included as a qualitative organic-marketing case. Its official page describes the work and reports follower growth, site traffic, and deeper technical-community engagement without giving a numeric headline metric.
+- Noosa and M1 Finance source conflicts remain attached to their records. Claims stay attributed; values are not averaged or silently substituted.
 
-- Preserve source-reported claims separately from analytical inference.
-- Keep conflicting figures and their source URLs; do not average or select a value without evidence.
-- Do not infer missing fields, subreddit targeting, Reddit's channel role, or causality.
-- Treat low confidence and anonymization as review metadata, not automatic rejection.
-- Treat shared source URLs and same-company records as overlap leads. Compare campaign identity, dates, objective, execution, and outcomes before deciding whether records duplicate each other.
-- Capture original source content and provenance only when retrieved with permitted access. Record retrieval status, time, and source reference.
+## Deduplication
 
-## Known limitations
+Shared URLs and same-company records are leads, not proof of duplicates. Campaign identity is compared by product, objective, execution, timing, and outcome. The same Football Manager 26 campaign from two legacy records is represented once by its direct official page. The two Contiki source records were merged as one campaign with corroborating sources.
 
-The record-level Reddit role count is 112 `primary`, 15 `one_channel`, and 30 missing, while the v2.0 summary reports 142 primary. The record fields do not support the summary number, so the discrepancy remains unresolved. Metrics are source-reported and not independently verified by v2.1. See [the audit report](../data/review/v2.1/audit-report.md) and [recovery plan](../research/recovery/v2.2/recovery_plan.md).
+Other same-company records retained in v3.0 document distinct campaigns, including Department for Transport E10 vs. EV messaging; JCPenney's engaged-video test vs. spoiler ads; Bethesda Max vs. takeover/Redditor Highlights; Lenovo DPA vs. Max/Conversation/CAPI; Oatly's AMA vs. free-form creative; and separate Ad Council education campaigns. Shared source articles covering multiple companies were checked at the campaign level.
 
+## Evidence handling and limits
+
+- Source-reported claims remain separate from analysis.
+- Missing values are not inferred; targeting and Reddit's role are not added unless the source states them.
+- Conflicts and source confidence remain visible.
+- Full source pages are linked, not copied. The repository stores source metadata and short excerpts.
+- Source validation confirms that details or metrics appear in the cited page. It does not independently audit advertiser measurement or prove causality.
+- Historical records excluded from v3.0 remain in their original files for traceability.
