@@ -11,7 +11,7 @@ An evidence-tracked collection of Reddit marketing campaign candidates, prepared
 | Additions, 2026-12-28 | 13 (10 tier A, 3 tier B) | Summarised from source pages; all in review, not merged into v2.1 |
 | Official-source additions, 2026-12-30 | 180 (171 qualified, 9 review) | Direct Reddit Ads case pages; metrics are source-reported; campaign overlap leads are flagged |
 | v2.2 source recovery | 30 prioritized from 155 review candidates | Queue prepared; retrieval not started |
-| File-level collection | 350 (157 raw + 13 prior additions + 180 official additions) | v2.1 is a normalized view of the raw set; addition files remain separate |
+| File-level collection | 350 (171 qualified, 177 review, 2 rejected) | 157 raw + 13 prior additions + 180 official additions; v2.1 is a normalized view of the raw set |
 
 The v2.0 export reports metrics for 132 records. It marks 81 sources medium confidence and 76 low confidence; 33 company/client identities are anonymized. These are export-level counts, not independent validation results. The record-level Reddit role summary is unresolved: 112 say `primary`, 15 `one_channel`, and 30 have no role extracted, despite the raw summary claiming 142 primary.
 
