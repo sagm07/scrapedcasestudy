@@ -4,7 +4,7 @@ This guide describes the normalized v2.1 record schema in `data/review/v2.1/sche
 
 ## Dated additions
 
-Files under `data/additions/YYYY-MM-DD/` are standalone source-backed record batches and are not automatically merged into the v2.1 master. The 2026-12-30 batch records official Reddit advertiser pages. `campaign_objective_basis` distinguishes an objective stated by the source from an analytical summary derived from source metrics. Each reported metric has a source reference and an `independently_verified` flag. `duplicate_review` captures same-company and alternate-source overlap leads without merging records automatically. Full source pages are linked but not copied into that batch.
+Files under `data/additions/YYYY-MM-DD/` are standalone source-backed record batches and are not automatically merged into the v2.1 master. The 2026-12-30 batch records official Reddit advertiser pages. `campaign_objective_basis` distinguishes a source-stated objective, a paraphrase of a source-stated problem or goal, and an analytical summary derived from source metrics. Each reported metric has a source reference and an `independently_verified` flag. `duplicate_review` captures same-company and alternate-source overlap leads without merging records automatically. Full source pages are linked but not copied into that batch.
 
 ## Identity and classification
 
